@@ -29,7 +29,7 @@ SALIDA = RAIZ / "datos" / "alertas_smn.json"
 FEED = "https://ssl.smn.gob.ar/CAP/AR.php"
 PAGINA = "https://www.smn.gob.ar/alertas"
 UA = "InformadoBot/0.1 (+https://github.com/nicoceijas/informado)"
-MAX_ALERTAS = 60
+MAX_ALERTAS = 300  # el índice del SMN puede traer más de 60 archivos (28/11)
 
 # Ciudad de Buenos Aires y partidos del AMBA, como palabras completas sobre el nombre de la zona.
 # Nombres que no se repiten en otras provincias:
@@ -137,15 +137,23 @@ def leer_cap(raiz):
         evento, titular = texto(info, "event"), texto(info, "headline")
         bolsa = normalizar(" ".join([evento, titular, params, texto(info, "severity")]))
         nivel = next((n for n, pal in NIVELES if coincidencias(bolsa, pal)), None)
-        zonas, amba = [], []
+        zonas, amba, caja = [], [], None
         for a in hijos(info, "area"):
             if texto(a, "areaDesc"):
                 zonas.append(texto(a, "areaDesc"))
             for pol in hijos(a, "polygon"):
                 amba += [z for z in zonas_por_poligono(pol.text or "") if z not in amba]
+                try:
+                    pts = [tuple(float(v) for v in par.split(",")) for par in (pol.text or "").split()]
+                except ValueError:
+                    pts = []
+                if pts:
+                    ys, xs = [q[0] for q in pts], [q[1] for q in pts]
+                    caja = [round(min(ys), 1), round(min(xs), 1), round(max(ys), 1), round(max(xs), 1)]
         out.append({"evento": evento, "titular": titular, "nivel": nivel,
                     "desde": texto(info, "onset") or texto(info, "effective") or texto(raiz, "sent"),
-                    "hasta": texto(info, "expires"), "zonas": zonas, "amba_poligono": amba})
+                    "hasta": texto(info, "expires"), "zonas": zonas, "amba_poligono": amba,
+                    "_caja": caja})
     return out
 
 
@@ -164,7 +172,9 @@ def main():
             for a in alertas_dentro:
                 avisos += leer_cap(a)
             if not alertas_dentro:
-                for url in [u for u in enlaces_del_indice(raiz) if u != FEED][:MAX_ALERTAS]:
+                enlaces = [u for u in enlaces_del_indice(raiz) if u != FEED]
+                muestra["enlaces"] = len(enlaces)
+                for url in enlaces[:MAX_ALERTAS]:
                     try:
                         sub_crudo = bajar(url)
                         sub = ET.fromstring(sub_crudo)
@@ -184,8 +194,12 @@ def main():
             if hasta and hasta < ahora:
                 continue
             control["vigentes"] += 1
+            control.setdefault("eventos", [])
+            if len(control["eventos"]) < 80:  # resumen para revisar: fenómeno, nivel y caja (lat/lon mín y máx)
+                control["eventos"].append([av["evento"], av["nivel"], av.get("_caja")])
             if desde and desde > ahora + timedelta(hours=36):
                 continue
+            av.pop("_caja", None)
             amba = [z for z in av["zonas"] if es_amba(z)] + av.pop("amba_poligono", [])
             if amba:
                 datos["amba"].append({**av, "zonas": amba})
@@ -203,6 +217,7 @@ def main():
         datos["amba"].sort(key=lambda a: (orden.get(a["nivel"], 3), a["desde"] or ""))
         datos["zonas_vistas"] = vistas[:80]
         datos["avisos_leidos"] = len(avisos)
+        control["enlaces_en_indice"] = muestra.get("enlaces")
         datos["control"] = control  # para la revisión diaria
         if not vistas and not avisos:  # el feed no trajo alertas legibles: muestra para revisar el formato
             datos["muestra"] = muestra
