@@ -144,7 +144,9 @@ function avisoHTML(p) {
 function alertaSMN() {
   if (!SMN || !SMN.ok || !SMN.amba || !SMN.amba.length) return '';
   const a = SMN.amba[0], cuando = a.hasta ? ` · hasta las ${horaCorta(a.hasta)} del ${fechaCorta(a.hasta.slice(0, 10))}` : '';
-  const titulo = a.nivel ? `Alerta ${a.nivel} por ${a.evento.toLowerCase()} en el AMBA` : (a.titular || `Alerta por ${a.evento.toLowerCase()} en el AMBA`);
+  // «TEMPERATURAS EXTREMAS CALOR - ALERTA AMARILLA» → «calor extremo»
+  const fen = a.evento.split(' - ')[0].toLowerCase().replace('temperaturas extremas calor', 'calor extremo').replace('temperaturas extremas frio', 'frío extremo');
+  const titulo = a.nivel ? `Alerta ${a.nivel} por ${fen} en el AMBA` : `Alerta por ${fen} en el AMBA`;
   const zonas = a.zonas.slice(0, 4).join(', ') + (a.zonas.length > 4 ? ` y ${a.zonas.length - 4} zonas más` : '');
   return `<div class="alerta">${ICONO.viento}<div><b>${esc(titulo)}</b><span>${esc(zonas)}${esc(cuando)}. <a href="${esc(SMN.url)}" target="_blank" rel="noopener">Ver en el SMN ↗</a></span></div></div>`;
 }
