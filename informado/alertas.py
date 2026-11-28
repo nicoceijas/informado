@@ -34,6 +34,7 @@ MAX_ALERTAS = 300  # el índice del SMN puede traer más de 60 archivos (28/11)
 # Ciudad de Buenos Aires y partidos del AMBA, como palabras completas sobre el nombre de la zona.
 # Nombres que no se repiten en otras provincias:
 ZONAS_AMBA = ["ciudad autonoma de buenos aires", "ciudad de buenos aires", "capital federal", "caba",
+              "conurbano norte", "conurbano sur", "conurbano oeste",
               "area metropolitana", "amba", "gran buenos aires", "conurbano", "la matanza", "lanus",
               "lomas de zamora", "florencio varela", "berazategui", "esteban echeverria", "hurlingham",
               "jose c paz", "moron", "vicente lopez", "la plata", "berisso", "ensenada", "canuelas",
@@ -200,7 +201,12 @@ def main():
             if desde and desde > ahora + timedelta(hours=36):
                 continue
             av.pop("_caja", None)
-            amba = [z for z in av["zonas"] if es_amba(z)] + av.pop("amba_poligono", [])
+            # Si el SMN nombra las zonas («Caba y alrededores»), se usan esos nombres; si no, los puntos.
+            por_poligono = av.pop("amba_poligono", [])
+            nombradas = [z for z in av["zonas"] if es_amba(z)]
+            amba = nombradas or por_poligono
+            if por_poligono and not nombradas and av["zonas"]:
+                amba = [z for z in av["zonas"]]  # el polígono cae en el AMBA y el SMN le puso nombre
             if amba:
                 datos["amba"].append({**av, "zonas": amba})
         # El SMN parte una misma alerta en varios archivos (un polígono cada uno): se juntan.
