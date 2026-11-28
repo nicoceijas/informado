@@ -1,10 +1,13 @@
 {
- "actualizado": "2026-11-28T16:38:37+00:00",
+ "actualizado": "2026-11-28T18:38:48+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
  "amba": [],
- "zonas_vistas": [],
+ "zonas_vistas": [
+  "BUENOS AIRES: CNEL DORREGO - TRES ARROYOS.",
+  "BUENOS AIRES: CNEL DORREGO - CREL PRINGLES - TRES ARROYOS."
+ ],
  "avisos_leidos": 60,
  "control": {
   "vigentes": 60,
