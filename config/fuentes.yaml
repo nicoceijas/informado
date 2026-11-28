@@ -66,6 +66,13 @@ servicio_sin_tema:
           alerta por tormentas, alerta por calor, alerta por vientos]
   pagos: [quienes cobran hoy, quienes cobran anses hoy, cuando cobro, calendario de pagos, calendario de pago]
 
+# Una nota de clima tiene que tratar del clima (error marcado por Nico el 28/11: «Llega la Noche de los
+# Templos: cómo estará el clima…» no es una nota de clima). Si el título tiene dos puntos, lo de antes
+# de los dos puntos tiene que nombrar el tiempo; si no, la nota trata de otra cosa y no cuenta como clima.
+clima_tema_principal: [clima, tiempo, pronostico, calor, frio, lluvia, lluvias, tormenta, tormentas, alerta,
+                       alertas, temperatura, temperaturas, termico, termica, veranito, maxima, minima, nino,
+                       ola, viento, vientos, humedad, granizo, nevada, smn, meteorologico, llueve, llovera]
+
 diarios:
   clarin:
     nombre: Clarín

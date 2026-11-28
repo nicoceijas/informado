@@ -146,6 +146,9 @@ def test_servicio_y_estado_aviso():
     assert categoria_servicio("ANSES: quiénes cobran hoy, miércoles 25 de noviembre", cfg) == "pagos"
     assert categoria_servicio("Decreto 1296: qué jubilados quedan fuera del bono y quiénes cobran", cfg) is None
     assert categoria_servicio("El Indec publica el dato de actividad", cfg) is None
+    assert categoria_servicio("Llega la Noche de los Templos: cómo estará el clima durante la jornada nocturna", cfg) is None
+    assert categoria_servicio("Se aproxima un veranito con 34° de máxima en Buenos Aires: cómo estará el clima", cfg) == "clima"
+    assert categoria_servicio("Cómo estará el clima este domingo en el AMBA", cfg) == "clima"
     ahora = datetime(2026, 11, 25, 15, 0, tzinfo=timezone.utc)   # miércoles 25, 12 h en Buenos Aires
     mie = date(2026, 11, 25)
     nota = lambda t, f="2026-11-25T10:00:00-03:00": [{"titulo": t, "bajada": "", "fecha": f,

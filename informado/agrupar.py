@@ -178,11 +178,18 @@ def resumen_nota(n):
     return {k: n.get(k) for k in ("id", "diario", "titulo", "bajada", "url", "fecha", "edicion_impresa", "home_mejor_pos")}
 
 
+CLIMA_PRINCIPAL = (yaml.safe_load((RAIZ / "config" / "fuentes.yaml").read_text(encoding="utf-8")) or {}).get("clima_tema_principal", [])
+
+
 def categoria_servicio(titulo, categorias):
     """Categoría de servicio de una nota (dolar, clima, cotizaciones, pagos…) o None."""
     t = normalizar(titulo)
     for cat, patrones in categorias.items():
         if coincidencias(t, patrones):
+            if cat == "clima" and ":" in titulo:
+                antes = normalizar(titulo.split(":", 1)[0])
+                if not (coincidencias(antes, CLIMA_PRINCIPAL) or coincidencias(antes, patrones)):
+                    continue  # «Llega la Noche de los Templos: cómo estará el clima» trata de otra cosa
             return cat
     return None
 
