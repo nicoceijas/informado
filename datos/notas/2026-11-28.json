@@ -1,4 +1,257 @@
 {
+"cce72cffd75f": {
+"id": "cce72cffd75f",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/como-bajar-el-estres-y-la-ansiedad-despues-de-atravesar-una-situacion-dificil-nid28112026/",
+"titulo": "Cómo bajar el estrés y la ansiedad después de atravesar una situación difícil",
+"bajada": "",
+"fecha": "2026-11-28T19:00:00+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Salud",
+"Salud mental",
+"LN+"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"37ef24743e22": {
+"id": "37ef24743e22",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/opinion/el-mercado-no-se-fia-del-profeta-promercado-nid28112026/",
+"titulo": "El mercado no se fía del profeta promercado",
+"bajada": "",
+"fecha": "2026-11-28T19:00:00+00:00",
+"seccion": "opinion",
+"palabras_clave": [
+"Análisis",
+"Análisis",
+"Javier Milei"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion"
+},
+"c37ac0a553a6": {
+"id": "c37ac0a553a6",
+"diario": "ole",
+"url": "https://www.ole.com.ar/estudiantes/caravana-hinchas-estudiantes-llego-estadio-centenario-vivir-final-copa-libertadores-vs-palmeiras_3_NUkVzQntwk.html",
+"titulo": "La caravana de hinchas de Estudiantes llegó al Estadio Centenario para vivir la final de la Copa Libertadores vs. Palmeiras",
+"bajada": "",
+"fecha": "2026-11-28T18:58:30+00:00",
+"seccion": "estudiantes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ole/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "futbol",
+"motivo": "seccion:estudiantes"
+},
+"7e704885b6d0": {
+"id": "7e704885b6d0",
+"diario": "ole",
+"url": "https://www.ole.com.ar/estudiantes/cumplas-feliz-pincharrata_3_SpoZK9wPyD.html",
+"titulo": "Que los cumplas feliz, Pincharrata",
+"bajada": "",
+"fecha": "2026-11-28T18:58:18+00:00",
+"seccion": "estudiantes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ole/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "futbol",
+"motivo": "seccion:estudiantes"
+},
+"15d686afe8a0": {
+"id": "15d686afe8a0",
+"diario": "ole",
+"url": "https://www.ole.com.ar/estudiantes/ingresan-hinchas-estadio-centenario_3_U9kvk3bpMS.html",
+"titulo": "Ya ingresan los hinchas al Estadio Centenario",
+"bajada": "",
+"fecha": "2026-11-28T18:55:13+00:00",
+"seccion": "estudiantes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ole/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "futbol",
+"motivo": "seccion:estudiantes"
+},
+"1aaec6b910ba": {
+"id": "1aaec6b910ba",
+"diario": "infobae",
+"url": "https://www.infobae.com/sociedad/policiales/2026/11/28/el-operativo-sorpresa-para-detener-a-yani-la-pistolera-en-esteban-echeverria-armas-ocultas-y-droga-por-toda-la-casa/",
+"titulo": "El operativo sorpresa para detener a “Yani la Pistolera” en Esteban Echeverría: armas ocultas y droga por toda la casa",
+"bajada": "Una mujer de 36 años fue detenida junto a su pareja en su domicilio del barrio Transradio. La Policía secuestró casi mil envoltorios con droga, armas con numeración limada y $450 mil",
+"fecha": "2026-11-28T18:53:53+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"a7f1147b0b50": {
+"id": "a7f1147b0b50",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/la-interpretacion-es-sesgada-quirno-cruzo-a-un-funcionario-britanico-por-el-fallo-del-tribunal-nid28112026/",
+"titulo": "Quirno cruzó a un funcionario británico por el fallo del Tribunal Internacional del Mar:“La interpretación es sesgada”:",
+"bajada": "El canciller argentino criticó a Ed Miliband, secretario de Relaciones Exteriores inglés, y sostuvo que el procedimiento está “lejos de haber concluido”",
+"fecha": "2026-11-28T18:53:38+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 22
+},
+"c3afc216a324": {
+"id": "c3afc216a324",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/julian-alvarez-volvio-viejos-tiempos-atletico-madrid-golazo-elche-seguir-reconquistando-hinchas_0_LtTOU0ZRBj.html",
+"titulo": "Julián Alvarez volvió a ser el de los viejos tiempos con el Atlético de Madrid: golazo ante el Elche para seguir reconquistando a los hinchas",
+"bajada": "",
+"fecha": "2026-11-28T18:49:35+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes",
+"home_mejor_pos": 40
+},
+"11d63a4a326f": {
+"id": "11d63a4a326f",
+"diario": "ambito",
+"url": "https://www.ambito.com/politica/mauricio-macri-invito-patricia-bullrich-al-estreno-del-documental-su-presidencia-un-gesto-acercamiento-n6350383",
+"titulo": "Mauricio Macri invitó a Patricia Bullrich al estreno del documental sobre su presidencia en un gesto de acercamiento",
+"bajada": "El exmandatario presentará la producción audiovisual este lunes en La Rural. Entre los invitados también figuran varios funcionarios del Gobierno de Javier Milei que integraron su administración.",
+"fecha": "2026-11-28T18:49:00+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:ultimo",
+"ambito/rss:politica",
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 33
+},
+"b80fb7b4516b": {
+"id": "b80fb7b4516b",
+"diario": "cronista",
+"url": "https://www.cronista.com/uruguay/actualidad-uy/mas-de-68000-personas-ingresaron-al-pais-por-la-final-de-la-copa-libertadores/",
+"titulo": "Más de 68.000 personas ingresaron al país por la final de la Copa Libertadores",
+"bajada": "",
+"fecha": "2026-11-28T18:45:52+00:00",
+"seccion": "uruguay",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "futbol",
+"motivo": "palabras:1"
+},
+"56bb1b5357a6": {
+"id": "56bb1b5357a6",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/pagaba-la-cuota-alimentaria-pero-nunca-estuvo-presente-condenaron-a-un-padre-a-indemnizar-a-su-hija-nid28112026/",
+"titulo": "Pagaba la cuota alimentaria, pero nunca estuvo presente: condenaron a un padre a indemnizar a su hija con casi $30,9 millones",
+"bajada": "Una jueza civil fijó una indemnización por daño psicológico y moral porque el hombre no participó en la crianza; el reclamo propio de la madre fue rechazado",
+"fecha": "2026-11-28T18:45:50+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"4049c6b2b3e7": {
+"id": "4049c6b2b3e7",
+"diario": "ole",
+"url": "https://www.ole.com.ar/futbol-internacional/espana/julian-alvarez-atletico-madrid-gol-liga-espana_0_NkeX6zt1pG.html",
+"titulo": "Gol de Julián Álvarez y la mala racha que empieza a torcer en Atlético de Madrid",
+"bajada": "La Araña marcó contra Elche su segundo gol en la Liga de España y de manera consecutiva tras el que hizo en Champions.",
+"fecha": "2026-11-28T18:43:12+00:00",
+"seccion": "futbol-internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ole/rss:ultimo",
+"ole/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "futbol_exterior",
+"home_mejor_pos": 30
+},
 "6ce4f304a62f": {
 "id": "6ce4f304a62f",
 "diario": "ole",
@@ -14,7 +267,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -23,7 +276,7 @@
 "diario": "lanacion",
 "url": "https://www.lanacion.com.ar/seguridad/atacaron-a-una-automovilista-para-robar-su-celular-y-fueron-detenidos-en-una-estacion-del-nid28112026/",
 "titulo": "Atacaron a una automovilista para robar su celular y fueron detenidos en una estación del subterráneo",
-"bajada": "",
+"bajada": "Personal de la Policía de la Ciudad atrapó a tres delincuentes en el barrio de Balvanera",
 "fecha": "2026-11-28T18:34:38+00:00",
 "seccion": "seguridad",
 "palabras_clave": [
@@ -32,11 +285,12 @@
 ],
 "edicion_impresa": false,
 "fuentes": [
-"lanacion/sitemap:sitemap"
+"lanacion/sitemap:sitemap",
+"lanacion/rss:ultimo"
 ],
-"titulo_de": "sitemap",
+"titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:seguridad"
 },
@@ -55,26 +309,28 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 51
 },
 "1972e3dc17e6": {
 "id": "1972e3dc17e6",
 "diario": "perfil",
 "url": "https://www.perfil.com/politica/quirno-iniciamos-cinco-procesos-sancionatorios-ante-nuevas-empresas-que-siguen-con-mecanismos-ilegales-para-explotar-petroleo-en-malvinas-apWbw4O2Ybv3",
 "titulo": "Quirno: “Iniciamos cinco procesos sancionatorios a empresas que siguen la explotación ilegal de petróleo en Malvinas”",
-"bajada": "",
+"bajada": "Para el canciller, que el Tribunal \"haya reconocido que hay una disputa de soberanía por Malvinas es un triunfo\". Los detalles de la reacción del Gobierno ante el fallo. Leer más",
 "fecha": "2026-11-28T18:32:41+00:00",
 "seccion": "politica",
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"perfil/sitemap:sitemap"
+"perfil/sitemap:sitemap",
+"perfil/rss:ultimo"
 ],
-"titulo_de": "sitemap",
+"titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 76
@@ -87,7 +343,9 @@
 "bajada": "Un pedido gremial exigió frenar la desregulación sobre la gestión de estos productos. Además, denunciaron que se deja sin fiscalizar insumos sensibles para la práctica médica.",
 "fecha": "2026-11-28T18:30:18+00:00",
 "seccion": "politica",
-"palabras_clave": [],
+"palabras_clave": [
+"Política"
+],
 "edicion_impresa": false,
 "fuentes": [
 "ambito/rss:politica",
@@ -95,16 +353,17 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "sindicales",
-"motivo": "palabras:gremial"
+"motivo": "palabras:gremial",
+"home_mejor_pos": 73
 },
 "605260d164f3": {
 "id": "605260d164f3",
 "diario": "lanacion",
 "url": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-vivo-en-la-clasificacion-para-el-gran-premio-de-qatar-de-formula-1-nid28112026/",
 "titulo": "Franco Colapinto, en vivo, en la clasificación para el Gran Premio de Qatar de Fórmula 1",
-"bajada": "El piloto argentino busca su posición de salida para la carrera del domingo en Lusail",
+"bajada": "El piloto argentino partirá en la séptima fila en la carrera del domingo en el circuito de Lusail",
 "fecha": "2026-11-28T18:27:00+00:00",
 "seccion": "deportes",
 "palabras_clave": [
@@ -118,7 +377,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 15
@@ -142,11 +401,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "home_mejor_pos": 8,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "5fd24ad40540": {
 "id": "5fd24ad40540",
@@ -167,7 +426,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 24
@@ -187,7 +446,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -206,7 +465,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:policiales",
 "home_mejor_pos": 40
@@ -226,7 +485,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 52
@@ -246,10 +505,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
-"home_mejor_pos": 33
+"home_mejor_pos": 32
 },
 "9cefcbf55cb3": {
 "id": "9cefcbf55cb3",
@@ -269,9 +528,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
-"motivo": "seccion:ciencia"
+"motivo": "seccion:ciencia",
+"home_mejor_pos": 86
 },
 "f1438e9e81db": {
 "id": "f1438e9e81db",
@@ -288,10 +548,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 41
+"home_mejor_pos": 28
 },
 "59253259f90e": {
 "id": "59253259f90e",
@@ -308,7 +568,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:river-plate"
 },
@@ -331,7 +591,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 36
@@ -355,7 +615,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -375,7 +635,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 11
@@ -396,11 +656,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacionales",
 "home_mejor_pos": 9,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "ace911b3ee8c": {
 "id": "ace911b3ee8c",
@@ -421,9 +681,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
-"motivo": "seccion:el-mundo"
+"motivo": "seccion:el-mundo",
+"home_mejor_pos": 25
 },
 "485c196c19d7": {
 "id": "485c196c19d7",
@@ -440,10 +701,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:tecnologia",
-"home_mejor_pos": 114
+"home_mejor_pos": 111
 },
 "5c4d80425049": {
 "id": "5c4d80425049",
@@ -460,7 +721,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 103
@@ -480,7 +741,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 76
@@ -500,7 +761,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -519,7 +780,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -542,7 +803,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -565,7 +826,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -585,7 +846,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -608,7 +869,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 33
@@ -632,7 +893,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 16
@@ -658,7 +919,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "palabras:1",
 "home_mejor_pos": 34
@@ -679,7 +940,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 77
@@ -700,7 +961,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:river-plate"
 },
@@ -723,7 +984,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 18
@@ -747,9 +1008,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 19
 },
 "38b3537233d4": {
 "id": "38b3537233d4",
@@ -766,7 +1028,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:policiales",
 "home_mejor_pos": 42
@@ -787,7 +1049,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 19
@@ -807,7 +1069,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -828,11 +1090,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 1,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "35c222779d13": {
 "id": "35c222779d13",
@@ -849,7 +1111,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:estudiantes"
 },
@@ -868,7 +1130,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -887,7 +1149,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -909,7 +1171,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-primera"
 },
@@ -929,7 +1191,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
 "home_mejor_pos": 43
@@ -950,7 +1212,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 36
@@ -970,7 +1232,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 16
@@ -991,7 +1253,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 17
@@ -1012,7 +1274,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1037,7 +1299,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -1057,10 +1319,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 28
+"home_mejor_pos": 27
 },
 "dc1baf3aa8a3": {
 "id": "dc1baf3aa8a3",
@@ -1077,7 +1339,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 57
@@ -1087,7 +1349,7 @@
 "diario": "perfil",
 "url": "https://www.perfil.com/internacional/christa-pike-hoy-aislada-con-dolores-insoportables-mientras-sus-abogados-exigen-que-la-atiendan-especialistas-en-trauma-y-tortura-a8upa7G9nxSO",
 "titulo": "Christa Pike, hoy: aislada, con dolores \"insoportables\", mientras sus abogados exigen que la atiendan especialistas en trauma y tortura",
-"bajada": "Está en un sector de enfermeria del Centro de Rehabilitación Debra K. Johnson, en la prisión de Nashville. El gobernador de Tennessee, Bill Lee, suspendió las ejecuciones hasta fin de año, pero su condena a muerte sigue vigente. La estrategia…",
+"bajada": "Está en un sector de enfermería del Centro de Rehabilitación Debra K. Johnson, en Nashville. El gobernador de Tennessee, Bill Lee, suspendió las ejecuciones hasta fin de año, pero su condena a muerte sigue vigente. La estrategia de sus abogados.…",
 "fecha": "2026-11-28T17:20:37+00:00",
 "seccion": "internacional",
 "palabras_clave": [],
@@ -1099,11 +1361,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional",
 "home_mejor_pos": 6,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "2e332afcaab8": {
 "id": "2e332afcaab8",
@@ -1124,7 +1386,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 23
@@ -1148,7 +1410,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -1169,7 +1431,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 11
@@ -1189,7 +1451,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacionales"
 },
@@ -1212,7 +1474,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -1232,7 +1494,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:estudiantes",
 "home_mejor_pos": 25
@@ -1253,7 +1515,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1273,7 +1535,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -1296,7 +1558,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1319,7 +1581,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -1342,7 +1604,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1366,11 +1628,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "palabras:2",
 "home_mejor_pos": 1,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "f257a3a2f623": {
 "id": "f257a3a2f623",
@@ -1391,7 +1653,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 26
@@ -1411,7 +1673,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes"
 },
@@ -1430,7 +1692,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1450,7 +1712,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 40
@@ -1470,7 +1732,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -1489,7 +1751,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:estudiantes"
 },
@@ -1509,7 +1771,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario",
 "home_mejor_pos": 81
@@ -1529,7 +1791,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -1548,7 +1810,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1570,10 +1832,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
-"home_mejor_pos": 151
+"home_mejor_pos": 149
 },
 "d49e247af82e": {
 "id": "d49e247af82e",
@@ -1595,7 +1857,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1617,7 +1879,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo"
 },
@@ -1637,7 +1899,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -1660,10 +1922,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
-"home_mejor_pos": 29
+"home_mejor_pos": 27
 },
 "e9a52d4fdc3b": {
 "id": "e9a52d4fdc3b",
@@ -1684,7 +1946,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 13
@@ -1705,7 +1967,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacionales",
 "home_mejor_pos": 12
@@ -1725,7 +1987,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1747,7 +2009,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo"
 },
@@ -1766,7 +2028,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 17
@@ -1790,10 +2052,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 40
+"home_mejor_pos": 39
 },
 "0fcd352dd5ad": {
 "id": "0fcd352dd5ad",
@@ -1814,7 +2076,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 18
@@ -1834,7 +2096,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1854,7 +2116,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -1873,7 +2135,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -1892,10 +2154,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 55
+"home_mejor_pos": 54
 },
 "73db611220bf": {
 "id": "73db611220bf",
@@ -1916,7 +2178,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 21
@@ -1939,7 +2201,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -1958,7 +2220,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 52
@@ -1982,7 +2244,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -2001,7 +2263,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 53
@@ -2021,7 +2283,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 24
@@ -2046,7 +2308,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 34,
@@ -2073,7 +2335,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 16
@@ -2097,7 +2359,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -2120,7 +2382,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 14
@@ -2140,7 +2402,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -2160,7 +2422,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas",
 "home_mejor_pos": 54
@@ -2180,7 +2442,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 71
@@ -2200,7 +2462,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -2221,7 +2483,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -2265,6 +2527,26 @@
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
+"320ab77f1d12": {
+"id": "320ab77f1d12",
+"diario": "perfil",
+"url": "https://www.perfil.com/deportes/colapinto-y-gasly-quedaron-eliminados-en-q2-largaran-14-y-12-este-domingo-en-el-gran-premio-del-qatar-azVK90l6nuVp",
+"titulo": "Colapinto y Gasly quedaron eliminados en Q2: largarán 14° y 12° este domingo en el Gran Premio del Qatar",
+"bajada": "El piloto argentino ya había quedado al filo del primer corte en Lusail, mejoró en la vuelta final de la Q2, pero a los Alpine no les alcanzó para avanzar más allá allá. Leer más",
+"fecha": "2026-11-28T16:16:01+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-28T19:01:25+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
+},
 "fcce02c7a27a": {
 "id": "fcce02c7a27a",
 "diario": "lanacion",
@@ -2284,7 +2566,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -2303,7 +2585,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -2322,7 +2604,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 18
@@ -2344,7 +2626,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-primera"
 },
@@ -2367,7 +2649,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -2386,7 +2668,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -2406,7 +2688,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-ascenso",
 "home_mejor_pos": 48
@@ -2426,7 +2708,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 56
@@ -2448,28 +2730,29 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 2,
-"home_top10_corridas": 2
+"home_top10_corridas": 3
 },
 "7f7480f49e30": {
 "id": "7f7480f49e30",
 "diario": "clarin",
 "url": "https://www.clarin.com/deportes/tension-veron-tapia-cena-conmebol-previa-final-copa-libertadores_0_X9GCwiSmib.html",
 "titulo": "Tensión entre Verón y Tapia en la cena de Conmebol previa a la final de la Copa Libertadores",
-"bajada": "",
+"bajada": "Los dirigentes compartieron la mesa principal durante la cena de gala de la Conmebol en Montevideo, pero mantuvieron una marcada distancia. Apenas intercambiaron un saludo de compromiso y no volvieron a interactuar a lo largo de toda la velada previa…",
 "fecha": "2026-11-28T16:00:00+00:00",
 "seccion": "deportes",
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"clarin/sitemap:sitemap"
+"clarin/sitemap:sitemap",
+"clarin/rss:deportes"
 ],
-"titulo_de": "sitemap",
+"titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "home_mejor_pos": 39
@@ -2489,10 +2772,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 153
+"home_mejor_pos": 152
 },
 "4b79065ced89": {
 "id": "4b79065ced89",
@@ -2509,7 +2792,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -2528,7 +2811,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2547,7 +2830,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -2568,7 +2851,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 58
@@ -2588,7 +2871,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -2607,7 +2890,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2629,7 +2912,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:autos",
 "home_mejor_pos": 59
@@ -2652,7 +2935,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -2672,11 +2955,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 4,
-"home_top10_corridas": 2
+"home_top10_corridas": 3
 },
 "2dd56e1dec79": {
 "id": "2dd56e1dec79",
@@ -2694,7 +2977,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:tenis",
 "home_mejor_pos": 74
@@ -2715,7 +2998,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura",
 "home_mejor_pos": 69
@@ -2741,7 +3024,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -2761,7 +3044,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:river-plate",
 "home_mejor_pos": 25
@@ -2782,7 +3065,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 84
@@ -2803,7 +3086,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario",
 "home_mejor_pos": 78
@@ -2827,7 +3110,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 20
@@ -2849,11 +3132,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 6,
-"home_top10_corridas": 2
+"home_top10_corridas": 3
 },
 "72a6c2bdb702": {
 "id": "72a6c2bdb702",
@@ -2871,7 +3154,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 35
@@ -2895,7 +3178,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores,futbol"
 },
@@ -2918,7 +3201,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -2940,7 +3223,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
 "home_mejor_pos": 67
@@ -2961,7 +3244,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 82
@@ -2982,7 +3265,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "palabras:1"
 },
@@ -3003,7 +3286,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:river-plate",
 "home_mejor_pos": 81
@@ -3026,7 +3309,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3045,7 +3328,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura",
 "home_mejor_pos": 80
@@ -3066,7 +3349,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:boca",
 "home_mejor_pos": 82
@@ -3090,7 +3373,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol,gol+salvo_campeon:campeon",
 "home_mejor_pos": 26
@@ -3110,7 +3393,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america"
 },
@@ -3131,9 +3414,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
-"motivo": "seccion:politica"
+"motivo": "seccion:politica",
+"home_mejor_pos": 34
 },
 "5f72d6f1e0ae": {
 "id": "5f72d6f1e0ae",
@@ -3154,7 +3438,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 10,
@@ -3177,7 +3461,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3197,7 +3481,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 36
@@ -3221,7 +3505,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol",
 "home_mejor_pos": 34
@@ -3243,7 +3527,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 51
@@ -3267,7 +3551,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 11,
@@ -3294,7 +3578,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 19
@@ -3315,7 +3599,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 15
@@ -3341,7 +3625,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 29
@@ -3361,7 +3645,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 52
@@ -3383,7 +3667,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 53,
@@ -3407,7 +3691,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:river-plate",
 "home_mejor_pos": 73
@@ -3428,11 +3712,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "home_mejor_pos": 3,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "4c0e52e3ffa0": {
 "id": "4c0e52e3ffa0",
@@ -3449,7 +3733,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -3468,7 +3752,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 33
@@ -3490,11 +3774,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional",
 "home_mejor_pos": 1,
-"home_top10_corridas": 3,
+"home_top10_corridas": 4,
 "titulos_anteriores": [
 "Caso Ueno: se entregó al exministro de Economía de Paraguay, Carlos Fernández, y está en la Fiscalía para declarar"
 ]
@@ -3515,7 +3799,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:estudiantes",
 "home_mejor_pos": 25
@@ -3536,7 +3820,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 16
@@ -3557,7 +3841,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 30
@@ -3579,7 +3863,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 54,
@@ -3602,7 +3886,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -3621,7 +3905,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:estudiantes"
 },
@@ -3640,7 +3924,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -3659,7 +3943,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -3680,11 +3964,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 8,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "5db46258f963": {
 "id": "5db46258f963",
@@ -3705,7 +3989,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -3727,7 +4011,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -3746,7 +4030,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T18:37:33+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 34
@@ -3766,7 +4050,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 3,
@@ -3791,7 +4075,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 18
@@ -3812,7 +4096,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas",
 "home_mejor_pos": 56
@@ -3832,7 +4116,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -3851,7 +4135,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3870,7 +4154,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3889,7 +4173,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 127
@@ -3912,7 +4196,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "palabras:1",
 "home_mejor_pos": 36
@@ -3933,7 +4217,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 39
@@ -3953,7 +4237,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america"
 },
@@ -3973,7 +4257,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "palabras:1"
 },
@@ -3994,11 +4278,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 2,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "adfe2508cdb6": {
 "id": "adfe2508cdb6",
@@ -4019,11 +4303,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 2,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "8201fbc9baa8": {
 "id": "8201fbc9baa8",
@@ -4041,7 +4325,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:legislatura portena"
 },
@@ -4063,7 +4347,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:energia",
 "home_mejor_pos": 14
@@ -4083,10 +4367,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
-"home_mejor_pos": 133,
+"home_mejor_pos": 130,
 "titulos_anteriores": [
 "Franco Colapinto enfrenta la última práctica del GP de Qatar de Fórmula 1: todo lo que tenés que saber"
 ]
@@ -4110,7 +4394,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 10,
@@ -4132,11 +4416,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 3,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "e15882b98e97": {
 "id": "e15882b98e97",
@@ -4153,7 +4437,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 58
@@ -4173,7 +4457,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -4193,11 +4477,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "home_mejor_pos": 7,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "2eac16072ca1": {
 "id": "2eac16072ca1",
@@ -4215,7 +4499,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:3"
 },
@@ -4238,7 +4522,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -4258,7 +4542,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario",
 "home_mejor_pos": 80
@@ -4280,7 +4564,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -4299,7 +4583,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 17
@@ -4323,7 +4607,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -4346,7 +4630,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 8,
@@ -4371,7 +4655,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 51
@@ -4392,7 +4676,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 1,
@@ -4417,7 +4701,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 17
@@ -4437,7 +4721,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -4456,7 +4740,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados"
 },
@@ -4477,7 +4761,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 40
@@ -4497,7 +4781,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 18
@@ -4518,7 +4802,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 27
@@ -4542,7 +4826,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol,river"
 },
@@ -4582,7 +4866,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -4601,7 +4885,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario"
 },
@@ -4609,8 +4893,8 @@
 "id": "b1a708f012b4",
 "diario": "ambito",
 "url": "https://www.ambito.com/deportes/estudiantes-va-su-quinta-copa-libertadores-palmeiras-horario-donde-ver-la-final-y-probables-formaciones-n6350315",
-"titulo": "Estudiantes va por su quinta Copa Libertadores ante Palmeiras: horario, dónde ver la final y probables formaciones",
-"bajada": "El Pincha buscará una nueva consagración continental en el estadio Centenario de Montevideo. Se espera la presencia de unos 30.000 hinchas del conjunto platense en Uruguay.",
+"titulo": "Estudiantes va por su quinta Copa Libertadores ante Palmeiras: miles de hinchas llegaron al estadio",
+"bajada": "El Pincha buscará una nueva consagración continental en el Centenario de Montevideo. Se espera la presencia de unos 30.000 simpatizantes del conjunto platense en Uruguay.",
 "fecha": "2026-11-28T12:59:00+00:00",
 "seccion": "deportes",
 "palabras_clave": [
@@ -4623,10 +4907,13 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
-"home_mejor_pos": 37
+"home_mejor_pos": 26,
+"titulos_anteriores": [
+"Estudiantes va por su quinta Copa Libertadores ante Palmeiras: horario, dónde ver la final y probables formaciones"
+]
 },
 "fb3c625bf673": {
 "id": "fb3c625bf673",
@@ -4647,7 +4934,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 20
@@ -4668,7 +4955,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas"
 },
@@ -4689,7 +4976,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica"
 },
@@ -4708,7 +4995,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados"
 },
@@ -4729,7 +5016,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 22
@@ -4751,7 +5038,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica"
 },
@@ -4772,7 +5059,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica"
 },
@@ -4791,7 +5078,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:independiente,torneo"
 },
@@ -4810,7 +5097,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -4832,7 +5119,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -4853,7 +5140,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
 "home_mejor_pos": 35
@@ -4876,11 +5163,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 7,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "6680664cf3fe": {
 "id": "6680664cf3fe",
@@ -4897,7 +5184,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -4917,7 +5204,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes",
 "home_mejor_pos": 45
@@ -4938,7 +5225,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 35
@@ -4960,7 +5247,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-primera",
 "home_mejor_pos": 23
@@ -4981,7 +5268,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -5002,7 +5289,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 24
@@ -5024,7 +5311,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
 "home_mejor_pos": 25
@@ -5046,7 +5333,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "titulos_anteriores": [
@@ -5069,7 +5356,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes",
 "home_mejor_pos": 47
@@ -5089,7 +5376,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -5108,7 +5395,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba",
 "home_mejor_pos": 67
@@ -5131,7 +5418,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -5151,7 +5438,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:afa",
 "home_mejor_pos": 26
@@ -5172,7 +5459,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -5191,7 +5478,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -5210,7 +5497,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 17,
@@ -5235,7 +5522,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 29
@@ -5259,7 +5546,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol,river",
 "home_mejor_pos": 33
@@ -5280,7 +5567,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:turismo"
 },
@@ -5299,7 +5586,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 19
@@ -5323,7 +5610,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 9,
@@ -5345,7 +5632,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 85
@@ -5365,7 +5652,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 18
@@ -5387,7 +5674,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-primera",
 "home_mejor_pos": 22
@@ -5408,7 +5695,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:legislatura portena"
 },
@@ -5429,7 +5716,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 51,
@@ -5494,7 +5781,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T16:37:22+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -5514,11 +5801,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 1,
-"home_top10_corridas": 4
+"home_top10_corridas": 5
 },
 "7c3f6216dd0d": {
 "id": "7c3f6216dd0d",
@@ -5538,7 +5825,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T14:37:15+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
 "home_mejor_pos": 70
@@ -5562,7 +5849,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 8,
@@ -5584,7 +5871,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes",
 "home_mejor_pos": 35
@@ -5605,11 +5892,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 7,
-"home_top10_corridas": 4
+"home_top10_corridas": 5
 },
 "4835f0239ad1": {
 "id": "4835f0239ad1",
@@ -5630,7 +5917,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 20
@@ -5653,7 +5940,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 34
@@ -5674,7 +5961,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 52
@@ -5694,7 +5981,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 4,
@@ -5716,7 +6003,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes",
 "home_mejor_pos": 33
@@ -5737,7 +6024,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -5756,7 +6043,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 53
@@ -5780,11 +6067,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 2,
-"home_top10_corridas": 4
+"home_top10_corridas": 5
 },
 "9f2ccd268b7d": {
 "id": "9f2ccd268b7d",
@@ -5802,7 +6089,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -5825,7 +6112,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores,futbol"
 },
@@ -5847,7 +6134,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 25
@@ -5867,7 +6154,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 76
@@ -5888,7 +6175,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 41
@@ -5912,7 +6199,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "home_mejor_pos": 83
@@ -5933,11 +6220,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 1,
-"home_top10_corridas": 4
+"home_top10_corridas": 5
 },
 "615704203e5d": {
 "id": "615704203e5d",
@@ -5958,7 +6245,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol",
 "home_mejor_pos": 13
@@ -5980,7 +6267,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 22
@@ -6004,7 +6291,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:tecnologia",
 "home_mejor_pos": 84
@@ -6026,7 +6313,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 54
@@ -6047,7 +6334,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba",
 "home_mejor_pos": 4,
@@ -6068,7 +6355,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america"
 },
@@ -6087,7 +6374,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america"
 },
@@ -6109,7 +6396,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 84
@@ -6130,7 +6417,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:copa libertadores",
 "home_mejor_pos": 54
@@ -6150,7 +6437,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 56
@@ -6171,7 +6458,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes",
 "home_mejor_pos": 53
@@ -6196,7 +6483,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -6217,7 +6504,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 58
@@ -6237,7 +6524,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca,futbol+salvo_local:boca"
 },
@@ -6256,7 +6543,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:caba,palermo"
 },
@@ -6276,7 +6563,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 29
@@ -6298,7 +6585,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-primera",
 "home_mejor_pos": 32
@@ -6319,7 +6606,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 19
@@ -6339,7 +6626,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -6361,7 +6648,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:seguridad",
 "home_mejor_pos": 16
@@ -6384,10 +6671,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 15
+"home_mejor_pos": 14
 },
 "9cba31e98761": {
 "id": "9cba31e98761",
@@ -6405,7 +6692,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:negocios"
 },
@@ -6425,7 +6712,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:negocios"
 },
@@ -6448,11 +6735,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 3,
-"home_top10_corridas": 4
+"home_top10_corridas": 5
 },
 "e56c7917a427": {
 "id": "e56c7917a427",
@@ -6470,7 +6757,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6490,7 +6777,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6510,7 +6797,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6530,7 +6817,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6550,7 +6837,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6570,7 +6857,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6590,7 +6877,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6610,7 +6897,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6630,7 +6917,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6649,7 +6936,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6668,7 +6955,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6687,7 +6974,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6706,7 +6993,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6725,7 +7012,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6744,7 +7031,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6764,7 +7051,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6786,7 +7073,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 47
@@ -6806,7 +7093,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6825,7 +7112,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6844,7 +7131,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6863,7 +7150,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6882,7 +7169,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6901,7 +7188,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6920,7 +7207,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6939,7 +7226,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6958,7 +7245,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6977,7 +7264,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -6996,7 +7283,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7015,7 +7302,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7034,7 +7321,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7053,7 +7340,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7072,7 +7359,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7092,7 +7379,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 28
@@ -7112,7 +7399,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -7132,7 +7419,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T12:36:49+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 25
@@ -7152,7 +7439,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:36:40+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:river"
 },
@@ -7171,7 +7458,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7194,7 +7481,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:salud",
 "home_mejor_pos": 62
@@ -7214,7 +7501,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7233,7 +7520,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7252,7 +7539,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 26
@@ -7272,7 +7559,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7292,7 +7579,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 6,
@@ -7313,7 +7600,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario"
 },
@@ -7321,7 +7608,7 @@
 "id": "1a818c1eae8f",
 "diario": "infobae",
 "url": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
-"titulo": "Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y posibles formaciones",
+"titulo": "Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y formaciones",
 "bajada": "Desde las 17 en el estadio Centenario de Montevideo, el Pincha buscará el quinto trofeo continental de su historia",
 "fecha": "2026-11-28T10:15:09+00:00",
 "seccion": "deportes",
@@ -7332,9 +7619,12 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
-"motivo": "seccion:deportes+palabras:copa libertadores"
+"motivo": "seccion:deportes+palabras:copa libertadores",
+"titulos_anteriores": [
+"Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y posibles formaciones"
+]
 },
 "17915321f91c": {
 "id": "17915321f91c",
@@ -7355,7 +7645,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7377,7 +7667,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 8,
@@ -7398,7 +7688,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario"
 },
@@ -7417,7 +7707,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -7425,7 +7715,7 @@
 "id": "f35aa8ce063d",
 "diario": "infobae",
 "url": "https://www.infobae.com/deportes/2026/11/28/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-qatar-de-formula-1-hora-tv-y-lo-que-hay-que-saber/",
-"titulo": "Franco Colapinto avanzó con lo justo a la Q2 de la clasificación del Gran Premio de Qatar de Fórmula 1",
+"titulo": "Franco Colapinto no tuvo una buena clasificación y largará 14° el Gran Premio de Qatar de Fórmula 1",
 "bajada": "El argentino se ubicó en el fondo y Pierre Gasly se posicionó 14°, apenas dos décimas más rápido que su compañero",
 "fecha": "2026-11-28T10:09:04+00:00",
 "seccion": "deportes",
@@ -7436,13 +7726,14 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "titulos_anteriores": [
 "Antes de la clasificación, Colapinto afrontará la última práctica del Gran Premio de Qatar de Fórmula 1: hora, TV y lo que hay que saber",
 "Antes de la clasificación, Colapinto afronta la última práctica del Gran Premio de Qatar de Fórmula 1",
-"Antes de la clasificación, Alpine no tuvo una buena práctica: Franco Colapinto quedó 16° en el GP de Qatar"
+"Antes de la clasificación, Alpine no tuvo una buena práctica: Franco Colapinto quedó 16° en el GP de Qatar",
+"Franco Colapinto avanzó con lo justo a la Q2 de la clasificación del Gran Premio de Qatar de Fórmula 1"
 ]
 },
 "52f6ee3dbc73": {
@@ -7460,7 +7751,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7479,7 +7770,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7498,7 +7789,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7517,7 +7808,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -7537,7 +7828,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario"
 },
@@ -7557,7 +7848,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:futbol-internacional+salvo_local:estudiantes",
 "home_mejor_pos": 20
@@ -7581,7 +7872,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "sindicales",
 "motivo": "palabras:docentes",
 "home_mejor_pos": 14
@@ -7601,7 +7892,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -7622,7 +7913,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 51
@@ -7646,7 +7937,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7669,7 +7960,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7692,7 +7983,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7711,7 +8002,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -7734,7 +8025,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 97
@@ -7758,7 +8049,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 96
@@ -7778,7 +8069,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -7801,7 +8092,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -7821,7 +8112,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -7841,7 +8132,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 44
@@ -7862,7 +8153,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -7883,7 +8174,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:porteno",
 "home_mejor_pos": 56
@@ -7904,7 +8195,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 53
@@ -7924,7 +8215,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:tecnologia"
 },
@@ -7944,7 +8235,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 25
@@ -7965,7 +8256,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 35
@@ -7985,7 +8276,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:policiales",
 "home_mejor_pos": 29
@@ -8006,7 +8297,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 36
@@ -8027,7 +8318,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "home_mejor_pos": 40
@@ -8047,7 +8338,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -8068,7 +8359,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -8088,7 +8379,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:torneo",
 "home_mejor_pos": 30
@@ -8109,7 +8400,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 37
@@ -8130,7 +8421,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:river",
 "home_mejor_pos": 42
@@ -8151,7 +8442,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "seccion:ciudades",
 "home_mejor_pos": 65
@@ -8171,7 +8462,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -8191,7 +8482,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:energia-y-mineria",
 "home_mejor_pos": 47
@@ -8211,7 +8502,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -8230,7 +8521,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 89
@@ -8250,7 +8541,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura",
 "home_mejor_pos": 40
@@ -8271,7 +8562,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 34
@@ -8291,7 +8582,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 52
@@ -8315,7 +8606,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 10,
@@ -8339,7 +8630,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 45
@@ -8363,7 +8654,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -8385,7 +8676,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 22
@@ -8407,7 +8698,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica",
 "home_mejor_pos": 53
@@ -8429,7 +8720,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional",
 "home_mejor_pos": 15
@@ -8453,7 +8744,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -8473,7 +8764,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:rural",
 "home_mejor_pos": 100
@@ -8497,7 +8788,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T10:32:59+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -8517,11 +8808,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 3,
-"home_top10_corridas": 6
+"home_top10_corridas": 7
 },
 "b3199fc663a4": {
 "id": "b3199fc663a4",
@@ -8539,7 +8830,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:rural",
 "home_mejor_pos": 102
@@ -8559,7 +8850,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -8578,7 +8869,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:rural",
 "home_mejor_pos": 101
@@ -8602,7 +8893,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 41
@@ -8623,7 +8914,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:ciudad de buenos aires",
 "home_mejor_pos": 47,
@@ -8646,7 +8937,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:rural",
 "home_mejor_pos": 104
@@ -8666,7 +8957,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:rural",
 "home_mejor_pos": 103
@@ -8687,7 +8978,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 94
@@ -8708,7 +8999,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 95
@@ -8729,7 +9020,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 99
@@ -8749,7 +9040,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -8768,7 +9059,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 54
@@ -8792,7 +9083,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba"
 },
@@ -8815,7 +9106,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -8835,7 +9126,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 100
@@ -8856,7 +9147,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -8876,7 +9167,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -8896,7 +9187,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -8916,7 +9207,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:porteno"
 },
@@ -8936,7 +9227,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -8956,7 +9247,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -8976,7 +9267,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -9015,7 +9306,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 81
@@ -9035,7 +9326,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 2,
@@ -9056,7 +9347,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 2,
@@ -9080,7 +9371,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 24
@@ -9104,7 +9395,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 18
@@ -9125,7 +9416,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:3"
 },
@@ -9145,7 +9436,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -9166,7 +9457,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores",
 "titulos_anteriores": [
@@ -9189,7 +9480,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 11
@@ -9213,7 +9504,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9232,7 +9523,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america"
 },
@@ -9251,7 +9542,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 34
@@ -9271,7 +9562,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 32
@@ -9292,7 +9583,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9311,7 +9602,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 82
@@ -9331,7 +9622,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores"
 },
@@ -9350,7 +9641,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -9369,7 +9660,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores,torneo"
 },
@@ -9388,7 +9679,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -9407,7 +9698,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -9426,7 +9717,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores,gol"
 },
@@ -9445,7 +9736,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -9468,7 +9759,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 27
@@ -9489,7 +9780,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 92
@@ -9509,7 +9800,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9528,7 +9819,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9547,7 +9838,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9566,7 +9857,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9585,7 +9876,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -9604,7 +9895,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1"
 },
@@ -9623,7 +9914,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -9642,7 +9933,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -9662,7 +9953,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 93
@@ -9682,7 +9973,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -9701,7 +9992,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -9721,7 +10012,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 33
@@ -9741,7 +10032,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -9760,7 +10051,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -9779,7 +10070,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -9799,7 +10090,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 95
@@ -9819,7 +10110,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -9838,7 +10129,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 16
@@ -9859,7 +10150,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas",
 "home_mejor_pos": 16,
@@ -9884,7 +10175,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional",
 "home_mejor_pos": 45
@@ -9906,7 +10197,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 40
@@ -9947,7 +10238,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T08:36:23+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores"
 },
@@ -9967,7 +10258,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas"
 },
@@ -9986,7 +10277,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10006,7 +10297,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas"
 },
@@ -10028,7 +10319,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 58
@@ -10051,7 +10342,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 48
@@ -10074,7 +10365,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 31
@@ -10098,7 +10389,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10117,7 +10408,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba,ciudad de buenos aires,conurbano",
 "titulos_anteriores": [
@@ -10140,7 +10431,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 27
@@ -10161,7 +10452,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 23
@@ -10182,7 +10473,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 26
@@ -10203,7 +10494,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 22
@@ -10227,7 +10518,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -10247,7 +10538,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 42
@@ -10268,7 +10559,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 79
@@ -10292,7 +10583,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 14
@@ -10313,7 +10604,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 15
@@ -10334,7 +10625,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas",
 "home_mejor_pos": 104
@@ -10354,7 +10645,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 17
@@ -10374,7 +10665,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10394,7 +10685,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas",
 "home_mejor_pos": 10,
@@ -10415,7 +10706,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 18
@@ -10435,7 +10726,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -10454,7 +10745,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -10473,7 +10764,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -10496,7 +10787,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:copa libertadores,independiente,river",
 "home_mejor_pos": 37
@@ -10516,7 +10807,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -10539,7 +10830,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol,torneo"
 },
@@ -10562,7 +10853,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca,futbol,torneo"
 },
@@ -10585,7 +10876,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10608,7 +10899,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10631,7 +10922,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10650,7 +10941,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 42
@@ -10671,7 +10962,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 20
@@ -10692,7 +10983,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 31
@@ -10713,7 +11004,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T06:36:10+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 31
@@ -10735,7 +11026,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 32
@@ -10759,7 +11050,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -10782,7 +11073,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 17
@@ -10804,10 +11095,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas",
-"home_mejor_pos": 126
+"home_mejor_pos": 124
 },
 "10f25ea6e7b3": {
 "id": "10f25ea6e7b3",
@@ -10826,10 +11117,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas",
-"home_mejor_pos": 125
+"home_mejor_pos": 123
 },
 "2744c8455457": {
 "id": "2744c8455457",
@@ -10850,7 +11141,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -10873,7 +11164,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -10896,7 +11187,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -10919,7 +11210,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -10941,7 +11232,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 66
@@ -10964,7 +11255,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 67
@@ -10987,7 +11278,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 68
@@ -11008,7 +11299,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 19
@@ -11030,7 +11321,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -11052,7 +11343,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 20
@@ -11072,7 +11363,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior",
 "home_mejor_pos": 4,
@@ -11094,7 +11385,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 83
@@ -11115,7 +11406,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 84,
@@ -11147,7 +11438,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11171,7 +11462,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -11196,7 +11487,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11216,7 +11507,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca,independiente,racing",
 "home_mejor_pos": 85
@@ -11236,7 +11527,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura",
 "home_mejor_pos": 29
@@ -11256,7 +11547,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "titulos_anteriores": [
@@ -11279,7 +11570,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 1,
@@ -11303,7 +11594,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "diario"
 },
@@ -11323,7 +11614,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:columnistas",
 "home_mejor_pos": 9,
@@ -11347,7 +11638,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 63
@@ -11370,7 +11661,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 61
@@ -11393,7 +11684,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11415,7 +11706,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11437,7 +11728,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 13
@@ -11482,7 +11773,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 67
@@ -11506,7 +11797,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11529,7 +11820,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -11551,7 +11842,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 64
@@ -11572,7 +11863,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -11594,7 +11885,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 44
@@ -11618,7 +11909,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -11640,7 +11931,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11660,7 +11951,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -11682,7 +11973,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2"
 },
@@ -11704,7 +11995,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -11724,7 +12015,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 25
@@ -11747,7 +12038,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1"
 },
@@ -11791,7 +12082,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -11813,7 +12104,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 32
@@ -11836,7 +12127,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 11
@@ -11881,7 +12172,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 71
@@ -11902,7 +12193,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -11922,7 +12213,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba",
 "home_mejor_pos": 36
@@ -11945,7 +12236,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 41
@@ -11968,7 +12259,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12035,7 +12326,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12168,7 +12459,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:4",
 "home_mejor_pos": 29
@@ -12218,7 +12509,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "palabras:2",
 "home_mejor_pos": 30
@@ -12240,7 +12531,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 5,
@@ -12263,7 +12554,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 39
@@ -12285,7 +12576,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 12
@@ -12313,7 +12604,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 46
@@ -12335,7 +12626,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 40
@@ -12357,7 +12648,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12387,7 +12678,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "palabras:1",
 "home_mejor_pos": 10,
@@ -12410,7 +12701,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 5,
@@ -12433,7 +12724,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12454,7 +12745,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 15
@@ -12476,7 +12767,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 45
@@ -12498,7 +12789,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 42
@@ -12523,7 +12814,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 41
@@ -12550,7 +12841,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 43
@@ -12572,7 +12863,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12593,7 +12884,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1"
 },
@@ -12618,7 +12909,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:3",
 "home_mejor_pos": 26
@@ -12640,7 +12931,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 11
@@ -12665,7 +12956,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1"
 },
@@ -12686,7 +12977,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 28
@@ -12709,7 +13000,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 49
@@ -12733,7 +13024,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12752,7 +13043,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 52
@@ -12772,7 +13063,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 53
@@ -12796,7 +13087,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 21
@@ -12820,7 +13111,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "futbol",
 "motivo": "palabras:1"
 },
@@ -12843,7 +13134,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -12865,11 +13156,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 1,
-"home_top10_corridas": 9
+"home_top10_corridas": 10
 },
 "bcd81132e227": {
 "id": "bcd81132e227",
@@ -12892,7 +13183,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 4,
@@ -12916,11 +13207,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "palabras:2",
 "home_mejor_pos": 6,
-"home_top10_corridas": 9
+"home_top10_corridas": 10
 },
 "fef6558eeca1": {
 "id": "fef6558eeca1",
@@ -12940,7 +13231,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 9,
@@ -12964,7 +13255,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 13
@@ -12989,7 +13280,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:4",
 "home_mejor_pos": 27
@@ -13014,7 +13305,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 36
@@ -13037,11 +13328,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "palabras:1",
 "home_mejor_pos": 2,
-"home_top10_corridas": 9
+"home_top10_corridas": 10
 },
 "2f7c80f35f52": {
 "id": "2f7c80f35f52",
@@ -13058,7 +13349,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -13080,7 +13371,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -13102,7 +13393,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -13124,7 +13415,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 60,
@@ -13150,7 +13441,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -13172,7 +13463,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -13194,7 +13485,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -13213,7 +13504,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 22,
@@ -13240,7 +13531,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 14
@@ -13264,7 +13555,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 16
@@ -13288,7 +13579,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "sindicales",
 "motivo": "palabras:cgt",
 "home_mejor_pos": 18
@@ -13309,7 +13600,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1"
 },
@@ -13331,7 +13622,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "politica",
 "motivo": "palabras:4",
 "home_mejor_pos": 23
@@ -13354,10 +13645,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "economia",
 "motivo": "seccion:energia",
-"home_mejor_pos": 23
+"home_mejor_pos": 22
 },
 "52b637e9c04e": {
 "id": "52b637e9c04e",
@@ -13377,7 +13668,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opiniones",
 "home_mejor_pos": 32
@@ -13400,7 +13691,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opiniones",
 "home_mejor_pos": 34,
@@ -13426,7 +13717,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-28T04:35:51+00:00",
-"visto_ultimo": "2026-11-28T18:37:33+00:00",
+"visto_ultimo": "2026-11-28T19:01:25+00:00",
 "tema": "otros",
 "motivo": "seccion:opiniones",
 "home_mejor_pos": 36
