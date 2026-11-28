@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:05:13+00:00",
+ "actualizado": "2026-11-28T19:08:35+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -12,13 +12,8 @@
    "hasta": "2026-11-28T20:44:00-03:00",
    "zonas": [
     "Caba y alrededores",
-    "Ciudad de Buenos Aires",
     "Conurbano Norte y alrededores",
-    "Conurbano Oeste y alrededores",
-    "zona norte (Tigre)",
-    "zona norte (San Isidro)",
-    "zona oeste (Morón)",
-    "zona oeste (Pilar)"
+    "Conurbano Oeste y alrededores"
    ]
   }
  ],

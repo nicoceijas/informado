@@ -1,5 +1,5 @@
 {
- "inicio": "2026-11-28T19:03:58+00:00",
+ "inicio": "2026-11-28T19:07:17+00:00",
  "fuentes": {
   "clarin/home": {
    "enlaces": 127
@@ -54,7 +54,7 @@
    "viejas": 0
   },
   "clarin/sitemap:sitemap": {
-   "leidas": 831,
+   "leidas": 830,
    "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 446,
@@ -66,7 +66,7 @@
   "lanacion/rss:ultimo": {
    "leidas": 86,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 27,
    "viejas": 0
   },
@@ -85,7 +85,7 @@
    "viejas": 1
   },
   "lanacion/rss:mundo": {
-   "leidas": 30,
+   "leidas": 29,
    "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 3,
@@ -148,9 +148,9 @@
   },
   "infobae/rss:mundo": {
    "leidas": 100,
-   "nuevas": 0,
+   "nuevas": 1,
    "actualizadas": 0,
-   "excluidas": 81,
+   "excluidas": 80,
    "viejas": 0
   },
   "infobae/rss:sociedad": {
@@ -163,7 +163,7 @@
   "infobae/rss:deportes": {
    "leidas": 100,
    "nuevas": 0,
-   "actualizadas": 0,
+   "actualizadas": 1,
    "excluidas": 2,
    "viejas": 0
   },
@@ -230,10 +230,10 @@
    "viejas": 0
   },
   "perfil/sitemap:sitemap": {
-   "leidas": 488,
+   "leidas": 463,
    "nuevas": 0,
    "actualizadas": 0,
-   "excluidas": 211,
+   "excluidas": 199,
    "viejas": 0
   },
   "cronista/home": {
@@ -261,7 +261,7 @@
    "viejas": 0
   },
   "ole/home": {
-   "enlaces": 149
+   "enlaces": 150
   },
   "ole/rss:ultimo": {
    "leidas": 10,
@@ -278,7 +278,7 @@
    "viejas": 0
   },
   "ole/sitemap:sitemap": {
-   "leidas": 277,
+   "leidas": 278,
    "nuevas": 1,
    "actualizadas": 0,
    "excluidas": 31,
@@ -311,8 +311,8 @@
  },
  "totales": {
   "por_diario_7d": {
-   "infobae": 960,
-   "ole": 796,
+   "infobae": 961,
+   "ole": 797,
    "ambito": 682,
    "popular": 292,
    "lanacion": 1480,
@@ -323,16 +323,16 @@
   },
   "por_tema_7d": {
    "futbol": 1104,
-   "otros": 2858,
+   "otros": 2859,
    "economia": 1410,
    "ciudad": 216,
    "politica": 1245,
-   "internacionales": 896,
+   "internacionales": 897,
    "sindicales": 103
   },
   "errores": 0
  },
  "reclasificadas": 0,
  "descartadas": 0,
- "fin": "2026-11-28T19:04:58+00:00"
+ "fin": "2026-11-28T19:08:16+00:00"
 }
