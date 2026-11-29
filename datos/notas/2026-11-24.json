@@ -1506,7 +1506,7 @@
 "ambito/sitemap:sitemap"
 ],
 "visto_primero": "2026-11-25T03:34:31+00:00",
-"visto_ultimo": "2026-11-29T06:39:05+00:00",
+"visto_ultimo": "2026-11-29T08:39:20+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 33
@@ -12858,7 +12858,7 @@
 "lanacion/sitemap:sitemap"
 ],
 "visto_primero": "2026-11-24T18:59:23+00:00",
-"visto_ultimo": "2026-11-29T06:39:05+00:00",
+"visto_ultimo": "2026-11-29T08:39:20+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 100
@@ -14900,7 +14900,7 @@
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 3,
-"home_top10_corridas": 85
+"home_top10_corridas": 86
 },
 "6598dd125f27": {
 "id": "6598dd125f27",
@@ -16535,7 +16535,7 @@
 "lanacion/sitemap:sitemap"
 ],
 "visto_primero": "2026-11-24T18:59:23+00:00",
-"visto_ultimo": "2026-11-29T06:39:05+00:00",
+"visto_ultimo": "2026-11-29T08:39:20+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
 "home_mejor_pos": 140
@@ -28137,7 +28137,7 @@
 "ambito/sitemap:sitemap"
 ],
 "visto_primero": "2026-11-24T18:59:23+00:00",
-"visto_ultimo": "2026-11-29T06:39:05+00:00",
+"visto_ultimo": "2026-11-29T08:39:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
