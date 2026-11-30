@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-29T22:42:18+00:00",
+ "actualizado": "2026-11-30T00:42:38+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
  "amba": [],
  "zonas_vistas": [
-  "LA PAMPA: CHAPALEUFU - CONHELO - MARACO - PARERA - REALICO - TRENEL.",
-  "MENDOZA: SAN CARLOS - SAN RAFAEL - SANTA ROSA.",
-  "SAN LUIS: GDOR DUPUY - GRAL PEDERNERA - JUAN M.  DE PUEYRREDON."
+  "BUENOS AIRES: PUAN - VILLARINO. LA PAMPA: CALEU CALEU - HUCAL - LIHUEL CALEL.",
+  "CORDOBA: GRAL ROCA. SAN LUIS: GDOR DUPUY. LA PAMPA: CHAPALEUFU - MARACO - PARERA - REALICO - TRENEL.",
+  "MENDOZA: LA PAZ - SAN RAFAEL - SANTA ROSA."
  ],
  "avisos_leidos": 232,
  "control": {
@@ -18,9 +18,19 @@
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -35.9,
-     -65.1,
-     -35.0,
+     -39.1,
+     -64.8,
+     -38.1,
+     -63.1
+    ]
+   ],
+   [
+    "TORMENTAS SEVERAS",
+    "naranja",
+    [
+     -35.8,
+     -65.9,
+     -34.7,
      -63.4
     ]
    ],
@@ -28,20 +38,10 @@
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -34.4,
-     -69.0,
-     -33.6,
-     -68.0
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -34.8,
-     -66.6,
-     -33.6,
-     -64.9
+     -34.5,
+     -68.3,
+     -33.2,
+     -67.0
     ]
    ],
    [
