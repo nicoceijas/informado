@@ -1,4 +1,909 @@
 {
+"73b5810b9557": {
+"id": "73b5810b9557",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/la-carne-argentina-se-encamina-a-su-mejor-ano-de-exportaciones-en-mas-de-100-anos/",
+"titulo": "La carne argentina se encamina a su mejor año de exportaciones en más de 100 años",
+"bajada": "El país embarcó en octubre la segunda mayor cantidad mensual desde 2019, pero en el acumulado podría superar el volumen de 1924. China sigue siendo el principal destino, pero su peso relativo es cada vez menor por el crecimiento de…",
+"fecha": "2026-11-30T06:31:20+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"90dbf255abda": {
+"id": "90dbf255abda",
+"diario": "perfil",
+"url": "https://www.perfil.com/internacional/resultados-de-las-elecciones-en-espana-el-pp-gano-y-gobernara-con-vox-tras-una-participacion-record-aYofr9u61yd3",
+"titulo": "Resultados de las elecciones en España: el PP ganó y gobernará con Vox tras una participación récord",
+"bajada": "La fuerza de Alberto Núñez Feijóo encabezó los comicios del 29N y sellaría la mayoría absoluta junto a Vox, mientras el bloque progresista retrocedió en el Congreso. Leer más",
+"fecha": "2026-11-30T06:29:26+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/rss:mundo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional",
+"home_mejor_pos": 2,
+"home_top10_corridas": 1
+},
+"8603932e3dfd": {
+"id": "8603932e3dfd",
+"diario": "clarin",
+"url": "https://www.clarin.com/internacional/anne-igartiburu-57-anos-muerte-madre-ayudaba-voluntaria-rescate-picos-europa_0_vlQM6D4heN.html",
+"titulo": "Anne Igartiburu, 57 años, sobre la muerte de su madre mientras ayudaba a los demás: \"Estaba como voluntaria en un rescate en los Picos de Europa\"",
+"bajada": "",
+"fecha": "2026-11-30T06:29:03+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional"
+},
+"6874f43f670a": {
+"id": "6874f43f670a",
+"diario": "clarin",
+"url": "https://www.clarin.com/politica/gobierno-oficializo-convocatoria-extraordinarias-congreso-confirmo-proyectos-debatira-diciembre_0_O6eb86xzyK.html",
+"titulo": "El Gobierno oficializó la convocatoria a extraordinarias en el Congreso y confirmó los proyectos que debatirá en diciembre",
+"bajada": "",
+"fecha": "2026-11-30T06:26:35+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 34
+},
+"297a9726104d": {
+"id": "297a9726104d",
+"diario": "infobae",
+"url": "https://www.infobae.com/politica/2026/11/30/extraordinarias-el-senado-ubica-al-presupuesto-2027-como-meta-central-y-aguarda-el-acuerdo-con-estados-unidos/",
+"titulo": "Extraordinarias: el Senado ubica al Presupuesto 2027 como meta central y aguarda el acuerdo con Estados Unidos",
+"bajada": "La ley de gastos para el año próximo buscaría ser dictaminada el jueves -comisión no convocada aún- y se espera que aterrice el entendimiento comercial para iniciar su tratamiento. El Súper RIGI ya está despachado. Por ahora, nadie habla sobre…",
+"fecha": "2026-11-30T06:23:33+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 17
+},
+"1092f061cff9": {
+"id": "1092f061cff9",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/11/30/nvidia-celebra-esta-semana-su-conferencia-anual-de-desarrolladores-mientras-jensen-huang-comparece-ante-el-congreso-de-eeuu/",
+"titulo": "Nvidia celebra esta semana su conferencia anual de desarrolladores mientras Jensen Huang comparece ante el Congreso de EEUU",
+"bajada": "El encuentro, que se extenderá del 30 de noviembre al 3 de diciembre, reunirá a desarrolladores, investigadores y empresas que trabajan con los chips y el software de inteligencia artificial de la compañía. En paralelo, el CEO comparecerá el martes…",
+"fecha": "2026-11-30T06:22:16+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 23
+},
+"257ecba9b1b3": {
+"id": "257ecba9b1b3",
+"diario": "infobae",
+"url": "https://www.infobae.com/generacion-silver/2026/11/30/el-talento-silver-y-la-experiencia-acumulada-lo-que-un-experto-dice-que-ya-no-alcanza-para-sobrevivir-en-el-mercado-laboral-actual/",
+"titulo": "El talento silver y la experiencia acumulada: lo que un experto dice que ya no alcanza para sobrevivir en el mercado laboral actual",
+"bajada": "Gustavo dos Santos lleva 20 años acompañando desvinculaciones y advierte que cargar con aprendizajes de mercados que ya cambiaron puede ser un obstáculo, no un activo diferenciador",
+"fecha": "2026-11-30T06:18:23+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"92daf23df4e2": {
+"id": "92daf23df4e2",
+"diario": "infobae",
+"url": "https://www.infobae.com/deportes/2026/11/30/carlos-tevez-intimo-su-nueva-pasion-las-ofertas-que-descarto-y-que-hara-el-ano-que-viene-tras-su-partido-despedida/",
+"titulo": "Carlos Tevez, íntimo: su nueva pasión, las ofertas que descartó y qué hará el año que viene tras su partido despedida",
+"bajada": "El Apache continúa con los preparativos para el homenaje que tendrá en la Bombonera el 20 de diciembre. Mientras, se mantiene físicamente y espera volver a dirigir",
+"fecha": "2026-11-30T06:17:59+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:deportes"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
+},
+"a08554db57a5": {
+"id": "a08554db57a5",
+"diario": "infobae",
+"url": "https://www.infobae.com/politica/2026/11/30/en-los-primeros-9-meses-del-ano-los-beneficiarios-de-la-prestacion-por-desempleo-aumentaron-23/",
+"titulo": "En los primeros 9 meses del año los beneficiarios de la prestación por desempleo aumentaron 23%",
+"bajada": "Infobae analizó cómo fue la evolución desde 2001, según datos de la ANSES. Cuántos puestos de trabajo formales se perdieron en el último año",
+"fecha": "2026-11-30T06:17:22+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 18
+},
+"fc5f87c53a9f": {
+"id": "fc5f87c53a9f",
+"diario": "infobae",
+"url": "https://www.infobae.com/deportes/2026/11/30/por-que-el-manejo-de-colapinto-supera-al-rendimiento-de-alpine-como-maximiza-el-auto-y-el-mano-a-mano-con-gasly/",
+"titulo": "Por qué el manejo de Colapinto supera al rendimiento de Alpine: cómo maximiza el auto y el mano a mano con Gasly",
+"bajada": "El argentino hace rendir un máquina que hace tiempo llegó a su techo. Lo demostró con su masterclass de manejo en Qatar. Pese al mayor rodaje de su compañero, nunca desentonó en la competencia entre ambos",
+"fecha": "2026-11-30T06:14:20+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:deportes"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
+},
+"abdf4f446dcf": {
+"id": "abdf4f446dcf",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/el-mundo/las-tapas-de-los-diarios-del-mundo-tras-la-victoria-de-alberto-nunez-feijoo-en-espana-nid30112026/",
+"titulo": "Las tapas de los diarios del mundo tras la victoria de Alberto Núñez Feijóo en España",
+"bajada": "Luego de que el Partido Popular se impusiera en las elecciones generales de España, junto a Vox, medios internacionales se pronunciaron sobre el giro a la derecha para el país Europeo",
+"fecha": "2026-11-30T06:12:36+00:00",
+"seccion": "el-mundo",
+"palabras_clave": [
+"El Mundo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:mundo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:el-mundo",
+"home_mejor_pos": 28
+},
+"355d3c4a9d0b": {
+"id": "355d3c4a9d0b",
+"diario": "perfil",
+"url": "https://www.perfil.com/politica/milei-convoco-a-sesiones-extraordinarias-en-el-congreso-cuando-se-realizaran-y-que-temas-se-discutiran-aTbnl3n6NOZ1",
+"titulo": "Milei convocó a sesiones extraordinarias en el Congreso: cuándo se realizarán y qué temas se discutirán",
+"bajada": "El Gobierno dio a conocer la noticia a través del Decreto 1433/2026, publicado este lunes 30 de noviembre en el Boletín Oficial. Leer más",
+"fecha": "2026-11-30T06:11:32+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 11
+},
+"cdf7660b5383": {
+"id": "cdf7660b5383",
+"diario": "perfil",
+"url": "https://www.perfil.com/sociedad/el-gobierno-anuncio-el-pago-del-bono-extraordinario-a-jubilados-y-pensionados-en-diciembre-que-suma-recibiran-aWG961G1SVrh",
+"titulo": "El Gobierno anunció el pago del bono extraordinario a jubilados y pensionados en diciembre: qué suma recibirán",
+"bajada": "A través del Decreto 1432/2026 publicado este lunes en el Boletín Oficial, se detalla quiénes podrán cobrarlo. Leer más",
+"fecha": "2026-11-30T06:11:19+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 12
+},
+"0cf20ed6bdb6": {
+"id": "0cf20ed6bdb6",
+"diario": "infobae",
+"url": "https://www.infobae.com/politica/2026/11/30/macri-se-mostrara-con-karina-milei-bullrich-y-santilli-en-una-senal-politica-en-plena-volatilidad-financiera/",
+"titulo": "Macri se mostrará con Karina Milei, Bullrich y Santilli, en una señal política en plena volatilidad financiera",
+"bajada": "Los principales referentes políticos del Gobierno asistirán mañana a La Rural a la presentación de un documental sobre la presidencia de Cambiemos. También estará Jorge Macri. La fotografía se producirá después de las victorias legislativas del oficialismo con el respaldo…",
+"fecha": "2026-11-30T06:11:10+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 19
+},
+"4ed44898d3a6": {
+"id": "4ed44898d3a6",
+"diario": "infobae",
+"url": "https://www.infobae.com/politica/2026/11/30/el-gobierno-encara-una-semana-de-definiciones-los-esfuerzos-por-ordenar-el-plano-legislativo-y-las-primeras-paradas-rumbo-a-2027/",
+"titulo": "El Gobierno encara una semana de definiciones: los esfuerzos por ordenar el plano legislativo y las primeras paradas rumbo a 2027",
+"bajada": "Karina Milei da lugar a tender puentes con los gobernadores aliados y empieza a delinear la estrategia electoral de La Libertad Avanza. La agenda legislativa, los primeros desafíos provinciales y los gestos con el PRO",
+"fecha": "2026-11-30T06:06:58+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
+},
+"df51feae4f9e": {
+"id": "df51feae4f9e",
+"diario": "infobae",
+"url": "https://www.infobae.com/politica/2026/11/30/el-gobierno-capitalizo-la-victoria-de-feijoo-y-abascal-en-espana-y-milei-busca-mostrarse-nuevamente-como-referente-de-la-derecha/",
+"titulo": "El Gobierno capitalizó la victoria de Feijóo y Abascal en España y Milei busca mostrarse nuevamente como referente de la derecha",
+"bajada": "El Partido Popular se impuso en los comicios del domingo y permitirá que el líder de VOX, con quien el Presidente argentino mantiene una relación personal más estrecha, integre un futuro gobierno de coalición con mayoría en el Congreso",
+"fecha": "2026-11-30T06:05:25+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
+},
+"7ce2c852c1f0": {
+"id": "7ce2c852c1f0",
+"diario": "clarin",
+"url": "https://www.clarin.com/internacional/sandra-cerro-grafologa-analizo-firma-feijoo-destaco-rasgo-personalidad-piensa-deprisa-actua-despacio_0_yr8wjPZsgx.html",
+"titulo": "Sandra Cerro, grafóloga, analizó la firma de Feijóo y destacó un rasgo de su personalidad: \"Piensa deprisa, pero actúa despacio\"",
+"bajada": "La especialista arribó a las conclusiones luego de revisar varios documentos firmados por el presidente del Partido Popular. Detalló aspectos de su forma de ser que no se observan a simple vista.",
+"fecha": "2026-11-30T06:01:02+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional"
+},
+"ea5d8b61125b": {
+"id": "ea5d8b61125b",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/revista-hola/obsesion-en-miniatura-el-lujo-fashion-que-antonela-roccuzzo-incluye-en-muchos-de-sus-looks-y-tiene-nid30112026/",
+"titulo": "“Obsesión” en miniatura: el lujo fashion que Antonela Roccuzzo incluye en muchos de sus looks y tiene en varios colores",
+"bajada": "De colores vibrantes a tonos clásicos, la mujer de Lionel Messi hizo de este exclusivo modelo uno de los sellos indiscutidos de su estilo",
+"fecha": "2026-11-30T06:00:00+00:00",
+"seccion": "revista-hola",
+"palabras_clave": [
+"Revista ¡HOLA!"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"f3d80509b42f": {
+"id": "f3d80509b42f",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-como-relajarse-despues-de-un-dia-intenso-de-trabajo-nid30112026/",
+"titulo": "Daniel López Rosetti: cómo relajarse después de un día intenso de trabajo",
+"bajada": "El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo",
+"fecha": "2026-11-30T06:00:00+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"83395bc5c060": {
+"id": "83395bc5c060",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/11/30/la-justicia-francesa-dara-a-conocer-el-fallo-sobre-el-ex-presidente-nicolas-sarkozy-condenado-por-una-trama-de-financiacion-ilegal/",
+"titulo": "La Justicia francesa dará a conocer el fallo sobre el ex presidente Nicolas Sarkozy, condenado por una trama de financiación ilegal",
+"bajada": "La Fiscalía solicitó una pena de siete años de prisión, por lo que Sarkozy podría recibir una condena superior a la impuesta en primera instancia. El fallo, dictado el año pasado, lo convirtió en el primer ex presidente de la…",
+"fecha": "2026-11-30T05:59:20+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 24
+},
+"50a108b0bda2": {
+"id": "50a108b0bda2",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/el-mundo/la-iconica-cancion-de-nino-bravo-que-sono-afuera-del-bunker-de-nunez-feijoo-nid30112026/",
+"titulo": "La icónica canción de Nino Bravo que sonó afuera del búnker de Núñez Feijóo",
+"bajada": "Los simpatizantes de la derecha española celebraron el triunfo electoral al ritmo del emblemático tema; los videos de los festejos se viralizaron en las redes sociales",
+"fecha": "2026-11-30T05:57:22+00:00",
+"seccion": "el-mundo",
+"palabras_clave": [
+"El Mundo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:mundo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:el-mundo",
+"home_mejor_pos": 36
+},
+"38ae200d16cf": {
+"id": "38ae200d16cf",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/el-mundo/despego-el-primer-vuelo-directo-de-tel-aviv-a-buenos-aires-y-se-inaugura-la-ruta-nid30112026/",
+"titulo": "Despegó el primer vuelo directo de Tel Aviv a Buenos Aires y se inaugura la ruta",
+"bajada": "El avión, un Boeing 787-9 Dreamliner de 271 asientos, salió de Israel cerca de las 19 de la Argentina; “Es un gran hito en las relaciones bilaterales”, expresaron",
+"fecha": "2026-11-30T05:57:03+00:00",
+"seccion": "el-mundo",
+"palabras_clave": [
+"El Mundo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:mundo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:el-mundo",
+"home_mejor_pos": 27
+},
+"3b837adc283b": {
+"id": "3b837adc283b",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/",
+"titulo": "Inflación de noviembre: las consultoras recortaron sus proyecciones y ahora apuntan al 1,8 por ciento",
+"bajada": "Consideran que el índice minorista desaceleraría hasta 0,4 puntos respecto de octubre. El propio presidente Milei reconoció que el ritmo de los precios es mayor al esperado",
+"fecha": "2026-11-30T05:45:26+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"0038e50ac2db": {
+"id": "0038e50ac2db",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/salto-del-dolar-hubo-una-mejora-acotada-de-la-competitividad-cambiaria-y-la-brecha-quedo-en-10-por-ciento/",
+"titulo": "Salto del dólar: hubo una mejora acotada de la competitividad cambiaria y la brecha quedó en 10 por ciento",
+"bajada": "La cotización de la divisa anotó nuevos máximos nominales, pero descontó algunas posiciones sobre el cierre de la semana. Qué proyectan los analistas",
+"fecha": "2026-11-30T05:45:02+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"3de29716a6c4": {
+"id": "3de29716a6c4",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/las-menores-distorsiones-comerciales-y-cambiarias-le-devolvieron-al-campo-mas-de-usd-8000-millones/",
+"titulo": "Las menores distorsiones comerciales y cambiarias le devolvieron al campo más de USD 8.000 millones",
+"bajada": "Retenciones, brecha cambiaria y otras diferencias explican por qué los productores de granos cobran menos que el precio de exportación, pero la brecha se achicó mucho durante la gestión del actual gobierno",
+"fecha": "2026-11-30T05:44:35+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"a6d860bed85f": {
+"id": "a6d860bed85f",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/proyectan-cuantos-dolares-aportara-el-agro-en-2027-seria-el-segundo-mayor-registro-historico/",
+"titulo": "Proyectan cuántos dólares aportará el agro en 2027: sería el segundo mayor registro histórico",
+"bajada": "El récord data de 2022, cuando el ataque de Rusia a Ucrania elevó explosivamente los precios en la etapa de mayor liquidación agroexportadora de la Argentina",
+"fecha": "2026-11-30T05:44:21+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"2b759ea1d757": {
+"id": "2b759ea1d757",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/las-consultoras-siguen-siendo-cautas-con-la-reeleccion-presidencial-no-ven-reactivacion-de-la-economia-en-2027/",
+"titulo": "Las consultoras siguen siendo cautas con la reelección presidencial: no ven reactivación de la economía en 2027",
+"bajada": "Al cabo de una semana agitada, los análisis describen un panorama mixto, en el que siguen sin ver signos claros de reactivación de la economía",
+"fecha": "2026-11-30T05:44:01+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"ae75fa050a9c": {
+"id": "ae75fa050a9c",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/anunciaron-una-bonificacion-del-50-las-tarifas-de-gas-y-las-boletas-de-luz-tendran-un-descuento-del-25-a-quienes-alcanza/",
+"titulo": "Anunciaron una bonificación del 50% las tarifas de gas y las boletas de luz tendrán un descuento del 25%: a quiénes alcanza",
+"bajada": "El beneficio no se aplicará sobre el total de la factura. Qué dice la normativa sobre las tarifas de energía eléctrica, según la zona",
+"fecha": "2026-11-30T05:38:12+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"fde192b9936b": {
+"id": "fde192b9936b",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/11/30/el-primer-ex-presidente-filipino-rodrigo-duterte-comparece-ante-la-corte-penal-internacional-por-crimenes-de-lesa-humanidad/",
+"titulo": "El primer ex presidente filipino, Rodrigo Duterte, comparece ante la Corte Penal Internacional por crímenes de lesa humanidad",
+"bajada": "El ex mandatario, de 81 años, deberá declararse culpable o inocente ante un tribunal integrado por tres jueces. El proceso podría extenderse durante varios meses y, en caso de una condena, enfrenta una pena máxima de cadena perpetua",
+"fecha": "2026-11-30T05:35:44+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 25
+},
+"11f7c12f1800": {
+"id": "11f7c12f1800",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/11/30/el-gobierno-otorgara-un-extra-a-quienes-perciban-la-prestacion-alimentar-y-confirmo-el-pago-del-bono-para-jubilados/",
+"titulo": "El Gobierno otorgará un extra a quienes perciban la Prestación Alimentar y confirmó el pago del bono para jubilados",
+"bajada": "Los hogares incluidos en el programa podrían recibir una acreditación única, con importes diferenciados que alcanzan hasta los $44.155 de acuerdo con cada grupo contemplado por la normativa",
+"fecha": "2026-11-30T05:31:09+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"04643db6dd4a": {
+"id": "04643db6dd4a",
+"diario": "clarin",
+"url": "https://www.clarin.com/internacional/victor-kuppers-experto-desarrollo-personal-explica-padres-deben-dar-ejemplo-hijos-quieres-hijo-alegre-agradecido-proactivo-serlo_0_HXPoHATlFL.html",
+"titulo": "Victor Küppers, experto en desarrollo personal, explica por qué los padres deben dar ejemplo a sus hijos: \"Si quieres que tu hijo sea alegre, agradecido o proactivo, tienes que serlo tú\"",
+"bajada": "El conferenciante sostiene que los chicos aprenden mucho más de las actitudes que observan en sus casas que de los consejos que reciben. También destaca la importancia de compartir tiempo en familia, conversar sin distracciones y transmitir valores como la…",
+"fecha": "2026-11-30T05:27:02+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional"
+},
+"f9d7c1117e6b": {
+"id": "f9d7c1117e6b",
+"diario": "clarin",
+"url": "https://www.clarin.com/sociedad/smn-emitio-alertas-tormentas-fuertes-13-provincias-vuelven-lluvias-amba_0_TtWOIRGFXT.html",
+"titulo": "El SMN emitió alertas por tormentas fuertes para 13 provincias: cuándo vuelven las lluvias en el AMBA",
+"bajada": "Las advertencias alcanzan a sectores del centro y norte del país, donde se esperan lluvias intensas, ráfagas y caída de granizo. Las zonas afectadas se encuentran en Córdoba, Santa Fe, Santiago del Estero, Catamarca, La Rioja, San Luis, Mendoza y…",
+"fecha": "2026-11-30T05:14:54+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:sociedad",
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "ciudad",
+"motivo": "palabras:amba",
+"home_mejor_pos": 35
+},
+"ae3d01ee2d4f": {
+"id": "ae3d01ee2d4f",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/juegos/crucigrama/palabras-respuestas/las-respuestas-al-crucigrama-del-lunes-30-de-noviembre-nid30112026/",
+"titulo": "Las respuestas al crucigrama del lunes 30 de noviembre",
+"bajada": "",
+"fecha": "2026-11-30T05:00:48+00:00",
+"seccion": "juegos",
+"palabras_clave": [
+"Noticias y temas de la agenda de la Argentina y el mundo",
+"Tag de servicio de noticias",
+"Respuestas de crucigramas"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"6f3ccf058bb4": {
+"id": "6f3ccf058bb4",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-vs-atlanta-por-la-primera-nacional-2026-dia-hora-y-como-ver-online-nid30112026/",
+"titulo": "Deportivo Madryn vs. Atlanta, por la Primera Nacional 2026: día, hora y cómo ver online",
+"bajada": "",
+"fecha": "2026-11-30T05:00:38+00:00",
+"seccion": "deportes",
+"palabras_clave": [
+"Primera Nacional",
+"Fútbol argentino",
+"Fútbol de ascenso"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:futbol"
+},
+"b4a599459172": {
+"id": "b4a599459172",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/dolar/dolar-tarjeta-hoy-a-cuanto-cotiza-el-dolar-turista-el-30-de-noviembre-nid30112026/",
+"titulo": "Dólar tarjeta hoy: a cuánto cotiza el dólar turista el 30 de noviembre",
+"bajada": "",
+"fecha": "2026-11-30T05:00:21+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Servicios Dólar",
+"Banco Nación",
+"Banco Central"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"8567cf6d7ac3": {
+"id": "8567cf6d7ac3",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/dolar/dolar-blue-hoy-a-cuanto-cotiza-el-lunes-30-de-noviembre-nid30112026/",
+"titulo": "Dólar blue hoy: a cuánto cotiza el lunes 30 de noviembre",
+"bajada": "",
+"fecha": "2026-11-30T05:00:21+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Servicios Dólar",
+"Banco Nación",
+"Banco Central"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"48a6d25cab4c": {
+"id": "48a6d25cab4c",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/deportes/futbol/colon-santa-fe-vs-tristan-suarez-por-la-primera-nacional-2026-dia-hora-y-como-ver-online-nid30112026/",
+"titulo": "Colón Santa Fe vs. Tristán Suárez, por la Primera Nacional 2026: día, hora y cómo ver online",
+"bajada": "",
+"fecha": "2026-11-30T05:00:18+00:00",
+"seccion": "deportes",
+"palabras_clave": [
+"Primera Nacional",
+"Fútbol de ascenso",
+"Fútbol argentino"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:futbol"
+},
+"0b0213640f17": {
+"id": "0b0213640f17",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/el-significado-de-ser-un-hijo-deseado-la-reflexion-de-gabriel-rolon-sobre-el-amor-y-la-familia-nid30112026/",
+"titulo": "El significado de ser un hijo deseado: la reflexión de Gabriel Rolón sobre el amor y la familia",
+"bajada": "En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales",
+"fecha": "2026-11-30T05:00:00+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"44dec3919544": {
+"id": "44dec3919544",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/11/30/saenz-anuncio-fondos-para-los-ramales-c-14-y-c-15-pero-el-acuerdo-todavia-debe-concretarse/",
+"titulo": "Sáenz anunció fondos para los ramales C-14 y C-15, pero el acuerdo todavía debe concretarse",
+"bajada": "El gobernador aseguró que las mineras Posco, Rio Tinto y First Quantum Minerals financiarán el C-14, mientras que la Nación asumirá el costo del C-15. Días antes, fuentes empresariales habían desmentido un compromiso cerrado para aportar fondos. La autorización de…",
+"fecha": "2026-11-30T04:54:29+00:00",
+"seccion": "",
+"palabras_clave": [
+"Belgrano Cargas",
+"Presupuesto 2027",
+"Gustavo Sáenz"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 35
+},
+"999351b100bf": {
+"id": "999351b100bf",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/11/30/las-dos-desapariciones-de-elva-andrawos-y-julio-moreno/",
+"titulo": "Las dos desapariciones de Elva Andrawos y Julio Moreno",
+"bajada": "Por las amenazas a la familia, las desapariciones se denunciaron recién en 2022. El comisario Joaquín Guil y el expolicía federal Juan Carlos Alzugaray están acusados de los secuestros y asesinatos de ambos jóvenes y la detención ilegal y los…",
+"fecha": "2026-11-30T04:54:21+00:00",
+"seccion": "",
+"palabras_clave": [
+"Lesa Humanidad",
+"investigación",
+"Desaparición forzada"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 36
+},
+"5edb877f1468": {
+"id": "5edb877f1468",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/11/30/condenaron-a-cinco-anos-de-prision-al-hombre-que-prendio-fuego-a-su-pareja/",
+"titulo": "Condenaron a cinco años de prisión al hombre que prendió fuego a su pareja",
+"bajada": "El acusado había llegado a juicio imputado por tentativa de femicidio, pero fue declarado responsable de lesiones graves agravadas por el vínculo y por mediar violencia de género.",
+"fecha": "2026-11-30T04:54:00+00:00",
+"seccion": "",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 37
+},
+"0640cb1b4fc9": {
+"id": "0640cb1b4fc9",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/deportes/basquetbol/asi-quedo-la-tabla-de-posiciones-de-los-clasificatorios-al-mundial-de-basquet-2027-con-la-seleccion-nid29112026/",
+"titulo": "Así quedó la tabla de posiciones de las Eliminatorias al Mundial de básquet 2027, tras el triunfo de la selección argentina vs. Canadá",
+"bajada": "El equipo albiceleste le ganó a Canadá 82 a 65 en la cuarta fecha de la segunda etapa y obtuvo su boleto a la Copa del Mundo del año próximo",
+"fecha": "2026-11-30T04:50:53+00:00",
+"seccion": "deportes",
+"palabras_clave": [
+"Basquetbol"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:deportes"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "otros",
+"motivo": "otro_deporte:basquet"
+},
+"022733d6f897": {
+"id": "022733d6f897",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-sesiones-extraordinarias-para-diciembre-el-temario-nid30112026/",
+"titulo": "El Gobierno convocó a sesiones extraordinarias para diciembre: el temario",
+"bajada": "El período abarca desde el 1° al 31 del último mes del año y desde el Ejecutivo se plantean aprobar la mayor cantidad de proyectos posibles; la nómina incluye la ley de soberanía, el Presupuesto 2027 y el “Super RIGI”",
+"fecha": "2026-11-30T04:48:57+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-11-30T06:42:00+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 34
+},
 "ed4e895883fd": {
 "id": "ed4e895883fd",
 "diario": "cronista",
@@ -14,7 +919,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 52
@@ -34,7 +939,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 53
@@ -55,10 +960,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 77
+"home_mejor_pos": 13
 },
 "0d139d85eb04": {
 "id": "0d139d85eb04",
@@ -79,7 +984,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -88,17 +993,18 @@
 "diario": "clarin",
 "url": "https://www.clarin.com/internacional/pilar-rubio-cuenta-pone-arboles-navidad-casa-decoracion-infantil-hijos-sintonia-conmigo_0_vMcyjPtuBl.html",
 "titulo": "Pilar Rubio cuenta por qué pone dos árboles de Navidad en casa: \"Uno con decoración más infantil para mis hijos y otro más en sintonía conmigo\"",
-"bajada": "",
+"bajada": "La presentadora española contó que cada Navidad prepara dos versiones del clásico adorno: una con una decoración más infantil para sus hijos y otra que responde a sus propios gustos. También reveló cómo combina el diseño, los recuerdos familiares y…",
 "fecha": "2026-11-30T04:19:02+00:00",
 "seccion": "internacional",
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"clarin/sitemap:sitemap"
+"clarin/sitemap:sitemap",
+"clarin/rss:ultimo"
 ],
-"titulo_de": "sitemap",
+"titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -117,7 +1023,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 23
@@ -141,7 +1047,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -150,17 +1056,19 @@
 "diario": "clarin",
 "url": "https://www.clarin.com/economia/jubilados-pensionados-gobierno-confirmo-pago-bono-70000-diciembre_0_ay8INcoZDs.html",
 "titulo": "Jubilados y pensionados: el Gobierno confirmó el pago del bono de hasta $70.000 para diciembre",
-"bajada": "",
+"bajada": "Lo hizo a través del Decreto 1432/2026, publicado en el Boletín Oficial de este lunes. A quiénes alcanza el refuerzo que se implementó en enero de 2024 y que, de momento, no tuvo ninguna variación.",
 "fecha": "2026-11-30T04:09:41+00:00",
 "seccion": "economia",
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"clarin/sitemap:sitemap"
+"clarin/sitemap:sitemap",
+"clarin/rss:economia",
+"clarin/rss:ultimo"
 ],
-"titulo_de": "sitemap",
+"titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 34
@@ -176,11 +1084,12 @@
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"clarin/sitemap:sitemap"
+"clarin/sitemap:sitemap",
+"clarin/rss:ultimo"
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -203,7 +1112,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -226,7 +1135,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -249,7 +1158,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -271,7 +1180,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -291,10 +1200,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 21
+"home_mejor_pos": 20
 },
 "91e415abcbb4": {
 "id": "91e415abcbb4",
@@ -311,7 +1220,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 25
@@ -334,7 +1243,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 25
@@ -354,7 +1263,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -373,7 +1282,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca,gol"
 },
@@ -396,10 +1305,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "seccion:el-mundo",
-"home_mejor_pos": 32
+"home_mejor_pos": 31
 },
 "102df350092b": {
 "id": "102df350092b",
@@ -416,7 +1325,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 82
@@ -436,7 +1345,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca"
 },
@@ -455,7 +1364,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 54
@@ -475,7 +1384,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -494,7 +1403,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -513,7 +1422,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "seccion:boca-juniors"
 },
@@ -534,7 +1443,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 29
@@ -554,7 +1463,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca,independiente,river"
 },
@@ -577,9 +1486,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 20
 },
 "794983b38f73": {
 "id": "794983b38f73",
@@ -599,7 +1509,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas"
 },
@@ -622,7 +1532,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 47
@@ -647,7 +1557,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 44
@@ -677,7 +1587,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 46
@@ -705,7 +1615,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2"
 },
@@ -727,10 +1637,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 33
+"home_mejor_pos": 32
 },
 "8e60d5829a86": {
 "id": "8e60d5829a86",
@@ -756,7 +1666,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -777,10 +1687,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 19
+"home_mejor_pos": 18
 },
 "bee033e07290": {
 "id": "bee033e07290",
@@ -807,7 +1717,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "palabras:1"
 },
@@ -836,7 +1746,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2"
 },
@@ -857,10 +1767,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "palabras:1",
-"home_mejor_pos": 35
+"home_mejor_pos": 34
 },
 "8c59f27ed80a": {
 "id": "8c59f27ed80a",
@@ -879,7 +1789,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 38
@@ -905,7 +1815,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:3"
 },
@@ -927,7 +1837,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 39
@@ -954,7 +1864,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "palabras:1",
 "home_mejor_pos": 43
@@ -980,11 +1890,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:3",
-"home_mejor_pos": 4,
-"home_top10_corridas": 1
+"home_mejor_pos": 3,
+"home_top10_corridas": 2
 },
 "e2fec6e4c8be": {
 "id": "e2fec6e4c8be",
@@ -1003,7 +1913,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 62
@@ -1026,7 +1936,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas"
 },
@@ -1047,7 +1957,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 59
@@ -1071,7 +1981,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1094,7 +2004,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 50
@@ -1116,7 +2026,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 15
@@ -1138,7 +2048,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 49
@@ -1160,11 +2070,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 9,
-"home_top10_corridas": 1
+"home_mejor_pos": 8,
+"home_top10_corridas": 2
 },
 "9ce0e9362e94": {
 "id": "9ce0e9362e94",
@@ -1183,10 +2093,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 13
+"home_mejor_pos": 12
 },
 "62f25d7098f2": {
 "id": "62f25d7098f2",
@@ -1206,7 +2116,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1228,7 +2138,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1249,7 +2159,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1257,7 +2167,7 @@
 "id": "469c9380ae3f",
 "diario": "lanacion",
 "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-por-tormentas-y-alerta-amarilla-por-calor-extremo-para-este-lunes-30-de-noviembre-nid30112026/",
-"titulo": "Hay alerta naranja por tormentas y alerta amarilla por calor extremo para este lunes 30 de noviembre: las provincias afectadas",
+"titulo": "Hay alerta naranja y amarilla por tormentas y calor extremo para este lunes 30 de noviembre: las provincias afectadas",
 "bajada": "El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones del país; en la Ciudad, la máxima llegará a los 35° C",
 "fecha": "2026-11-30T03:09:16+00:00",
 "seccion": "sociedad",
@@ -1272,9 +2182,12 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"titulos_anteriores": [
+"Hay alerta naranja por tormentas y alerta amarilla por calor extremo para este lunes 30 de noviembre: las provincias afectadas"
+]
 },
 "a6649bd2daa5": {
 "id": "a6649bd2daa5",
@@ -1291,7 +2204,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "futbol",
 "motivo": "seccion:boca-juniors"
 },
@@ -1313,7 +2226,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 18
@@ -1333,7 +2246,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 56
@@ -1354,7 +2267,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 51
@@ -1378,7 +2291,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 36
@@ -1401,7 +2314,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -1422,7 +2335,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 58
@@ -1444,7 +2357,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 59
@@ -1466,7 +2379,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1487,7 +2400,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 60
@@ -1507,7 +2420,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 57
@@ -1531,7 +2444,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "ciudad",
 "motivo": "palabras:la matanza",
 "home_mejor_pos": 37
@@ -1551,7 +2464,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -1574,10 +2487,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 34
+"home_mejor_pos": 33
 },
 "eb60be5867b0": {
 "id": "eb60be5867b0",
@@ -1597,7 +2510,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 52
@@ -1622,7 +2535,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:2"
 },
@@ -1641,7 +2554,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 58
@@ -1661,7 +2574,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 59
@@ -1685,9 +2598,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
-"motivo": "seccion:politica"
+"motivo": "seccion:politica",
+"home_mejor_pos": 19
 },
 "ab7b8a0ac6d5": {
 "id": "ab7b8a0ac6d5",
@@ -1708,7 +2622,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 61
@@ -1731,7 +2645,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1754,7 +2668,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1777,10 +2691,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 14
+"home_mejor_pos": 13
 },
 "e576c288abe6": {
 "id": "e576c288abe6",
@@ -1800,7 +2714,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 58
@@ -1824,11 +2738,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
-"home_mejor_pos": 2,
-"home_top10_corridas": 1
+"home_mejor_pos": 1,
+"home_top10_corridas": 2
 },
 "b46fa876fc28": {
 "id": "b46fa876fc28",
@@ -1848,10 +2762,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 11
+"home_mejor_pos": 10,
+"home_top10_corridas": 1
 },
 "1f872597ee61": {
 "id": "1f872597ee61",
@@ -1871,11 +2786,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "internacionales",
 "motivo": "palabras:3",
-"home_mejor_pos": 3,
-"home_top10_corridas": 1
+"home_mejor_pos": 2,
+"home_top10_corridas": 2
 },
 "7c5d235014ba": {
 "id": "7c5d235014ba",
@@ -1895,11 +2810,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 7,
-"home_top10_corridas": 1
+"home_mejor_pos": 6,
+"home_top10_corridas": 2
 },
 "d0420c04788d": {
 "id": "d0420c04788d",
@@ -1919,10 +2834,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 28
+"home_mejor_pos": 27
 },
 "3440bffc680f": {
 "id": "3440bffc680f",
@@ -1942,10 +2857,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 15
+"home_mejor_pos": 14
 },
 "220ec49c3bb7": {
 "id": "220ec49c3bb7",
@@ -1965,11 +2880,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 10,
-"home_top10_corridas": 1
+"home_mejor_pos": 9,
+"home_top10_corridas": 2
 },
 "132a4900e956": {
 "id": "132a4900e956",
@@ -1989,11 +2904,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 5,
-"home_top10_corridas": 1
+"home_mejor_pos": 4,
+"home_top10_corridas": 2
 },
 "1790aaf0065e": {
 "id": "1790aaf0065e",
@@ -2013,7 +2928,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 40
@@ -2036,10 +2951,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 18
+"home_mejor_pos": 17
 },
 "7a8314e96ff6": {
 "id": "7a8314e96ff6",
@@ -2059,7 +2974,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2081,7 +2996,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2103,7 +3018,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:salud"
 },
@@ -2126,7 +3041,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 90
@@ -2149,7 +3064,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:salud"
 },
@@ -2171,7 +3086,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2194,7 +3109,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 13
@@ -2218,7 +3133,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 14
@@ -2241,7 +3156,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opiniones",
 "home_mejor_pos": 20
@@ -2264,7 +3179,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "seccion:opiniones",
 "home_mejor_pos": 22
@@ -2286,7 +3201,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:negocios",
 "home_mejor_pos": 30
@@ -2308,7 +3223,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "economia",
 "motivo": "seccion:negocios",
 "home_mejor_pos": 32
@@ -2328,7 +3243,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-11-30T04:41:44+00:00",
-"visto_ultimo": "2026-11-30T04:41:44+00:00",
+"visto_ultimo": "2026-11-30T06:42:00+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 76
