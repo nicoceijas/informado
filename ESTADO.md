@@ -112,6 +112,15 @@
   - *Cambio sugerido:* sumar «como ver online» a `excluir_titulos` y aceptar «empataron» en `excluir_titulos_patrones` (`config/fuentes.yaml`). Antes de aplicar se simula.
 - **O. Tema armado con títulos cortos sin contenido** (30/11). «Abrazos, Plata y Paredes» (Fútbol, Nº 14 de Hoy, se muestra con el título «El tiempo del Presidente»): junta cinco epígrafes de fotos de Olé sin bajada («Abrazos en La Plata», «¡Silencio en La Plata!», «Un abrazo con Paredes», «Todos quieren una foto con Paredes») con dos editoriales de tapa de Perfil («El ruido del silencio», «El tiempo del Presidente», bajada «Editorial de tapa de la edición de PERFIL Nº…»). El lazo es una palabra suelta («silencio», «abrazos», «Plata»). *Cambio sugerido (a elegir):* (1) que las notas sin bajada y con título de 5 palabras o menos no formen temas (siguen en la búsqueda); (2) tratar los editoriales de tapa de Perfil como opinión (ver «Para retomar», notas de opinión). Antes de aplicar se simula.
 - *30/11, agregados:* a la **G**, «Malvinas, Tribunal y explotación petrolera» (Nº 3 de la Semana, 33 notas) suma «Santilli dijo que el Gobierno tiene los votos para aprobar la suspensión de las PASO» por el nombre de Santilli, y esa es la nota que se muestra debajo del nombre. A la **I**, «Combustibles, impuestos y Postergaron» y «Segundo mayor, dólares e historia» (Hoy). La **K** sigue igual: la nota de Francia es la última del Nº 1 de la Semana.
+- *30/11, calibración semanal (sin curaduría; simulaciones locales sobre los datos de las 10:47 UTC, nada aplicado):*
+  - **G, con números.** En «AGN, oro y Banco Central» (Nº 8, 16 notas) la causa de Revolución Federal y el atentado ya salieron solos: hoy son su propio tema (8 notas). Quedan dos notas de Víctor Hugo Morales en Página/12 (el homenaje a Maradona y una sobre la recesión).
+    - *Opción (1) simulada:* que «hugo» y «morales» no cuenten para comparar notas (`informado/stopwords.py`). Cambian 2 temas: AGN pasa de 16 a 14 notas (salen las dos), y la nota sobre la recesión pasa al tema de Caputo y el swap chino. Los 12 por impacto son los mismos (AGN baja del Nº 8 al Nº 11). En «Variedad de secciones» entra AGN y sale «Wall Street, acciones y puntos». Si también se suma «victor», se parte el tema del papa Francisco (por el cardenal Víctor Fernández) y una nota de los hermanos Caputo queda afuera de su tema. Por eso «victor» no va.
+    - *Opción (2) simulada:* extender la poda de encadenadas. Hasta 12 notas (`poda_max_grupo` 6 → 12), 6 temas pierden una nota cada uno. En 5 la nota estaba de más: «¡Silencio en La Plata!» sale del tema O, la de viviendas de Vidal sale de Perito Moreno, Maradona sale del 11 ideal de la Sudamericana, la de Di Tella y la de «la picadora del Nacional». La sexta es dudosa: la paritaria de siderúrgicos de la UOM sale del tema de los metalúrgicos. La propuesta no cambia, salvo el orden de un rótulo. Hasta 35 notas, en el tema de Santilli salen 2 notas ajenas (la encuesta y Redrado), pero también 3 legítimas del informe, y AGN conserva las de Víctor Hugo: no se recomienda.
+    - *Sugerencia:* la (1), con «hugo» y «morales». La (2) hasta 12 notas es opcional y chica.
+    - *Otros casos de la muestra, sin cambio sugerido:* «Senado, PASO y reforma electoral» (Nº 7) incluye 8 notas de la Ley de Ludopatía, 2 de ellas de fútbol (Olé y Clarín). La sesión del 26/11 trató las dos leyes y varias notas las nombran juntas, así que el puente tiene sentido. «Santa Cruz, Perito Moreno y Claudio Vidal» (Nº 9) junta la venta de tierras frente al glaciar con las estancias de Lázaro Báez y dos entrevistas a Vidal. «Diego Santilli, Senado e informe» (Nº 4) sigue con la encuesta, la AMIA, Lewandowski y Redrado. La nota de Santilli en Malvinas es defendible: su bajada habla del fallo del Tribunal del Mar.
+  - **J, actualizada.** El TramBus ya quedó en una sola historia («Caballito, TramBus y Acoyte», 10 notas). El deck sigue partido: «Caballito, operativo y deck» (10) y «Policía, Caballito y bar desalojado» (2). Con un solo caso, no se sugiere tocar el umbral.
+  - **P. La final de la Libertadores, repartida en 6 historias** (30/11). La regla M juntó 11 temas en la Nº 20 (48 notas), pero quedan aparte «Libertadores, campeón y Palmeiras» (10 notas, casi todas de Olé), «Copa Libertadores, Brasil y títulos» (4: la misma tabla de títulos que ya está dentro de la Nº 20), el baile de la presidenta de Palmeiras, el premio al subcampeón y la caravana a Montevideo. Esas notas no nombran a los dos equipos juntos, así que la M no las une. Además, en la Nº 20 hay una nota de otra copa: «La foto bostera de Palermo a una semana de la final de la Copa Argentina» (Olé, sin bajada). *Sugerencia:* no tocar por ahora, porque la final ya pasó y es un evento por año. Si pasa lo mismo con la final de la Copa Argentina, diseñar una variante de la M para finales (unir los temas de ese día y del siguiente que nombren la copa y a uno de los finalistas). Antes de aplicar se simula.
+  - **Para decidir: la semana calendario.** La decisión del 24/11 dice que la «Semana» usa 7 días móviles «hasta que haya una semana calendario completa (1/12)». No hay código para pasar a semana calendario ni una definición de cuál sería (¿de lunes a domingo?). *Pregunta para Nico:* ¿se mantienen los 7 días móviles o se pasa a semana calendario? Si se pasa, hay que definir qué semana se muestra los lunes, cuando la nueva recién empieza.
 
 ## Para retomar
 
@@ -162,3 +171,22 @@ La revisión diaria trae estos temas el día indicado. No se implementan sin una
 ## Métricas de calidad
 
 Se completan cuando haya curaduría real. Metas iniciales: 9 o más de 12 temas confirmados por semana, 2 o menos agregados a mano.
+
+| Calibración | Semana | Curaduría de Nico | Confirmados (meta ≥ 9 de 12) | Sumados + propios (meta ≤ 2) |
+|---|---|---|---|---|
+| 30/11 | 24/11 al 30/11 (7 días móviles) | **No hubo** (ningún *issue* con la etiqueta `curaduria` ni con título «Curaduría semana»; tampoco de otros autores) | sin dato | sin dato |
+
+- **30/11 · Revisión sin feedback** (muestra: las 20 primeras historias de la Semana y la propuesta por impacto, datos de las 10:47 UTC; 4.902 notas, 507 temas, 442 historias):
+  - **12 coherentes:** Santucho, Bullrich, sesiones extraordinarias, Israel, Carta Orgánica, Quirno y Pichetto, Lamelas, Paraguay, Wall Street, Lula y Trabuco, CGT y el deck de Caballito.
+  - **5 con 1 o 2 notas ajenas o un asunto amplio:**
+    - Recesión: Francia (K).
+    - Malvinas: la nota de Santilli, defendible.
+    - AGN: las 2 notas de Víctor Hugo Morales (G).
+    - Caputo y el swap chino: amplio, con varias entrevistas de Página/12.
+    - Libertadores: la foto de Boca por la Copa Argentina y «Los partidos de hoy» (H).
+  - **3 que mezclan asuntos:**
+    - Santilli e informe: encuesta, AMIA, Lewandowski y Redrado.
+    - Senado y PASO: con la Ley de Ludopatía.
+    - Santa Cruz: Perito Moreno, las estancias de Báez y Vidal.
+  - **Propuesta por impacto:** 10 de los 12 son de Política, 1 de Economía y 1 de Internacionales. No entra ninguno de Sindicales, Ciudad ni Fútbol: eso lo cubre «Variedad de secciones». El Congreso y las PASO ocupan dos lugares (Nº 6 y Nº 7), y las notas del Senado del 26/11 quedaron repartidas entre los dos.
+  - **Rótulos con pedazos de frase (I):** siguen «Patricia Bullrich, cambios quirúrgicos y proyecto reelija» y «Peter Lamelas, Trump y verlos juntos».
