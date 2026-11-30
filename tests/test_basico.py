@@ -216,6 +216,32 @@ def test_historias():
     assert rotulo(["La economía entró en recesión técnica", "Recesión técnica: qué dijo el Gobierno"], df, n).startswith("Recesión técnica")
 
 
+def test_union_mismo_partido():
+    # Propuesta M (29/11): en fútbol se unen los temas del mismo día que tratan el mismo partido.
+    from datetime import date
+    from informado.agrupar import tokens
+    from informado.historias import armar_historias, equipos_en, partido
+    assert equipos_en("Rosario Central vs. Barracas Central, hoy por el Torneo Clausura") == {"rosario central", "barracas central"}
+    assert equipos_en("Central eliminó por penales a Barracas") == {"rosario central", "barracas central"}
+    assert equipos_en("Independiente Rivadavia recibe a Boca") == {"independiente rivadavia", "boca"}
+    def tema(i, titulos, dia, sec="futbol"):
+        return {"id": f"t{i}", "seccion": sec, "seccion_nombre": sec, "titulo": titulos[0], "puntaje": 50,
+                "convergencia": 50, "jerarquia": 50, "n_tapas_home": 0, "terminos": [],
+                "notas": [{"id": f"n{i}{k}", "diario": f"d{k}", "titulo": t, "bajada": "", "url": f"https://x/{i}{k}",
+                           "fecha": f"2026-11-{dia}T18:00:00+00:00", "home_mejor_pos": None} for k, t in enumerate(titulos)]}
+    temas = [tema(1, ["Rosario Central eliminó a Barracas por penales", "Central eliminó a Barracas y es semifinalista",
+                      "Así quedó el cuadro del Clausura"], 29),
+             tema(2, ["Torneo Clausura: Central eliminó por penales a Barracas", "Rosario Central vs. Barracas Central: alargue"], 29),
+             tema(3, ["River y Barracas, la previa", "River recibe a Barracas"], 29),     # otro partido
+             tema(4, ["Rosario Central y Barracas Central: la previa", "Central recibe a Barracas"], 26),  # otro día
+             tema(5, ["Barros Schelotto puso en duda su continuidad en Vélez", "Racing sueña con Barros Schelotto"], 29)]
+    assert partido(temas[0]) == ("barracas central", "rosario central") and partido(temas[4]) is None
+    hs = armar_historias(temas, date(2026, 11, 29), tokens, [n["titulo"] for t in temas for n in t["notas"]])
+    por_tema = {t: h for h in hs for t in h["temas"]}
+    assert por_tema["t1"] is por_tema["t2"]
+    assert por_tema["t3"] is not por_tema["t1"] and por_tema["t4"] is not por_tema["t1"] and por_tema["t5"] is not por_tema["t1"]
+
+
 def test_conjuncion():
     from informado.historias import conjuncion
     assert conjuncion("informe") == "e" and conjuncion("INDEC") == "e" and conjuncion("Iglesia") == "e"

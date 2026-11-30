@@ -86,6 +86,56 @@ futbol_exterior:
                 detenido, detenida, detuvieron, denuncia, denunciado, racismo, racista, violencia,
                 asesinato, asesinado, atentado, guerra, internado, terapia intensiva, cancer]
 
+# Equipos para unir los temas de un mismo partido en una historia (propuesta M, aprobada por Nico el
+# 29/11). En fútbol las historias no se unen por parecido, pero los temas que comparten un día y cuyo
+# partido es el mismo (los dos equipos que más se nombran juntos en sus notas) van a una sola historia.
+# Cada equipo con sus formas de nombrarlo; se busca primero la forma más larga, así «Barracas Central»
+# no cuenta como «Central».
+futbol_equipos:
+  river: [river, river plate]
+  boca: [boca, boca juniors]
+  racing: [racing, racing club]
+  independiente: [independiente]
+  independiente rivadavia: [independiente rivadavia, la lepra mendocina]
+  san lorenzo: [san lorenzo]
+  huracan: [huracan]
+  velez: [velez, velez sarsfield]
+  estudiantes: [estudiantes, estudiantes de la plata, pincha]
+  estudiantes de rio cuarto: [estudiantes de rio cuarto]
+  gimnasia: [gimnasia, gimnasia y esgrima, gimnasia de la plata]
+  gimnasia de mendoza: [gimnasia de mendoza]
+  rosario central: [rosario central, central, canalla]
+  central cordoba: [central cordoba]
+  newells: [newells, newell s, newell s old boys, newells old boys]
+  lanus: [lanus]
+  banfield: [banfield]
+  talleres: [talleres]
+  belgrano: [belgrano]
+  instituto: [instituto]
+  argentinos juniors: [argentinos juniors, argentinos jrs, el bicho]
+  tigre: [tigre]
+  platense: [platense]
+  godoy cruz: [godoy cruz]
+  defensa y justicia: [defensa y justicia]
+  barracas central: [barracas central, barracas]
+  sarmiento: [sarmiento]
+  atletico tucuman: [atletico tucuman]
+  riestra: [riestra, deportivo riestra]
+  aldosivi: [aldosivi]
+  union: [union de santa fe]
+  san martin de san juan: [san martin de san juan]
+  palmeiras: [palmeiras]
+  flamengo: [flamengo]
+  fluminense: [fluminense]
+  botafogo: [botafogo]
+  corinthians: [corinthians]
+  sao paulo: [sao paulo]
+  gremio: [gremio]
+  cruzeiro: [cruzeiro]
+  atletico mineiro: [atletico mineiro]
+  penarol: [penarol]
+  nacional de montevideo: [nacional de montevideo]
+
 # Otros deportes que se cuelan en Fútbol (decisión de Nico del 27/11): van a «otros», salvo que la nota
 # esté en una sección no deportiva (Política, Economía, etc.), donde se clasifica como cualquier nota.
 futbol_otros_deportes: [basquet, baloncesto, nba]

@@ -5,7 +5,8 @@ temas de la misma sección que se parecen entre sí, para seguir un asunto toda 
 Aprobado por Nico el 25/11 (maqueta final).
 
 - Unión automática: similitud TF-IDF entre temas de la misma sección por encima de
-  PARAMS_HISTORIAS["umbral"]. En fútbol no se une solo (se mezclaba todo).
+  PARAMS_HISTORIAS["umbral"]. En fútbol no se une por parecido (se mezclaba todo), pero sí los temas
+  del mismo día que tratan el mismo partido (propuesta M, aprobada por Nico el 29/11).
 - El usuario puede unir más a mano desde la app (se guarda en su celular).
 - Rótulo automático con las palabras más distintivas de los títulos, tal como aparecen escritas.
 - Feed: por día (de lo más nuevo a lo más viejo); cada día, un evento por tema con una nota por diario.
@@ -18,6 +19,10 @@ from datetime import datetime, timedelta, timezone
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 
+from pathlib import Path
+
+import yaml
+
 from .stopwords import STOPWORDS
 from .texto import normalizar
 
@@ -25,6 +30,9 @@ AR = timezone(timedelta(hours=-3))
 PARAMS_HISTORIAS = {
     "umbral": 0.17,                  # similitud mínima entre dos temas para unirlos en una historia
     "secciones_sin_union": ["futbol"],
+    "union_partido": ["futbol"],     # secciones donde se unen los temas del mismo partido y día
+    "partido_min_notas": 2,          # notas que tienen que nombrar juntos a los dos equipos
+    "partido_min_parte": 1 / 3,      # y qué parte de las notas del tema son, como mínimo
     "bono_por_tema": 4,              # puntaje extra por cada tema unido (logarítmico)
     "propuestas": 12,
     "afuera": 12,
@@ -149,7 +157,51 @@ def _dia(iso):
     return datetime.fromisoformat(iso).astimezone(AR).date().isoformat()
 
 
-def unir_temas(temas, analizador, params=PARAMS_HISTORIAS):
+def _cargar_equipos():
+    ruta = Path(__file__).resolve().parent.parent / "config" / "temas.yaml"
+    cfg = yaml.safe_load(ruta.read_text(encoding="utf-8")) or {}
+    return cfg.get("futbol_equipos") or {}
+
+
+EQUIPOS = _cargar_equipos()
+
+
+def equipos_en(texto, equipos=None):
+    """Equipos nombrados en un texto. Se busca primero la forma más larga y se tapa lo encontrado,
+    así «Barracas Central» no cuenta también como «Central»."""
+    equipos = EQUIPOS if equipos is None else equipos
+    t = " " + normalizar(texto) + " "
+    formas = sorted(((normalizar(f), e) for e, fs in equipos.items() for f in fs), key=lambda x: -len(x[0]))
+    vistos = set()
+    for f, e in formas:
+        patron = re.compile(r"(?<!\w)" + re.escape(f) + r"(?!\w)")
+        if patron.search(t):
+            vistos.add(e)
+            t = patron.sub(" # ", t)
+    return vistos
+
+
+def partido(tema, equipos=None, params=PARAMS_HISTORIAS):
+    """Los dos equipos que más notas del tema nombran juntos, o None si no hay un partido claro."""
+    pares = Counter()
+    for n in tema["notas"]:
+        es = sorted(equipos_en(n["titulo"] + " " + (n.get("bajada") or ""), equipos))
+        pares.update((a, b) for i, a in enumerate(es) for b in es[i + 1:])
+    if not pares:
+        return None
+    (par, v), *resto = pares.most_common()
+    if resto and resto[0][1] == v:  # empate: no está claro de qué partido se trata
+        return None
+    if v < params["partido_min_notas"] or v < params["partido_min_parte"] * len(tema["notas"]):
+        return None
+    return par
+
+
+def _dias_tema(tema):
+    return {_dia(n["fecha"]) for n in tema["notas"]}
+
+
+def unir_temas(temas, analizador, params=PARAMS_HISTORIAS, equipos=None):
     """Grupos de índices de temas que forman una misma historia."""
     if not temas:
         return []
@@ -168,6 +220,15 @@ def unir_temas(temas, analizador, params=PARAMS_HISTORIAS):
         for j in range(i + 1, len(temas)):
             if (temas[i]["seccion"] == temas[j]["seccion"] and temas[i]["seccion"] not in params["secciones_sin_union"]
                     and S[i, j] > params["umbral"]):
+                padre[raiz(i)] = raiz(j)
+    # Mismo partido (propuesta M): temas de fútbol que comparten un día y nombran a los mismos dos equipos.
+    secs = params.get("union_partido", [])
+    cand = [i for i, t in enumerate(temas) if t["seccion"] in secs]
+    info = {i: (partido(temas[i], equipos, params), _dias_tema(temas[i])) for i in cand}
+    for x, i in enumerate(cand):
+        for j in cand[x + 1:]:
+            (pi, di), (pj, dj) = info[i], info[j]
+            if pi and pi == pj and temas[i]["seccion"] == temas[j]["seccion"] and di & dj:
                 padre[raiz(i)] = raiz(j)
     grupos = {}
     for i in range(len(temas)):
