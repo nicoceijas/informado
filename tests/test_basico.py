@@ -357,3 +357,21 @@ def test_excluir_en_vivo():
     assert fuera("Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este jueves")
     assert not fuera("El Canal de la Ciudad dejó de emitir programas en vivo y definen qué hacen con los empleados")
     assert not fuera("Boca cierra los octavos del Clausura frente a Independiente Rivadavia: seguí el partido en vivo")
+
+
+def test_tiempo_lectura_y_respaldo():
+    from datetime import date, datetime
+    from informado import tiempo as t
+    # formato esperado del SMN, todavía sin verificar contra el archivo real
+    tp = "Buenos Aires;1-Diciembre-2026;14:00;Algo nublado;15 km;25.3;26;55;Norte  12;1015.2 /\n"
+    smn = t.leer_tiepre(tp, "buenos aires")
+    assert smn["temp"] == 25.3 and smn["hora"].startswith("2026-12-01T14:00")
+    pr = "BUENOS_AIRES\n====\n" + "".join(f" 01/DIC/2026 {h:02d}Hs.   {v}   90 | 11   0.0\n" for h, v in ((3, 17.0), (9, 20.0), (15, 27.5), (21, 22.0)))
+    assert t.leer_pron5d(pr, "buenos aires", date(2026, 12, 1)) == {"min": 17.0, "max": 27.5}
+    assert t.leer_pron5d(pr.replace(" 03Hs", " 12Hs").replace(" 09Hs", " 18Hs"), "buenos aires", date(2026, 12, 1)) is None
+    om = {"temp": 24.0, "estado": "Nublado", "hora": "2026-12-01T14:15:00-03:00", "min": 16.0, "max": 28.0}
+    ahora, zona = datetime.fromisoformat("2026-12-01T14:30:00-03:00"), t.ZONAS[0]
+    assert t.elegir(zona, smn, None, om, None, ahora)["fuente_minmax"] == "Open-Meteo"
+    assert t.elegir(zona, None, None, om, None, ahora)["fuente"] == "Open-Meteo"
+    assert t.elegir(zona, None, None, None, om, ahora) == om
+    assert t.elegir(zona, None, None, None, om, datetime.fromisoformat("2026-12-01T18:00:00-03:00")) is None

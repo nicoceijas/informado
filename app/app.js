@@ -17,6 +17,8 @@ let TEMA_DE_NOTA = {};   // id de nota -> id de tema
 let busqueda = null;     // notas de la semana para buscar temas propios (carga diferida)
 let IND = null;          // indicadores (dólar, riesgo país, inflación)
 let SMN = null;          // alertas oficiales del SMN para el AMBA
+let TIEMPO = null;       // temperatura de la Ciudad y el Gran Buenos Aires
+let zonaTiempo = 0;      // zona que se está mostrando (rotan)
 const ui = {filtro: null, filtroHoy: null, vistaTema: 'historia', afuera: false, renombrando: false, uniendo: false};
 const app = document.getElementById('app');
 
@@ -150,12 +152,29 @@ function alertaSMN() {
   const zonas = a.zonas.slice(0, 4).join(', ') + (a.zonas.length > 4 ? ` y ${a.zonas.length - 4} zonas más` : '');
   return `<div class="alerta">${ICONO.viento}<div><b>${esc(titulo)}</b><span>${esc(zonas)}${esc(cuando)}. <a href="${esc(SMN.url)}" target="_blank" rel="noopener">Ver en el SMN ↗</a></span></div></div>`;
 }
+// El tiempo (1/12): rota entre la Ciudad y el Gran Buenos Aires. Un dato de 3 horas o más no se muestra.
+const grados = v => Math.round(v) + '°';
+const zonasTiempo = () => ((TIEMPO && TIEMPO.zonas) || []).filter(z => Date.now() - new Date(z.hora) < 3 * 3600000);
+function tiempoInterior() {
+  const l = zonasTiempo();
+  if (!l.length) return `<b>El tiempo</b><span>No pudimos obtener el clima. <a class="link" href="https://www.smn.gob.ar" target="_blank" rel="noopener">Consultalo en el SMN ↗</a></span>`;
+  const z = l[zonaTiempo % l.length];
+  const mm = z.min != null && z.max != null ? `Mín. ${grados(z.min)} · Máx. ${grados(z.max)}${z.fuente_minmax && z.fuente_minmax !== z.fuente ? ` (${esc(z.fuente_minmax)})` : ''}` : '';
+  return `<b>El tiempo</b><span class="zona">${esc(z.nombre)}</span><span class="temp"><strong>${grados(z.temp)}</strong>${esc(z.estado)}</span>${mm ? `<span>${mm}</span>` : ''}<span class="fuente">Dato de las ${esc(horaCorta(z.hora))} · <a class="link" href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.fuente)} ↗</a></span>`;
+}
+const tiempoHTML = () => `<div class="clima tiempo">${ICONO.clima}<div id="tiempo">${tiempoInterior()}</div></div>`;
+setInterval(() => {
+  const el = document.getElementById('tiempo');
+  if (!el || el.contains(document.activeElement)) return;
+  zonaTiempo++;
+  el.innerHTML = tiempoInterior();
+}, 8000);
 function climaHTML() {
   const smn = alertaSMN(), c = D.tu_dia && D.tu_dia.clima;
-  if (!c || !c.notas.length) return smn;
+  if (!c || !c.notas.length) return '';
   const alertaDiarios = c.alerta_amba && !(SMN && SMN.ok);
   const n = c.notas[0], leer = `<a href="${esc(n.url)}" target="_blank" rel="noopener"${alertaDiarios ? '' : ' class="link"'}>Leer en ${esc(nombreDiario(n.diario))} ↗</a>`;
-  if (smn) return smn + `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
+  if (smn) return `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
   return alertaDiarios ? `<div class="alerta">${ICONO.viento}<div><b>Alerta en el AMBA</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`
     : `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
 }
@@ -189,7 +208,7 @@ function vistaHoy() {
   const secs = Object.keys(D.secciones).filter(s => agenda.some(h => h.seccion === s));
   if (ui.filtroHoy && !secs.includes(ui.filtroHoy)) ui.filtroHoy = null;
   const l = agenda.filter(h => !ui.filtroHoy || h.seccion === ui.filtroHoy);
-  app.innerHTML = `${cabecera()}${climaHTML()}${cajaAntes()}
+  app.innerHTML = `${cabecera()}${alertaSMN()}${tiempoHTML()}${climaHTML()}${cajaAntes()}
   <section class="d24"><div class="top"><b>Hoy</b><span>${esc(fechaLarga(D.hoy.fecha))} · lo que está en la agenda de los diarios en estas 24 horas</span></div>${regla24()}
     <div class="pie24">Se actualiza cada 2 horas · última actualización: ${esc(horaCorta(D.generado))} (${esc(hace(D.generado))})</div></section>
   ${chipsHTML(secs, ui.filtroHoy, 'filtroHoy')}
@@ -782,6 +801,7 @@ async function iniciar() {
     D = await r.json();
     IND = await fetch('datos/indicadores.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
     SMN = await fetch('datos/alertas_smn.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
+    TIEMPO = await fetch('datos/tiempo.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
     prepararHistorias();
     render();
   } catch (e) {
