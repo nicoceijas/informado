@@ -1,4 +1,3212 @@
 {
+"6e0769b60e6f": {
+"id": "6e0769b60e6f",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_QIGwXoKmdK.html",
+"titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:13+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"b69b8731eb5d": {
+"id": "b69b8731eb5d",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_iELyEDUvlG.html",
+"titulo": "Euro hoy en Paraguay: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:12+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"a0b52307f677": {
+"id": "a0b52307f677",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_lnSfH77fYK.html",
+"titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:12+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"ca4cefbb1d37": {
+"id": "ca4cefbb1d37",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_oJW4pLkVI7.html",
+"titulo": "Euro hoy en Perú: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:11+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"02fb606af37c": {
+"id": "02fb606af37c",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_JtN4JRQSMd.html",
+"titulo": "Euro hoy en Nicaragua: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:10+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"7ce37de4f31e": {
+"id": "7ce37de4f31e",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_2RHLRK3L1r.html",
+"titulo": "Euro hoy en Panamá: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:10+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"967132c799ea": {
+"id": "967132c799ea",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_VyZLjDDPxh.html",
+"titulo": "Euro hoy en México: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:09+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"b4abca6575ca": {
+"id": "b4abca6575ca",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_jUjIhgcnON.html",
+"titulo": "Euro hoy en Honduras: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:09+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"7d26775fda18": {
+"id": "7d26775fda18",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_DUBacupbUP.html",
+"titulo": "Euro hoy en Guatemala: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:08+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"82f2be6655ba": {
+"id": "82f2be6655ba",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_1bXUsU1bz7.html",
+"titulo": "Euro hoy en República Dominicana: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:07+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"8f48968d77d1": {
+"id": "8f48968d77d1",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-colombia-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_q7xCYEOXd5.html",
+"titulo": "Euro hoy en Colombia: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:06+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"9bef63f47f78": {
+"id": "9bef63f47f78",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-costa-rica-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_eZPPCVMjUd.html",
+"titulo": "Euro hoy en Costa Rica: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:06+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"8641457061cc": {
+"id": "8641457061cc",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-chile-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_6F8NEKwJjU.html",
+"titulo": "Euro hoy en Chile: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:05+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"87fdf6e5da7e": {
+"id": "87fdf6e5da7e",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-bolivia-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_1HhMQiJdbt.html",
+"titulo": "Euro hoy en Bolivia: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:04+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"e206f469e0e4": {
+"id": "e206f469e0e4",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-en-brasil-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_ALVr1mLMOP.html",
+"titulo": "Euro hoy en Brasil: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:45:04+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"f5fa9d7e5000": {
+"id": "f5fa9d7e5000",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_iaf1hzgUxX.html",
+"titulo": "Dólar hoy en Venezuela: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:14+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"188071999ea4": {
+"id": "188071999ea4",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_mfkTtCFRWB.html",
+"titulo": "Dólar hoy en Uruguay: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:13+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"2156068b1c56": {
+"id": "2156068b1c56",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_YBHnfwLZ35.html",
+"titulo": "Dólar hoy en Perú: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:12+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"8a2b476de126": {
+"id": "8a2b476de126",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_Lwft1aAtOR.html",
+"titulo": "Dólar hoy en Paraguay: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:12+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"70dfc4cb4253": {
+"id": "70dfc4cb4253",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_qPR9xc4XHT.html",
+"titulo": "Dólar hoy en Nicaragua: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:11+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"0dde203bc0f7": {
+"id": "0dde203bc0f7",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_OyzVSQgiBc.html",
+"titulo": "Dólar hoy en Honduras: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:10+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"bb79596b4360": {
+"id": "bb79596b4360",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_sK5WefIzk3.html",
+"titulo": "Dólar hoy en México: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:10+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"d6e43d7475da": {
+"id": "d6e43d7475da",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_GX5V6V1svb.html",
+"titulo": "Dólar hoy en República Dominicana: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:09+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"3005d2acbe0f": {
+"id": "3005d2acbe0f",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_zpl4PTRA4v.html",
+"titulo": "Dólar hoy en Guatemala: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:09+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"34f20829ca10": {
+"id": "34f20829ca10",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-cuba-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_oToSCkQXAS.html",
+"titulo": "Dólar hoy en Cuba: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:07+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"1321846bdeb6": {
+"id": "1321846bdeb6",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-costa-rica-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_ajRnuKxUZK.html",
+"titulo": "Dólar hoy en Costa Rica: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:06+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"69649aa6e22e": {
+"id": "69649aa6e22e",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-colombia-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_5orp8F5ji6.html",
+"titulo": "Dólar hoy en Colombia: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:05+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"ff6034e8673f": {
+"id": "ff6034e8673f",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-chile-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_GH9qwrMo0l.html",
+"titulo": "Dólar hoy en Chile: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:04+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"8848ca5c7272": {
+"id": "8848ca5c7272",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-brasil-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_X7VZeFdkVh.html",
+"titulo": "Dólar hoy en Brasil: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:03+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"078c1498730e": {
+"id": "078c1498730e",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-hoy-en-bolivia-precio-y-cotizacion-de-la-divisa-este-martes-1-de-diciembre-de-2026_0_HesCE4kq4T.html",
+"titulo": "Dólar hoy en Bolivia: precio y cotización de la divisa este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:40:02+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"5d1fd73da570": {
+"id": "5d1fd73da570",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/por-que-el-8-de-diciembre-se-arma-el-arbolito-de-navidad-en-la-argentina-nid01122026/",
+"titulo": "Por qué el 8 de diciembre se arma el arbolito de Navidad en la Argentina",
+"bajada": "El país tiene una costumbre propia para el armado de este elemento central de los festejos de las Fiestas; qué no puede faltar en este tradicional símbolo navideño",
+"fecha": "2026-12-01T10:37:50+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 89
+},
+"39f775843c4b": {
+"id": "39f775843c4b",
+"diario": "ambito",
+"url": "https://www.ambito.com/deportes/el-ministerio-seguridad-prohibio-el-ingreso-la-cancha-16-hinchas-incidentes-dos-partidos-chacarita-n6351068",
+"titulo": "El Ministerio de Seguridad prohibió el ingreso a la cancha a 16 hinchas por incidentes en dos partidos de Chacarita",
+"bajada": "",
+"fecha": "2026-12-01T10:36:00+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
+},
+"243609810975": {
+"id": "243609810975",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/salud/el-sur-de-brasil-espera-record-de-argentinos-a-pesar-del-aumento-en-los-alquileres-nid01122026/",
+"titulo": "El sur de Brasil espera récord de argentinos, a pesar del aumento en los alquileres",
+"bajada": "Los alojamientos en las playas de Santa Catarina registran un 50 por ciento de reservas; los precios aumentaron en reales; cómo evitar estafas",
+"fecha": "2026-12-01T10:35:00+00:00",
+"seccion": "salud",
+"palabras_clave": [
+"Salud"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:salud"
+},
+"d939fb612f74": {
+"id": "d939fb612f74",
+"diario": "perfil",
+"url": "https://www.perfil.com/politica/elecciones-2027-acuerdo-entre-larreta-y-cristina-kirchner-a0app8K1G8GL",
+"titulo": "Rodríguez Larreta abrió la posibilidad de un acuerdo con Cristina Kirchner para las presidenciales de 2027",
+"bajada": "El legislador porteño dijo que no tendría inconvenientes en reunirse con la expresidenta y planteó que “importa más a dónde vamos que de dónde venimos”. Leer más",
+"fecha": "2026-12-01T10:32:49+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 86
+},
+"677d33fd3076": {
+"id": "677d33fd3076",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/ethereum-hoy-cotizacion-y-precio-del-eth-este-martes-1-de-diciembre-de-2026_0_WIcQmKCdbN.html",
+"titulo": "Ethereum hoy: cotización y precio del ETH este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:30:02+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"65878ce9237d": {
+"id": "65878ce9237d",
+"diario": "infobae",
+"url": "https://www.infobae.com/opinion/2026/12/01/el-mundo-no-se-pone-de-acuerdo-en-cuantas-horas-trabajar-pero-si-en-que-hay-que-contabilizarlas/",
+"titulo": "El mundo no se pone de acuerdo en cuántas horas trabajar, pero sí en que hay que contabilizarlas",
+"bajada": "Brasil eliminó la escala 6x1 y fijó dos días de descanso, mientras Chile, México y Colombia avanzan con cambios que obligan a las compañías a documentar el tiempo cumplido por sus plantillas",
+"fecha": "2026-12-01T10:28:46+00:00",
+"seccion": "opinion",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion"
+},
+"0d4cd599f5f5": {
+"id": "0d4cd599f5f5",
+"diario": "popular",
+"url": "https://www.diariopopular.com.ar/clima/el-tiempo-el-amba-este-martes-1-diciembre-n931947",
+"titulo": "El tiempo en el AMBA para este martes 1 de diciembre",
+"bajada": "El Servicio Meteorológico Nacional (SMN) anticipa una jornada con temperaturas más bajas y lluvias en la Ciudad de Buenos Aires y el Conurbano.",
+"fecha": "2026-12-01T10:27:00+00:00",
+"seccion": "clima",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"popular/rss:ultimo",
+"popular/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "ciudad",
+"motivo": "palabras:amba,ciudad de buenos aires,conurbano",
+"home_mejor_pos": 3,
+"home_top10_corridas": 1
+},
+"64922ef7cad9": {
+"id": "64922ef7cad9",
+"diario": "perfil",
+"url": "https://www.perfil.com/economia/el-gobierno-oficializo-las-nuevas-tarifas-de-luz-y-gas-de-diciembre-cuanto-habra-que-pagar-aaMBK9u7LKMd",
+"titulo": "El Gobierno oficializó las nuevas tarifas de luz y gas de diciembre: cuánto habrá que pagar",
+"bajada": "La Secretaría de Energía informó que las boletas de gas natural subirán un 2,26% a nivel nacional. En electricidad, la ampliación del bloque de consumo subsidiado compensará la actualización de los componentes tarifarios. Leer más",
+"fecha": "2026-12-01T10:25:11+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 87
+},
+"26c5461b3516": {
+"id": "26c5461b3516",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/euro-hoy-precio-y-a-cuanto-cotiza-este-martes-1-de-diciembre-de-2026_0_WDQDbSS78M.html",
+"titulo": "Euro hoy: precio y a cuánto cotiza este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:25:02+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"3894e231b299": {
+"id": "3894e231b299",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/real-hoy-precio-y-a-cuanto-cotiza-este-martes-1-de-diciembre-de-2026_0_xiVvBB0akR.html",
+"titulo": "Real hoy: precio y a cuánto cotiza este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:25:02+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"11eedc2c240f": {
+"id": "11eedc2c240f",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/campo/feroz-incendio-se-quemaron-dos-cosechadoras-y-165-hectareas-mientras-cosechaban-trigo-nid30112026/",
+"titulo": "Feroz incendio: se quemaron dos cosechadoras y 165 hectáreas mientras cosechaban trigo",
+"bajada": "El sorpresivo fuego, cuya causa no se informó, afectó lotes de trigo, raigrás segado y rastrojo en un establecimiento entre Escriña y Gilbert, en Entre Ríos; el operativo reunió a 21 bomberos de tres cuarteles y demandó más de cinco…",
+"fecha": "2026-12-01T10:25:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Campo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 57
+},
+"57ab835122d1": {
+"id": "57ab835122d1",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/campo/triunfo-judicial-productores-lograron-que-la-justicia-le-ordene-a-otro-municipio-que-explique-como-nid30112026/",
+"titulo": "Polémica por las tasas: fueron a la Justicia y lograron que a un municipio le ordenen que explique cómo gasta los fondos",
+"bajada": "Tres empresas agropecuarias consiguieron una sentencia favorable para acceder a información sobre la recaudación y el destino de los recursos destinados al mantenimiento de los caminos rurales de Lincoln, que deberá entregar la documentación en un plazo de 45 días",
+"fecha": "2026-12-01T10:24:34+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Campo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 56
+},
+"4bfb669d8b66": {
+"id": "4bfb669d8b66",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/el-mundo/detuvieron-a-14-atletas-franceses-en-chile-por-ingresar-sin-autorizacion-al-gigante-de-tarapaca-para-nid30112026/",
+"titulo": "Detuvieron a 14 atletas franceses en Chile por ingresar sin autorización al Gigante de Tarapacá para grabar una publicidad",
+"bajada": "Los deportistas ingresaron a un área arqueológica protegida en el desierto de Atacama; las autoridades investigan si ocasionaron daños en el geoglifo preincaico de 600 años de antigüedad",
+"fecha": "2026-12-01T10:23:46+00:00",
+"seccion": "el-mundo",
+"palabras_clave": [
+"El Mundo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "seccion:el-mundo",
+"home_mejor_pos": 28
+},
+"fd613e5985e7": {
+"id": "fd613e5985e7",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/bitcoin-hoy-cotizacion-y-precio-del-btc-este-martes-1-de-diciembre-de-2026_0_0r6xQNf0m8.html",
+"titulo": "Bitcoin hoy: cotización y precio del BTC este martes 1 de diciembre de 2026",
+"bajada": "",
+"fecha": "2026-12-01T10:22:02+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"a9191cb1fbc8": {
+"id": "a9191cb1fbc8",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/que-santo-se-celebra-hoy-a-quien-rezarle-en-diciembre-2026-nid01122026/",
+"titulo": "Qué santo se celebra hoy: a quién rezarle en diciembre 2026",
+"bajada": "Durante el último mes del año hay distintas celebraciones religiosas como la Navidad, la Inmaculada Concepción de la Virgen, María Desatanudos y el Día de los Santos Inocentes",
+"fecha": "2026-12-01T10:21:18+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 92
+},
+"9652ef6ec4d1": {
+"id": "9652ef6ec4d1",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/el-mundo/rumbo-al-ojo-de-quebec-una-odisea-en-auto-hacia-uno-de-los-crateres-mejor-conservados-del-planeta-nid01122026/",
+"titulo": "Rumbo al Ojo de Quebec: una aventura en auto hacia uno de los cráteres mejor conservados del planeta",
+"bajada": "",
+"fecha": "2026-12-01T10:15:01+00:00",
+"seccion": "el-mundo",
+"palabras_clave": [
+"Historias para conocer",
+"Canadá",
+"El Mundo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "seccion:el-mundo",
+"home_mejor_pos": 91
+},
+"d63e91be01e1": {
+"id": "d63e91be01e1",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/",
+"titulo": "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así fue la presentación de Argentina LNG",
+"bajada": "La petrolera estatal y sus socios italiano y emiratí sellaron en el Palacio Libertad la mayor inversión privada de la historia argentina para exportar el gas de Vaca Muerta a los mercados de Europa y Asia desde 2030",
+"fecha": "2026-12-01T10:11:54+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"eb52a79c9589": {
+"id": "eb52a79c9589",
+"diario": "perfil",
+"url": "https://www.perfil.com/deportes/river-y-la-preocupacion-por-los-penales-los-numeros-que-encienden-una-alarma-antes-de-la-semifinal-con-independiente-aTJtY0a6mE3N",
+"titulo": "River y la preocupación por los penales: los números que encienden una alarma antes de la semifinal con Independiente",
+"bajada": "El Millonario viene de desperdiciar dos penales ante Instituto y acumula una efectividad del 62,5% en la temporada. Sin embargo, Santiago Beltrán también tiene argumentos para ilusionarse con una eventual definición. Leer más",
+"fecha": "2026-12-01T10:11:25+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:independiente,river"
+},
+"69fa7909772b": {
+"id": "69fa7909772b",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/de-cuanto-es-la-tarjeta-alimentar-en-diciembre-2026-con-el-bono-extra-nid30112026/",
+"titulo": "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 2026 con el bono extra",
+"bajada": "Por única vez, en el último mes del año se añade un complemento adicional extraordinario, según la conformación del grupo familiar",
+"fecha": "2026-12-01T10:11:04+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 147
+},
+"258a802ffcf6": {
+"id": "258a802ffcf6",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-diciembre-de-2026-nid26112026/",
+"titulo": "A cuánto llega la jubilación mínima en diciembre de 2026",
+"bajada": "Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo",
+"fecha": "2026-12-01T10:11:02+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"427f30b69362": {
+"id": "427f30b69362",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-diciembre-de-2026-nid24112026/",
+"titulo": "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026",
+"bajada": "Los titulares de esta prestación tienen un aumento del 2,17%; cuál es la cifra que se acredita en el último mes del año",
+"fecha": "2026-12-01T10:10:58+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"69600fdc6453": {
+"id": "69600fdc6453",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/pagos-anses-a-cuanto-llega-la-puam-en-diciembre-de-2026-con-el-aumento-el-bono-confirmado-y-el-nid19112026/",
+"titulo": "Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado y el aguinaldo",
+"bajada": "Los haberes tienen una suba del 2,17%; cuáles son los valores exactos para este mes, junto al bono y la segunda cuota del aguinaldo",
+"fecha": "2026-12-01T10:10:57+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"f3b2611d0fb9": {
+"id": "f3b2611d0fb9",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-diciembre-de-2026-con-el-bono-el-nid18112026/",
+"titulo": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el bono, el aguinaldo y el aumento",
+"bajada": "Las pensiones aumentan un 2,17%; cuáles son las cifras con el bono y la segunda cuota del aguinaldo",
+"fecha": "2026-12-01T10:10:54+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"a40bc5fb7a1e": {
+"id": "a40bc5fb7a1e",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-diciembre-2026-con-el-aumento-nid17112026/",
+"titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026, con el aumento oficial",
+"bajada": "Este mes, el incremento en la prestación es del 2,17%, cuáles son los nuevos valores, según el caso",
+"fecha": "2026-12-01T10:10:52+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"e556f5e9ca5f": {
+"id": "e556f5e9ca5f",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-noviembre-2026-con-el-aumento-el-bono-y-el-aguinaldo-nid16112026/",
+"titulo": "Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo",
+"bajada": "Para la actualización de haberes se toma el 2,17%, del último índice de inflación que publicó el Indec; cuáles son las cifras para el último mes del año",
+"fecha": "2026-12-01T10:10:50+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"5beac8c52e21": {
+"id": "5beac8c52e21",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/calendario-de-pago-del-ips-cuando-cobro-la-jubilacion-en-noviembre-2026-nid17112026/",
+"titulo": "Calendario de pago del IPS: cuándo cobro la jubilación del Instituto de Previsión Social en noviembre 2026",
+"bajada": "La prestación de los pensionados de la provincia de Buenos Aires se cobra según la terminación del DNI del beneficiario en dos jornadas a fines del anteúltimo mes del año",
+"fecha": "2026-12-01T10:10:48+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"d7b470117787": {
+"id": "d7b470117787",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/cuando-cobro-anses-el-calendario-completo-de-diciembre-2026-nid30112026/",
+"titulo": "Cuándo cobro Anses: el calendario completo de diciembre 2026",
+"bajada": "El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del último mes del año, según la terminación del DNI",
+"fecha": "2026-12-01T10:10:46+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"165905f15b45": {
+"id": "165905f15b45",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/paritarias-con-aumento-cuanto-cobran-los-empleados-de-comercio-en-diciembre-de-2026-con-el-aguinaldo-nid01122026/",
+"titulo": "Paritarias con aumento: cuánto cobran los empleados de comercio en diciembre de 2026 con el aguinaldo",
+"bajada": "Este mes rige un aumento del 1,9%; cuáles son las cifras finales para cada categoría de trabajador",
+"fecha": "2026-12-01T10:10:40+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"9b208bc714bb": {
+"id": "9b208bc714bb",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/cuando-empieza-el-verano-2026-en-la-argentina-nid29102026/",
+"titulo": "Cuándo empieza el verano 2026 en la Argentina",
+"bajada": "El Servicio Hidrográfico Nacional (SHN) confirmó la fecha de la estación del año marcada por las altas temperaturas",
+"fecha": "2026-12-01T10:10:37+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"20a84a95a727": {
+"id": "20a84a95a727",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-cuando-se-vota-gobernador-en-salta-nid17112026/",
+"titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
+"bajada": "La provincia desdobla la votación de las elecciones nacionales del año próximo; cuándo serán los comicios locales",
+"fecha": "2026-12-01T10:10:34+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
+},
+"0877e211fbbd": {
+"id": "0877e211fbbd",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/donde-voto-publicaron-el-padron-provisorio-para-las-elecciones-de-argentina-2027-nid02112026/",
+"titulo": "Dónde voto: publicaron el padrón provisorio para las elecciones de Argentina 2027",
+"bajada": "El año que viene los argentinos elegirán a su próximo presidente, y es importante para los que van a votar conocer previamente el lugar en el que ejercerán el sufragio para agilizar el trámite electoral",
+"fecha": "2026-12-01T10:10:32+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
+},
+"3aad9b4723c5": {
+"id": "3aad9b4723c5",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/calendario-de-pagos-cuando-cobran-los-jubilados-de-la-anses-el-aguinaldo-de-diciembre-2026-nid26112026/",
+"titulo": "Calendario de pagos: cuándo cobran los jubilados de la Anses el aguinaldo de diciembre 2026",
+"bajada": "El pago de haberes va a acompañado de la segunda cuota del aguinaldo; cuándo se acredita según el tipo de jubilación o pensión",
+"fecha": "2026-12-01T10:10:29+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"55810a716f19": {
+"id": "55810a716f19",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/fecha-limite-hasta-que-dia-me-pueden-pagar-el-aguinaldo-en-diciembre-2026-nid18112026/",
+"titulo": "Fecha límite: hasta qué día me pueden pagar el aguinaldo en diciembre 2026",
+"bajada": "Qué dice la Ley de Contrato de Trabajo acerca de la fecha en el calendario que se puede percibir este salario",
+"fecha": "2026-12-01T10:10:27+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"9c221bd175a5": {
+"id": "9c221bd175a5",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/como-se-calcula-el-aguinaldo-de-diciembre-2026-en-la-argentina-nid16112026/",
+"titulo": "Cómo se calcula el aguinaldo de diciembre 2026 en la Argentina",
+"bajada": "En el último mes del año se entrega un monto adicional; así se puede calcular con exactitud, según el tiempo trabajado",
+"fecha": "2026-12-01T10:10:24+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"b525e8a7a161": {
+"id": "b525e8a7a161",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/aguinaldo-2026-cuando-se-paga-en-la-argentina-y-cual-es-el-calculo-nid10112026/",
+"titulo": "Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se cobra",
+"bajada": "La fecha exacta de cobro del SAC está prevista en la legislación; la segunda cuota de este concepto se entrega en diciembre y corresponde al 50% del sueldo de mayor remuneración mensual",
+"fecha": "2026-12-01T10:10:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"c77bcc72100c": {
+"id": "c77bcc72100c",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/cuando-se-cobra-el-aguinaldo-de-diciembre-2026-en-la-argentina-fecha-de-pago-y-a-quienes-les-nid02112026/",
+"titulo": "Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes les corresponde",
+"bajada": "La legislación establece una fecha límite para abonar el SAC de la segunda mitad del año; a quiénes les corresponde y cómo se calcula este concepto",
+"fecha": "2026-12-01T10:09:57+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"6b3a83232466": {
+"id": "6b3a83232466",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/2026/fin-de-semana-extralargo-cuando-son-los-feriados-de-carnaval-2027-en-la-argentina-nid19112026/",
+"titulo": "Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina",
+"bajada": "La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes",
+"fecha": "2026-12-01T10:09:55+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"2026"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"d5a914620e8d": {
+"id": "d5a914620e8d",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/cuando-se-arma-el-arbolito-de-navidad-en-la-argentina-2026-nid19112026/",
+"titulo": "Cuándo se arma el arbolito de Navidad en la Argentina 2026",
+"bajada": "Esta celebración, que se da en el último mes del año, reúne a la familia; a continuación, la fecha exacta para decorar con objetos navideños",
+"fecha": "2026-12-01T10:09:53+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"5acfce304d22": {
+"id": "5acfce304d22",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/un-tunel-de-400-metros-y-lugar-para-150000-personas-asi-es-la-megaobra-subterranea-del-autodromo-nid25112026/",
+"titulo": "Un túnel de 400 metros y lugar para 150.000 personas: así es la megaobra subterránea del Autódromo para recibir al MotoGP y la F1",
+"bajada": "La obra subterránea conecta la avenida Roca con la zona de boxes para agilizar la logística; todos los detalles de la construcción, a continuación",
+"fecha": "2026-12-01T10:09:51+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"be0cd237f194": {
+"id": "be0cd237f194",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
+"titulo": "Feriados de diciembre en Argentina: uno por uno, todos los días marcados en el calendario oficial",
+"bajada": "Este mes hay un día no laborable y dos feriados que conforman dos fines de semana largos en el país; el detalle, a continuación",
+"fecha": "2026-12-01T10:09:49+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"2026"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"8fa814474061": {
+"id": "8fa814474061",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/2026/cuando-es-el-feriado-del-8-de-diciembre-hay-fin-de-semana-largo-en-la-argentina-nid29112026/",
+"titulo": "Cuándo es el feriado del 8 de diciembre: ¿hay fin de semana largo en la Argentina?",
+"bajada": "Al sábado y domingo se suma un día no laborable y un asueto; quiénes podrán tener un receso prolongado",
+"fecha": "2026-12-01T10:09:46+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"2026"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"f23dda27ce0a": {
+"id": "f23dda27ce0a",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/2026/cuando-cae-el-feriado-por-el-dia-de-la-inmaculada-concepcion-en-diciembre-de-2026-en-la-argentina-nid26112026/",
+"titulo": "Cuándo cae el feriado por el Día de la Inmaculada Concepción en diciembre de 2026 en la Argentina",
+"bajada": "El calendario oficial de asuetos contempla la llegada de esta jornada, que, al unirse al lunes no laborable, constituye un descanso extendido",
+"fecha": "2026-12-01T10:09:44+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"2026"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"5a0b3987c8ec": {
+"id": "5a0b3987c8ec",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/2026/hay-dos-fines-de-semana-largos-estos-son-todos-los-feriados-de-diciembre-2026-en-la-argentina-nid25112026/",
+"titulo": "Hay dos fines de semana largos: estos son todos los feriados de diciembre 2026 en la Argentina",
+"bajada": "El último mes del año tiene dos feriados inamovibles y un día no laborable; los asuetos conforman dos descansos prolongados en la mayoría de la población",
+"fecha": "2026-12-01T10:09:42+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"2026"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"9cfd049de737": {
+"id": "9cfd049de737",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/calendario-de-feriados-2027-en-argentina-uno-por-uno-los-dias-definidos-y-los-que-esperan-nid24112026/",
+"titulo": "Calendario de feriados 2027 en Argentina: uno por uno, los días definidos y los que esperan confirmación oficial",
+"bajada": "Ya se puede consultar el listado de asuetos inamovibles; los trasladables tienen una regla fija para saber a qué fecha pasan; solo resta la definición oficial sobre los días no laborables",
+"fecha": "2026-12-01T10:09:39+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"Feriados"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"21a8a3b0077d": {
+"id": "21a8a3b0077d",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/feriados/2026/hay-fin-de-semana-largo-por-el-feriado-del-8-de-diciembre-en-la-argentina-nid24112026/",
+"titulo": "¿Hay fin de semana largo por el feriado del 8 de diciembre en la Argentina?",
+"bajada": "Este año, el Día de la Inmaculada Concepción de María cae martes; sin embargo, se le suma el lunes como día no laborable, lo que configura un finde XXL en el país",
+"fecha": "2026-12-01T10:09:38+00:00",
+"seccion": "feriados",
+"palabras_clave": [
+"2026"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"d45046b8ecba": {
+"id": "d45046b8ecba",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-santa-fe-este-2026-nid30112026/",
+"titulo": "Fecha exacta: cuándo terminan las clases en Santa Fe este 2026",
+"bajada": "Conocé cuál es el último día de clases para los alumnos santafesinos; el listado completo del resto de las provincias",
+"fecha": "2026-12-01T10:09:31+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 146
+},
+"7386f26c038f": {
+"id": "7386f26c038f",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-cordoba-este-2026-nid26112026/",
+"titulo": "Fecha exacta: cuándo terminan las clases en Córdoba este 2026",
+"bajada": "En la tercera semana de diciembre culmina el ciclo lectivo; cuál es el último día de clases",
+"fecha": "2026-12-01T10:09:28+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"b5bcc43a314c": {
+"id": "b5bcc43a314c",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-la-ciudad-de-buenos-aires-este-2026-nid25112026/",
+"titulo": "Fecha exacta: cuándo terminan las clases en la ciudad de Buenos Aires este 2026",
+"bajada": "La finalización del ciclo lectivo coincide con la tercera semana de diciembre; cuándo es el inicio del año próximo",
+"fecha": "2026-12-01T10:09:27+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "ciudad",
+"motivo": "palabras:ciudad de buenos aires"
+},
+"811244011df3": {
+"id": "811244011df3",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/cuando-terminan-las-clases-2026-en-la-argentina-provincia-por-provincia-nid24112026/",
+"titulo": "Cuándo terminan las clases 2026 en la Argentina, provincia por provincia",
+"bajada": "Cada rincón del país tiene la fecha confirmada para la culminación del calendario escolar",
+"fecha": "2026-12-01T10:09:25+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"a55a8d3b8bd7": {
+"id": "a55a8d3b8bd7",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-la-provincia-de-buenos-aires-este-2026-nid19112026/",
+"titulo": "Fecha exacta: cuándo terminan las clases en la provincia de Buenos Aires este 2026",
+"bajada": "La finalización del ciclo lectivo se ubica en la cuarta semana de diciembre; cuáles son las fechas en todo el país",
+"fecha": "2026-12-01T10:09:22+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"0d06bbc30dbe": {
+"id": "0d06bbc30dbe",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/cuando-empiezan-las-clases-en-caba-2027-el-gobierno-porteno-confirmo-la-fecha-exacta-nid11112026/",
+"titulo": "Cuándo empiezan las clases en CABA 2027: el gobierno porteño confirmó la fecha exacta",
+"bajada": "El cronograma incluye la vuelta de los docentes, el inicio del secundario, el receso de invierno y el fin de clases del próximo año",
+"fecha": "2026-12-01T10:09:20+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "sindicales",
+"motivo": "palabras:docentes"
+},
+"2b60c866242d": {
+"id": "2b60c866242d",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-tarjeta-hoy-cotiza-martes-01-diciembre_0_Egbn4akQep.html",
+"titulo": "Dólar tarjeta hoy: a cuánto cotiza este martes 01 de diciembre",
+"bajada": "",
+"fecha": "2026-12-01T10:08:07+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"694663d33880": {
+"id": "694663d33880",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-martes-01-diciembre_0_gB8DejsUHh.html",
+"titulo": "Dólar CCL hoy: a cuánto cotiza este martes 01 de diciembre",
+"bajada": "",
+"fecha": "2026-12-01T10:08:07+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"e2cd6caee221": {
+"id": "e2cd6caee221",
+"diario": "cronista",
+"url": "https://www.cronista.com/finanzas-mercados/nace-un-nuevo-gigante-en-la-city-arrancan-los-fal-y-mas-de-500000-empresas-invierten-en-el-mercado/",
+"titulo": "Nace un nuevo gigante en la City: arrancan los FAL y más de 500.000 empresas invierten en el mercado",
+"bajada": "",
+"fecha": "2026-12-01T10:06:54+00:00",
+"seccion": "finanzas-mercados",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:finanzas-mercados",
+"home_mejor_pos": 54
+},
+"30186654ae08": {
+"id": "30186654ae08",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-mep-hoy-cotiza-martes-01-diciembre_0_04SFzjh2gh.html",
+"titulo": "Dólar MEP hoy: a cuánto cotiza este martes 01 de diciembre",
+"bajada": "",
+"fecha": "2026-12-01T10:05:07+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"26707d3a5759": {
+"id": "26707d3a5759",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/dolar-cripto-hoy-cotiza-martes-01-diciembre_0_TwNcRlY0vx.html",
+"titulo": "Dólar cripto hoy: a cuánto cotiza este martes 01 de diciembre",
+"bajada": "",
+"fecha": "2026-12-01T10:05:07+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"0a4d6fbc27ea": {
+"id": "0a4d6fbc27ea",
+"diario": "cronista",
+"url": "https://www.cronista.com/finanzas-mercados/fal-pronostican-que-ingresaran-al-mercado-un-aluvion-de-miles-de-millones-de-dolares/",
+"titulo": "FAL: pronostican que ingresará al mercado un aluvión de miles de millones de dólares",
+"bajada": "",
+"fecha": "2026-12-01T10:03:20+00:00",
+"seccion": "finanzas-mercados",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:finanzas-mercados",
+"home_mejor_pos": 53
+},
+"b3c502386795": {
+"id": "b3c502386795",
+"diario": "clarin",
+"url": "https://www.clarin.com/internacional/cierto-dicen-estambul-gatos-comprobarlo_0_nhOoM8v4oG.html",
+"titulo": "¿Es cierto lo que dicen de Estambul y los gatos? Fui a comprobarlo",
+"bajada": "",
+"fecha": "2026-12-01T10:01:24+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional",
+"home_mejor_pos": 89
+},
+"1b42fb35b2a7": {
+"id": "1b42fb35b2a7",
+"diario": "ambito",
+"url": "https://www.ambito.com/economia/dolar-tasas-o-inflacion-cual-ganara-la-carrera-un-diciembre-marcado-aguinaldos-y-la-cobertura-cara-2027-n6350826",
+"titulo": "Dólar, tasas o inflación: ¿cuál ganará la carrera en un diciembre marcado por aguinaldos y la cobertura de cara a 2027?",
+"bajada": "La mayor demanda de pesos por el pago de aguinaldos y los gastos de las fiestas podría moderar la presión sobre los dólares financieros. Sin embargo, la búsqueda de cobertura cambiaria, los abultados vencimientos de deuda en moneda local y…",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:ultimo",
+"ambito/rss:economia",
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 4,
+"home_top10_corridas": 1
+},
+"0a792f59a93b": {
+"id": "0a792f59a93b",
+"diario": "ambito",
+"url": "https://www.ambito.com/economia/la-mirada-los-inversores-externos-aplauden-las-politicas-milei-pero-temen-el-avance-la-oposicion-2027-n6351019",
+"titulo": "La mirada de los inversores externos: aplauden las políticas de Milei pero temen el avance de la oposición para 2027",
+"bajada": "A pesar del fuerte respaldo empresario al rumbo fiscal y las extraordinarias proyecciones de superávit comercial, los analistas internacionales imponen cautela bajo la consigna de \"Wait and see\". Preocupación por la fragilidad institucional y el temor al regreso del péndulo…",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:ultimo",
+"ambito/rss:economia",
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 22
+},
+"fe9988fdafcb": {
+"id": "fe9988fdafcb",
+"diario": "ambito",
+"url": "https://www.ambito.com/economia/eeuu-otra-vez-bancos-regionales-la-picota-n6351023",
+"titulo": "Alarma en EEUU: la quiebra de un banco con activos por u$s5.900 millones expone los riesgos de la deuda inmobiliaria",
+"bajada": "El viernes clausuraron un banco de Indiana con activos por casi 6.000 millones de dólares. Los analistas advierten que los bancos regionales en EEUU están empezando a quebrar de nuevo. ¿La culpa?, los bienes inmuebles comerciales. También la suba de…",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:ultimo",
+"ambito/rss:economia",
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 5,
+"home_top10_corridas": 1
+},
+"aa243d5863c6": {
+"id": "aa243d5863c6",
+"diario": "ambito",
+"url": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
+"titulo": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
+"bajada": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:ultimo",
+"ambito/rss:economia",
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 25
+},
+"14d9a00418a1": {
+"id": "14d9a00418a1",
+"diario": "perfil",
+"url": "https://www.perfil.com/economia/cuanto-gana-un-empleado-de-seguridad-privada-en-diciembre-de-2026-a40-awvOl6f8xNtI",
+"titulo": "Cuánto gana un empleado de seguridad privada en diciembre de 2026 con el aumento salarial y los adicionales acordados",
+"bajada": "El acuerdo paritario establece una actualización de los sueldos básicos y el pago de una suma no remunerativa de $120.000. Las escalas salariales contemplan nueve categorías laborales. Leer más",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"4b85ccf3325b": {
+"id": "4b85ccf3325b",
+"diario": "perfil",
+"url": "https://www.perfil.com/economia/pami-quienes-deben-vacunarse-contra-el-dengue-y-la-fiebre-amarilla-a40-abQL81k60YNT",
+"titulo": "PAMI advierte sobre las vacunas contra el dengue y la fiebre amarilla: qué tener en cuenta antes de aplicárselas",
+"bajada": "El organismo remarcó la importancia de mantener las medidas de prevención contra las picaduras de mosquitos. También brindó recomendaciones para quienes tienen previsto viajar a zonas de riesgo. Leer más",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"8d934c7fcd8a": {
+"id": "8d934c7fcd8a",
+"diario": "perfil",
+"url": "https://www.perfil.com/economia/anses-quienes-cobran-primero-en-diciembre-a40-aM8H82T2yOxb",
+"titulo": "Calendario de diciembre de ANSES: quiénes serán los primeros en cobrar con el aguinaldo tras el fin de semana largo",
+"bajada": "Los feriados del lunes 7 y martes 8 condicionarán el inicio del cronograma mensual. El organismo previsional comenzará a abonar las prestaciones el miércoles 9, según la terminación del documento. Leer más",
+"fecha": "2026-12-01T10:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 89
+},
+"54900421fa8c": {
+"id": "54900421fa8c",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/colombia-recibira-la-primera-reunion-del-escudo-de-las-americas-de-trump/",
+"titulo": "Colombia recibirá la primera reunión del “Escudo de las Américas” de Trump",
+"bajada": "El Escudo de las Américas , la alianza hemisférica impulsada por el presidente estadounidense, Donald Trump, se reunirá por primera vez los próximos 27 y 28 de enero en la ciudad colombiana de Medellín.",
+"fecha": "2026-12-01T09:58:16+00:00",
+"seccion": "",
+"palabras_clave": [
+"Colombia",
+"Donald Trump"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "palabras:5",
+"home_mejor_pos": 34
+},
+"c7d687d59b94": {
+"id": "c7d687d59b94",
+"diario": "cronista",
+"url": "https://www.cronista.com/economia-politica/nuevo-amparo-de-los-farmaceuticos-contra-milei-por-que-ponen-foco-en-la-desregulacion-de-insumos-medicos/",
+"titulo": "Nuevo amparo de los farmacéuticos contra Milei: por qué ponen foco en la desregulación de insumos médicos",
+"bajada": "El sindicato SAFYB presentó una demanda contra la decisión de Salud de eliminar la exclusividad en la dirección técnica de establecimientos de productos biomédicos. Advierte sobre riesgos sanitarios y laborales. El antecedente judicial que puso límites al DNU 70/2023",
+"fecha": "2026-12-01T09:53:31+00:00",
+"seccion": "economia-politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/rss:ultimo",
+"cronista/rss:economia_politica",
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "sindicales",
+"motivo": "palabras:sindicato",
+"home_mejor_pos": 55
+},
+"fe8e75c9b83e": {
+"id": "fe8e75c9b83e",
+"diario": "perfil",
+"url": "https://www.perfil.com/actualidad/anthropic-retraso-el-entrenamiento-de-su-nueva-ia-por-seguridad-y-prepara-un-anuncio-sobre-datos-encriptados-alD037F4wYQ1",
+"titulo": "Anthropic retrasó el entrenamiento de su nueva IA por seguridad y prepara un anuncio sobre datos encriptados",
+"bajada": "Dario Amodei, CEO de la empresa, anunció una pausa preventiva de seis semanas y reclamó regulaciones a los gobiernos para los modelos más avanzados, en medio de versiones sobre un posible avance de la herramienta contra información privada. Leer más",
+"fecha": "2026-12-01T09:51:21+00:00",
+"seccion": "actualidad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"8c577fa2737b": {
+"id": "8c577fa2737b",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/lula-designo-a-su-vicepresidente-como-ministro-de-seguridad/",
+"titulo": "Lula designó a su vicepresidente como ministro de Seguridad",
+"bajada": "El presidente de Brasil, Luiz Inácio Lula da Silva , anunció la designación del vicepresidente Geraldo Alckmin como ministro de Seguridad Pública a partir de 2027 , en una decisión que busca fortalecer la coordinación entre el Gobierno federal, los…",
+"fecha": "2026-12-01T09:42:26+00:00",
+"seccion": "",
+"palabras_clave": [
+"Lula"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "palabras:4",
+"home_mejor_pos": 35
+},
+"f1677439078b": {
+"id": "f1677439078b",
+"diario": "infobae",
+"url": "https://www.infobae.com/politica/2026/12/01/milei-comenzo-la-presentacion-de-su-libro-anticipando-su-reeleccion-habra-mas-tomos-hasta-2031/",
+"titulo": "Milei sostiene que será reelecto sin modificar el rumbo y envió un mensaje para cerrar la interna",
+"bajada": "El Presidente presentó su nuevo libro y en su discurso apuntó a las elecciones: “Si ganamos haciendo populismo, sería una victoria pírrica”. Luego les habló a los propios: \"Confío en Karina, en Santilli, en Martín y Lule Menem, en Santiago…",
+"fecha": "2026-12-01T09:39:05+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
+},
+"9acd08bc4634": {
+"id": "9acd08bc4634",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/ciencia-america/2026/12/01/una-charla-con-un-desconocido-puede-mejorar-el-animo/",
+"titulo": "Una charla con un desconocido puede mejorar el ánimo",
+"bajada": "El profesor de la Universidad de Chicago explicó que saludar, preguntar y expresar gratitud puede modificar las expectativas negativas sobre los vínculos cotidianos",
+"fecha": "2026-12-01T09:29:04+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america"
+},
+"bb89560a4c89": {
+"id": "bb89560a4c89",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/seguridad/un-padre-discutio-con-su-hijo-en-ezeiza-le-disparo-con-un-rifle-de-aire-comprimido-y-ambos-nid30112026/",
+"titulo": "Un padre discutió con su hijo en Ezeiza, le disparó con un rifle de aire comprimido y ambos terminaron en el hospital",
+"bajada": "El incidente ocurrió el miércoles pasado a las 19, en una casa quinta del barrio La Unión; la secuencia fue registrada por una cámara de seguridad",
+"fecha": "2026-12-01T09:26:15+00:00",
+"seccion": "seguridad",
+"palabras_clave": [
+"Seguridad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:seguridad",
+"home_mejor_pos": 33
+},
+"0efedfc1c05d": {
+"id": "0efedfc1c05d",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/sorpresiva-critica-de-milei-a-nicolas-posse-y-diana-mondino-durante-la-presentacion-de-su-libro-nid30112026/",
+"titulo": "Sorpresiva crítica de Milei a Nicolás Posse y Diana Mondino durante la presentación de su libro",
+"bajada": "El Presidente agradeció a todos los funcionarios que formaron parte de su gobierno en estos tres años, pero cuestionó, sin nombrarlos, a su exjefe de Gabinete y su excanciller",
+"fecha": "2026-12-01T09:25:04+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 16
+},
+"7a8314e96ff6": {
+"id": "7a8314e96ff6",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/revista-living/visitamos-una-casa-de-proporciones-que-convocan-la-calma-firmada-por-pablo-sanchez-elia-nid30112026/",
+"titulo": "Una casa de proporciones monumentales que convoca a la calma, firmada por Pablo Sánchez Elía",
+"bajada": "Entre tonos serenos, una sofisticación que, lejos de la formalidad, invita a habitar sin ceremonias",
+"fecha": "2026-12-01T09:24:55+00:00",
+"seccion": "revista-living",
+"palabras_clave": [
+"Revista Living"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 69
+},
+"41733366c4e5": {
+"id": "41733366c4e5",
+"diario": "clarin",
+"url": "https://www.clarin.com/rural/evolucionaron-vacas-tambo-tecnologias-permiten-aprovechar-potencial_0_FmgsTST0m9.html",
+"titulo": "Cómo evolucionaron las vacas del tambo y qué tecnologías permiten aprovechar todo su potencial",
+"bajada": "Un especialista repasa las prácticas y tecnologías que permiten obtener rentabilidad en la lechería moderna. Monitoreo digital de las vacas, uso de semen sexado y pruebas genómicas, en agenda.",
+"fecha": "2026-12-01T09:17:23+00:00",
+"seccion": "rural",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:rural"
+},
+"5178d6e26ad6": {
+"id": "5178d6e26ad6",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/12/01/cuando-se-cobra-el-aguinaldo-de-diciembre-2026/",
+"titulo": "¿Cuándo se cobra el aguinaldo de diciembre 2026?",
+"bajada": "La segunda cuota del Sueldo Anual Complementario debe ser abonada por los empleadores dentro de cuatro días hábiles posteriores a la fecha límite",
+"fecha": "2026-12-01T09:17:15+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"c69134477681": {
+"id": "c69134477681",
+"diario": "infobae",
+"url": "https://www.infobae.com/economia/2026/12/01/de-cuanto-es-la-asignacion-universal-por-hijo-de-anses-en-diciembre-2026/",
+"titulo": "De cuánto es la Asignación Universal por Hijo de ANSES en diciembre 2026",
+"bajada": "El organismo previsional aplicará una actualización mensual basada en la inflación y modificará los valores de sus principales prestaciones sociales",
+"fecha": "2026-12-01T09:15:36+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:economia"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"211749c06dc4": {
+"id": "211749c06dc4",
+"diario": "clarin",
+"url": "https://www.clarin.com/rural/yerba-mate-exportaciones-sufrieron-fuerte-caida-consumo-mercado-interno-salto-sorprendente_0_dJFr3rz8DH.html",
+"titulo": "Yerba mate: las exportaciones sufrieron una fuerte caída pero el consumo en el mercado interno tuvo un salto sorprendente",
+"bajada": "En octubre, salieron por los puertos apenas 3.712.201 kilos de yerba mate, un 48 por ciento menos que en el mismo mes de 2025. El mercado interno volvió a mostrar datos positivos y los primeros diez meses cerraron con un…",
+"fecha": "2026-12-01T09:15:23+00:00",
+"seccion": "rural",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:economia",
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:rural",
+"home_mejor_pos": 38
+},
+"6f3a4692de84": {
+"id": "6f3a4692de84",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/barbados-honra-a-sus-ancestros-y-reclama-reparaciones/",
+"titulo": "Barbados honra a sus ancestros y reclama reparaciones",
+"bajada": "Barbados inauguró el Memorial Ancestral a las Personas Esclavizadas en los terrenos de la antigua plantación Newton, donde fueron identificados los restos de 570 africanos esclavizados. La ceremonia reunió a la primera ministra Mia Mottley, al presidente de Ghana, John…",
+"fecha": "2026-12-01T09:15:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"afrorreparaciones"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 17
+},
+"a9478d469e48": {
+"id": "a9478d469e48",
+"diario": "clarin",
+"url": "https://www.clarin.com/cultura/juan-david-nasio-psiquiatra-sufrimientos-universales-van-seguir-mismos_0_SanURGIGm4.html",
+"titulo": "Juan David Nasio, psiquiatra: “Los sufrimientos son universales y van a seguir siendo los mismos”",
+"bajada": "El psiquiatra y psicoanalista argentino recibió el Konex de Platino y habló con Clarín sobre su trayectoria, sus maestros y su manera de entender la práctica clínica. Es discípulo de Jacques Lacan y formado también con Enrique Pichon-Rivière y José…",
+"fecha": "2026-12-01T09:13:24+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura",
+"home_mejor_pos": 83
+},
+"ddb117b57ea2": {
+"id": "ddb117b57ea2",
+"diario": "clarin",
+"url": "https://www.clarin.com/cultura/leen-escritores-editores-libros-pensar-lectura-escritura_0_ea29UTfVuE.html",
+"titulo": "Qué leen los escritores y editores: cinco libros para pensar la lectura y la escritura",
+"bajada": "La escritura, la lectura y la edición son los ejes de cinco libros que recorren distintas experiencias del mundo literario. Haidu Kowski, Damián Ríos y Guillermo Saccomanno reflexionan sobre la creación, los vínculos entre escritores y el trabajo editorial. También…",
+"fecha": "2026-12-01T09:11:23+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura",
+"home_mejor_pos": 88
+},
+"bd910e17a677": {
+"id": "bd910e17a677",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/cultura/dicotomia-nid01122026/",
+"titulo": "Dicotomía",
+"bajada": "",
+"fecha": "2026-12-01T09:11:00+00:00",
+"seccion": "cultura",
+"palabras_clave": [
+"Cultura"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"077238b7b85f": {
+"id": "077238b7b85f",
+"diario": "clarin",
+"url": "https://www.clarin.com/cultura/john-connolly-quiero-escribir-novelas-negras-esperanza_0_ns4oMQKmpy.html",
+"titulo": "John Connolly: “No quiero escribir novelas negras en las que no haya esperanza”",
+"bajada": "El creador del detective Charlie Parker recibió en España el premio literario El viento de la luna. Allì, reflexionó sobre la política estadounidense, la literatura negra y el papel de la esperanza en sus historias. Tras más de veinte novelas,…",
+"fecha": "2026-12-01T09:09:23+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"9c46d916630e": {
+"id": "9c46d916630e",
+"diario": "clarin",
+"url": "https://www.clarin.com/opinion/bebes-reborn_0_EaSRC9MkT8.html",
+"titulo": "Bebés reborn",
+"bajada": "",
+"fecha": "2026-12-01T09:03:23+00:00",
+"seccion": "opinion",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion",
+"home_mejor_pos": 45
+},
+"ffb9e379a7eb": {
+"id": "ffb9e379a7eb",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/inflacion-noviembre-volveria-perforar-2-mensual-moderacion-precios-alimentos_0_Bfdvua4lqj.html",
+"titulo": "La inflación de noviembre volvería a perforar el 2% mensual por la moderación en los precios de los alimentos",
+"bajada": "Tras el 2,2% que marcó octubre, el dato se ubicaría entre 1,8% y 1,9%, estiman las consultoras. En lo que va de 2026, solo en tres meses el indicador se ubicó por debajo de 2%. El Indec dará a conocer…",
+"fecha": "2026-12-01T09:01:27+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:economia",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 25
+},
+"58c0bc2926ca": {
+"id": "58c0bc2926ca",
+"diario": "clarin",
+"url": "https://www.clarin.com/politica/macri-presenta-documental-karina-milei-patricia-bullrich-invitadas-estelares-busca-acercar-posiciones-rosada_0_fVErmFYAJv.html",
+"titulo": "Macri presenta su documental con Karina Milei y Patricia Bullrich como invitadas estelares y busca acercar posiciones con la Rosada",
+"bajada": "",
+"fecha": "2026-12-01T09:01:26+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 50
+},
+"cba7f8a8b0a6": {
+"id": "cba7f8a8b0a6",
+"diario": "clarin",
+"url": "https://www.clarin.com/propiedades/verano-2027-costa-atlantica-reservas-tardias-alquileres-50000-noche_0_G0yHBdT1G0.html",
+"titulo": "Verano 2027 en la Costa Atlántica: reservas más tardías y alquileres desde $50.000 por noche",
+"bajada": "",
+"fecha": "2026-12-01T09:01:26+00:00",
+"seccion": "propiedades",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "palabras:1",
+"home_mejor_pos": 34
+},
+"f2f7624b02c5": {
+"id": "f2f7624b02c5",
+"diario": "clarin",
+"url": "https://www.clarin.com/politica/milei-cruzarse-lula-da-silva-fortalecido-cumbre-mercosur_0_cQ44RbOW5d.html",
+"titulo": "Milei tendrá que cruzarse con un Lula da Silva fortalecido en la cumbre del Mercosur",
+"bajada": "",
+"fecha": "2026-12-01T09:01:26+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
+},
+"c4c7d0ec64cb": {
+"id": "c4c7d0ec64cb",
+"diario": "clarin",
+"url": "https://www.clarin.com/autos/ventas-autos-0-km-noviembre-mercado-baja-10-elegidos-mes_0_7fOHd9zWUT.html",
+"titulo": "Ventas de autos 0 km en noviembre: con un mercado a la baja, cuáles fueron los 10 más elegidos del mes",
+"bajada": "",
+"fecha": "2026-12-01T09:01:26+00:00",
+"seccion": "autos",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:autos",
+"home_mejor_pos": 54
+},
+"37d7886627dc": {
+"id": "37d7886627dc",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/river-numeros-levantada-impacto-refuerzos-70-millones-dolares-cosecha-alimenta-ilusion_0_mljPTzMdGy.html",
+"titulo": "River y los números de su levantada: el impacto de los refuerzos de los 70 millones de dólares y una cosecha que alimenta la ilusión",
+"bajada": "",
+"fecha": "2026-12-01T09:01:26+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:river",
+"home_mejor_pos": 32
+},
+"1142b664c7c0": {
+"id": "1142b664c7c0",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/rodolfo-arruabarrena-cara-quinto-titulo-boca-alumno-supero-maestro-carlos-bianchi-va-copa-argentina_0_Sz6oOx8Lid.html",
+"titulo": "Rodolfo Arruabarrena, de cara a su quinto título en Boca: el alumno ya superó al maestro Carlos Bianchi y va por la Copa Argentina",
+"bajada": "",
+"fecha": "2026-12-01T09:01:25+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:boca",
+"home_mejor_pos": 39
+},
+"be1049284eb3": {
+"id": "be1049284eb3",
+"diario": "clarin",
+"url": "https://www.clarin.com/sociedad/corralito-decision-economica-rompio-clase-media-provoco-peor-crisis-social-historia_0_MecIyAoijl.html",
+"titulo": "Qué fue el corralito: la decisión económica que rompió a la clase media y provocó la peor crisis social de la historia",
+"bajada": "",
+"fecha": "2026-12-01T09:01:25+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 37
+},
+"9813e6b1aa99": {
+"id": "9813e6b1aa99",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/ahora-molestamos-parte-desahogo-seleccion-femenina-victoria-historica-cuentas-pendientes-rumbo-mundial_0_0zGWPUXCd7.html",
+"titulo": "\"Ahora ya no molestamos, ya somos parte\": el desahogo de la Selección femenina tras una victoria histórica y las cuentas pendientes rumbo al Mundial",
+"bajada": "",
+"fecha": "2026-12-01T09:01:25+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes",
+"home_mejor_pos": 68
+},
+"d96fd5eea7f4": {
+"id": "d96fd5eea7f4",
+"diario": "clarin",
+"url": "https://www.clarin.com/sociedad/volvio-caos-medanos-pinamar-hoy-debuta-plan-frenar-accidentes-picadas_0_riFyhIHCRX.html",
+"titulo": "Volvió el caos a los médanos de Pinamar y hoy debuta el plan para frenar los accidentes y las picadas",
+"bajada": "",
+"fecha": "2026-12-01T09:01:25+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 36
+},
+"ea38d022133f": {
+"id": "ea38d022133f",
+"diario": "clarin",
+"url": "https://www.clarin.com/policiales/queja-mujeres-presas-fuga-leonardo-bertulazzi-colchones-infectados-agua-contaminada-hacinadas_0_2zP90hzR5o.html",
+"titulo": "La queja por las mujeres presas por la fuga de Leonardo Bertulazzi: colchones infectados, agua contaminada y hacinadas",
+"bajada": "",
+"fecha": "2026-12-01T09:01:25+00:00",
+"seccion": "policiales",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:policiales",
+"home_mejor_pos": 40
+},
+"e44d913778f1": {
+"id": "e44d913778f1",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/reforma-laboral-arranca-hoy-cambio-clave-obligatorio-todas-empresas-impacta-indemnizaciones_0_HkX2E0GEu3.html",
+"titulo": "Reforma laboral: arranca hoy un cambio clave y obligatorio para todas las empresas y que impacta en las indemnizaciones",
+"bajada": "El sistema de Fondo de Asistencia Laboral (FAL) impactará en 5,8 millones de empleados en relación de dependencia. Las grandes empresas girarán un 1% de los aportes patronales y las pymes, un 2,5%. Esos fondos irán al mercado de capitales…",
+"fecha": "2026-12-01T09:01:24+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:economia",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "sindicales",
+"motivo": "palabras:reforma laboral",
+"home_mejor_pos": 22
+},
+"b082b20c1e9b": {
+"id": "b082b20c1e9b",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/colapinto-alpine-ultimo-desafio-ano-abu-dhabi-cuentas-dar-salto-mundial-formula-1_0_n2uMtTG1WR.html",
+"titulo": "Colapinto y Alpine, ante el último desafío del año en Abu Dhabi: las cuentas para dar un salto en el Mundial de Fórmula 1",
+"bajada": "",
+"fecha": "2026-12-01T09:01:24+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes",
+"home_mejor_pos": 69
+},
+"8754ba900306": {
+"id": "8754ba900306",
+"diario": "clarin",
+"url": "https://www.clarin.com/economia/bancos-argentinos-cerraron-trimestre-flojo-mora-comenzo-ceder-apuestan-recuperacion-2027_0_OnXcjSiRwr.html",
+"titulo": "Los bancos argentinos cerraron un trimestre \"flojo\" aunque la mora comenzó a ceder: apuestan por la recuperación en 2027",
+"bajada": "Las principales entidades privadas ganaron menos en el tercer trimestre. Esperan hasta 10% de repunte del crédito en el año electoral. Los ADRs en Wall Street pierden cerca del 50% en el año: ¿oportunidad de compra?",
+"fecha": "2026-12-01T09:01:23+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:economia",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 72
+},
+"9b18b0f60f39": {
+"id": "9b18b0f60f39",
+"diario": "clarin",
+"url": "https://www.clarin.com/autos/volkswagen-llamo-revision-argentina-24000-unidades-autos-economicos-falla-hacer_0_JtJLHOQdvt.html",
+"titulo": "Volkswagen llamó a revisión en Argentina a más de 24.000 unidades de sus autos más económicos: cuál es la falla y qué hacer",
+"bajada": "",
+"fecha": "2026-12-01T09:01:23+00:00",
+"seccion": "autos",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:autos",
+"home_mejor_pos": 84
+},
+"011da975c81f": {
+"id": "011da975c81f",
+"diario": "clarin",
+"url": "https://www.clarin.com/arq/urbano/convocatoria-internacional-financiara-intervenciones-urbanas-calles-america-latina_0_fiDeIT1cEN.html",
+"titulo": "Una convocatoria internacional financiará intervenciones urbanas en calles de América Latina",
+"bajada": "",
+"fecha": "2026-12-01T09:01:23+00:00",
+"seccion": "arq",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"0d8d33c192ca": {
+"id": "0d8d33c192ca",
+"diario": "clarin",
+"url": "https://www.clarin.com/ciudades/aca-saco-polemico-totem-sede-central-preparan-vuelta-historico-muneco-libertador_0_YWEK7x9zVW.html",
+"titulo": "El ACA sacó el polémico tótem de su sede central y preparan la vuelta del histórico muñeco sobre Libertador",
+"bajada": "",
+"fecha": "2026-12-01T09:01:23+00:00",
+"seccion": "ciudades",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "ciudad",
+"motivo": "seccion:ciudades",
+"home_mejor_pos": 52
+},
+"2cb363c4134c": {
+"id": "2cb363c4134c",
+"diario": "clarin",
+"url": "https://www.clarin.com/viajes/sol-lluvia-balneario-camboriu-abrira-parque-diversiones-cubierto-extensa-montana-rusa-100-atracciones_0_SbAfWWUQ86.html",
+"titulo": "Con sol o con lluvia: Balneario Camboriú abrirá un parque de diversiones cubierto con una extensa montaña rusa y más de 100 atracciones",
+"bajada": "",
+"fecha": "2026-12-01T09:01:23+00:00",
+"seccion": "viajes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 67
+},
+"d1e2b8df25d1": {
+"id": "d1e2b8df25d1",
+"diario": "clarin",
+"url": "https://www.clarin.com/servicios/cucarachas-hogar-formula-3-pasos-eliminarlas-vuelvan_0_zTdPYaSC3q.html",
+"titulo": "Cucarachas en el hogar: la fórmula de 3 pasos para eliminarlas y que no vuelvan",
+"bajada": "",
+"fecha": "2026-12-01T09:01:22+00:00",
+"seccion": "servicios",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 55
+},
+"2ee265e7c5be": {
+"id": "2ee265e7c5be",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/conquista-japonesa-deporte-estadounidense-ohtani-sato-fabrica-estrellas-mueve-millones-dolares_0_FFPU7q4tIl.html",
+"titulo": "La conquista japonesa del deporte más estadounidense de todos: de Ohtani a Sato, una fábrica de estrellas que mueve millones de dólares",
+"bajada": "",
+"fecha": "2026-12-01T09:01:22+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes",
+"home_mejor_pos": 70
+},
+"bc18faf44740": {
+"id": "bc18faf44740",
+"diario": "clarin",
+"url": "https://www.clarin.com/informacion-general/salario-minimo-vital-movil-diciembre-2026-queda-mes_0_Z4zKF0W1UC.html",
+"titulo": "Salario Mínimo Vital y Móvil de diciembre de 2026: en cuánto queda este mes",
+"bajada": "",
+"fecha": "2026-12-01T09:01:22+00:00",
+"seccion": "informacion-general",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "palabras:1"
+},
+"2ba20b9d1643": {
+"id": "2ba20b9d1643",
+"diario": "ole",
+"url": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-martes-1-diciembre-horario-ver-futbol-tv-online-formaciones_0_NAbFPCBT6J.html",
+"titulo": "Partidos de hoy, martes 1 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
+"bajada": "El Ipswich de Exequiel Palacios juega por la Premier League, el Inter de Lautaro Martínez vuelve a salir a la cancha, hay actividad en España, Alemania y en el Mundial Sub 17. ¡Mirá!",
+"fecha": "2026-12-01T09:01:22+00:00",
+"seccion": "agenda-deportiva",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ole/rss:ultimo",
+"ole/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "futbol",
+"motivo": "diario+salvo_local:sub 17"
+},
+"0ebe974792ef": {
+"id": "0ebe974792ef",
+"diario": "clarin",
+"url": "https://www.clarin.com/arq/inmobiliario/colonia-nuevo-polo-inversion-inmobiliaria-uruguay-busca-seducir-publico-extranjero_0_uHbB21lTVV.html",
+"titulo": "Colonia, el nuevo polo de inversión inmobiliaria de Uruguay busca seducir a un público extranjero",
+"bajada": "",
+"fecha": "2026-12-01T09:01:21+00:00",
+"seccion": "arq",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 82
+},
+"b713b1c60ca4": {
+"id": "b713b1c60ca4",
+"diario": "clarin",
+"url": "https://www.clarin.com/informacion-general/sectores-cobraran-bonos-aumentos-mes-diciembre-2026_0_EMuKhamOZr.html",
+"titulo": "Los sectores que cobrarán bonos y aumentos en el mes de diciembre 2026",
+"bajada": "",
+"fecha": "2026-12-01T09:01:21+00:00",
+"seccion": "informacion-general",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"f0bb2cea4670": {
+"id": "f0bb2cea4670",
+"diario": "clarin",
+"url": "https://www.clarin.com/gourmet/queso-caro-detras-precio-variedades-cuestan_0_v8oDJRaL09.html",
+"titulo": "Por qué el queso es tan caro: qué hay detrás de su precio y cuáles son las variedades que más cuestan",
+"bajada": "",
+"fecha": "2026-12-01T09:01:21+00:00",
+"seccion": "gourmet",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 35
+},
+"fe591a9edc38": {
+"id": "fe591a9edc38",
+"diario": "clarin",
+"url": "https://www.clarin.com/revista-n/libros-recomendados-ano-novedades-indispensables-luisa-valenzuela-abelardo-castillo-mariana-enriquez-yapa_0_h54v9DBUAh.html",
+"titulo": "Los libros recomendados del año: las novedades indispensables de Luisa Valenzuela, Abelardo Castillo y Mariana Enriquez (y una yapa)",
+"bajada": "",
+"fecha": "2026-12-01T09:01:20+00:00",
+"seccion": "revista-n",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"e5c782d32963": {
+"id": "e5c782d32963",
+"diario": "clarin",
+"url": "https://www.clarin.com/cultura/jo-nesbo-harry-hole-sigue-vivo-despues-30-anos-60-millones-libros_0_4BX6BamGxz.html",
+"titulo": "Jo Nesbø: por qué Harry Hole sigue vivo después de 30 años y 60 millones de libros",
+"bajada": "",
+"fecha": "2026-12-01T09:01:20+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"624543fea28f": {
+"id": "624543fea28f",
+"diario": "clarin",
+"url": "https://www.clarin.com/cultura/martin-caparros-anne-carson-mirtha-legrand-20-libros-llegan-diciembre_0_W8TTEPnTDR.html",
+"titulo": "Martín Caparrós, Anne Carson y Mirtha Legrand: 20 libros que llegan en diciembre",
+"bajada": "",
+"fecha": "2026-12-01T09:01:20+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura",
+"home_mejor_pos": 85
+},
+"9f1cacb05688": {
+"id": "9f1cacb05688",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/seguridad/la-muerte-de-maradona-un-video-inedito-muestra-los-intentos-desesperados-para-reanimar-al-astro-nid01122026/",
+"titulo": "La muerte de Maradona: un video inédito muestra los intentos desesperados para reanimar al astro",
+"bajada": "Un libro, “La muerte de D10S”, cuenta detalles que hasta el momento no se dieron a conocer públicamente sobre lo que sucedió el 25 de noviembre de 2020, día del fallecimiento",
+"fecha": "2026-12-01T09:00:01+00:00",
+"seccion": "seguridad",
+"palabras_clave": [
+"Seguridad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:seguridad",
+"home_mejor_pos": 21
+},
+"72a705c673fd": {
+"id": "72a705c673fd",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/noviembre-marco-un-record-historico-de-temperatura-global-y-despidio-el-mes-con-calor-extremo-en-el-nid01122026/",
+"titulo": "Noviembre marcó un récord histórico de temperatura global y despidió el mes con calor extremo en el AMBA",
+"bajada": "El promedio planetario subió 2,17°C respecto de la era preindustrial, mientras Buenos Aires alcanzó los 35°C en el cierre del mes; cómo seguirá el tiempo en el verano",
+"fecha": "2026-12-01T09:00:01+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "ciudad",
+"motivo": "palabras:amba",
+"home_mejor_pos": 32
+},
+"b0dcfa6c6869": {
+"id": "b0dcfa6c6869",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/12/01/acero-inoxidable-aire-a-5-grados-y-solo-un-enchufe-asi-es-la-cabina-japonesa-que-enfria-a-las-personas-en-minutos/",
+"titulo": "Acero inoxidable, aire a 5 grados y solo un enchufe: así es la cabina japonesa que “enfría” a las personas en minutos",
+"bajada": "El dispositivo no requiere obra ni instalación especial, lo que permitió su llegada a plantas industriales, campos de golf y refugios de emergencia. Está pensado para espacios sin climatización donde el riesgo térmico es mayor",
+"fecha": "2026-12-01T09:00:01+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 21
+},
+"653d97ee2d40": {
+"id": "653d97ee2d40",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/ciencia-america/2026/12/01/que-es-la-escala-de-beaufort-para-que-sirve-y-por-que-aun-es-clave-en-la-meteorologia-actual/",
+"titulo": "Qué es la Escala de Beaufort, para qué sirve y por qué aún es clave en la meteorología actual",
+"bajada": "El oficial de la Marina Real británica organizó en 1806 las anotaciones sobre el viento en los diarios de navegación, a partir de los efectos observados en las velas de las fragatas de guerra. Con el tiempo, el sistema incorporó…",
+"fecha": "2026-12-01T09:00:01+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america"
+},
+"e2a7794b7626": {
+"id": "e2a7794b7626",
+"diario": "cronista",
+"url": "https://www.cronista.com/economia-politica/tras-el-megaproyecto-de-gnl-cuales-son-las-otras-inversiones-que-prepara-vaca-muerta/",
+"titulo": "Tras el megaproyecto de GNL, cuáles son las otras inversiones que prepara Vaca Muerta",
+"bajada": "El Gobierno espera inversiones en fertilizantes, líquidos del gas e infraestructura y apuesta a industrializar parte de la producción",
+"fecha": "2026-12-01T09:00:01+00:00",
+"seccion": "economia-politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/rss:ultimo",
+"cronista/rss:economia_politica",
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:economia-politica",
+"home_mejor_pos": 57
+},
+"1797aa0c8168": {
+"id": "1797aa0c8168",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/cultura/catalejo-prohibamos-prohibir-nid01122026/",
+"titulo": "Catalejo: prohibamos prohibir",
+"bajada": "",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "cultura",
+"palabras_clave": [
+"Cultura"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"9e5473910e21": {
+"id": "9e5473910e21",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/cultura/diciembre-y-la-memoria-que-perdura-nid01122026/",
+"titulo": "Diciembre y la memoria que perdura",
+"bajada": "",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "cultura",
+"palabras_clave": [
+"Cultura"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"ef9ff8782583": {
+"id": "ef9ff8782583",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/billonario-en-pesos-tres-consejos-para-construir-un-patrimonio-de-1000-millones-nid01122026/",
+"titulo": "Billonario en pesos: tres consejos para construir un patrimonio de $1.000 millones",
+"bajada": "",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"c3df81772558": {
+"id": "c3df81772558",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/campo/preocupacion-empresaria-el-empleo-en-la-industria-maderera-cayo-mas-de-un-8-y-el-65-de-las-pymes-nid01122026/",
+"titulo": "Preocupación empresaria: el empleo en la industria maderera cayó más de un 8% y el 65% de las pymes vendió menos",
+"bajada": "Pese al crecimiento de las exportaciones y la llegada de nuevas inversiones en el sector forestal, la actividad enfrenta una situación con contrastes; reclaman una baja de impuestos, acceso al crédito y medidas para mejorar la competitividad",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Campo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:economia",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"e7e663ca8c4a": {
+"id": "e7e663ca8c4a",
+"diario": "cronista",
+"url": "https://www.cronista.com/economia-politica/saldos-a-favor-en-ingresos-brutos-como-recuperarlos-y-que-plantea-un-contador-para-que-el-fisco-los-devuelva/",
+"titulo": "Saldos a favor en Ingresos Brutos: cómo recuperarlos y qué plantea un contador para que el fisco los devuelva",
+"bajada": "Un exsubdirector de Fiscalización de la ex AFIP explicó el problema de las devoluciones y dio detalles de su propuesta de devolución automática y penas para funcionarios.",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "economia-politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/rss:ultimo",
+"cronista/rss:economia_politica",
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:economia-politica",
+"home_mejor_pos": 60
+},
+"2ec6f8a4b9d0": {
+"id": "2ec6f8a4b9d0",
+"diario": "cronista",
+"url": "https://www.cronista.com/negocios/los-nuevos-socios-de-costantini-avanzan-con-un-edificio-tope-de-gama-en-una-de-las-esquinas-mas-codiciadas/",
+"titulo": "Los nuevos “socios” de Costantini avanzan con un edificio “tope de gama” en una de las esquinas más codiciadas",
+"bajada": "Se levantará sobre un terreno de 3500 m2 en antiguas playas ferroviarias del barrio. Los precios arrancarán en u$s 3750 por metro cuadrado",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "negocios",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/rss:ultimo",
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "economia",
+"motivo": "seccion:negocios",
+"home_mejor_pos": 58
+},
+"63e5d86de4a4": {
+"id": "63e5d86de4a4",
+"diario": "cronista",
+"url": "https://www.cronista.com/economia-politica/que-le-falta-a-argentina-para-convertir-su-orden-fiscal-y-sus-recursos-naturales-en-una-oportunidad-de-inversion/",
+"titulo": "Qué le falta a Argentina para convertir su orden fiscal y sus recursos naturales en una oportunidad de inversión",
+"bajada": "El informe destaca a Argentina como una excepción fiscal dentro de América Latina, pero no la coloca entre sus principales apuestas regionales.",
+"fecha": "2026-12-01T09:00:00+00:00",
+"seccion": "economia-politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/rss:ultimo",
+"cronista/rss:economia_politica",
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "politica",
+"motivo": "seccion:economia-politica",
+"home_mejor_pos": 59
+},
+"cbf8c06288e2": {
+"id": "cbf8c06288e2",
+"diario": "clarin",
+"url": "https://www.clarin.com/opinion/recortes-programas-prevenir-hiv-ahorro-abandono_0_1lKSfdtkAb.html",
+"titulo": "Recortes en programas para prevenir el HIV: No es ahorro, es abandono",
+"bajada": "",
+"fecha": "2026-12-01T08:55:19+00:00",
+"seccion": "opinion",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-01T10:45:57+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion"
+},
 "47ff55077791": {
 "id": "47ff55077791",
 "diario": "clarin",
@@ -14,9 +3222,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
-"motivo": "seccion:tecnologia"
+"motivo": "seccion:tecnologia",
+"home_mejor_pos": 66
 },
 "d8d995caa2eb": {
 "id": "d8d995caa2eb",
@@ -33,7 +3242,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -53,7 +3262,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:boca,independiente"
 },
@@ -73,17 +3282,17 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 3,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "f5a8cfcf0eb5": {
 "id": "f5a8cfcf0eb5",
 "diario": "clarin",
 "url": "https://www.clarin.com/mundo/estados-unidos-bombardeo-presunta-lancha-narco-caribe-mato-personas_0_7nVrSGDgnu.html",
-"titulo": "Estados Unidos bombardeó otra presunta lancha narco en el Caribe y mató a seis personas",
+"titulo": "Estados Unidos bombardeó otra presunta lancha narco y murieron seis personas",
 "bajada": "",
 "fecha": "2026-12-01T08:31:19+00:00",
 "seccion": "mundo",
@@ -94,10 +3303,13 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
-"home_mejor_pos": 37
+"home_mejor_pos": 37,
+"titulos_anteriores": [
+"Estados Unidos bombardeó otra presunta lancha narco en el Caribe y mató a seis personas"
+]
 },
 "1541f3f72906": {
 "id": "1541f3f72906",
@@ -114,7 +3326,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -134,11 +3346,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 6,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "a4142e85c3b0": {
 "id": "a4142e85c3b0",
@@ -155,7 +3367,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo"
 },
@@ -175,11 +3387,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 5,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "bc3e5e4ac868": {
 "id": "bc3e5e4ac868",
@@ -197,10 +3409,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
-"home_mejor_pos": 18
+"home_mejor_pos": 17
 },
 "453363046fe7": {
 "id": "453363046fe7",
@@ -218,11 +3430,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 1,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "496d9cebd9a4": {
 "id": "496d9cebd9a4",
@@ -240,10 +3452,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 19
+"home_mejor_pos": 18
 },
 "a82fbd12b72a": {
 "id": "a82fbd12b72a",
@@ -261,7 +3473,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 16
@@ -282,10 +3494,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba",
-"home_mejor_pos": 17
+"home_mejor_pos": 16
 },
 "8552122eee62": {
 "id": "8552122eee62",
@@ -303,7 +3515,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 91
@@ -324,7 +3536,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba",
 "home_mejor_pos": 22
@@ -345,7 +3557,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 23
@@ -366,11 +3578,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 7,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "2ce671376d20": {
 "id": "2ce671376d20",
@@ -388,7 +3600,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 24
@@ -409,7 +3621,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:ciencia-y-tecnologia",
 "home_mejor_pos": 20
@@ -430,11 +3642,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 2,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "14a29d8ebb2e": {
 "id": "14a29d8ebb2e",
@@ -452,7 +3664,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 25
@@ -473,7 +3685,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:ciencia-y-tecnologia",
 "home_mejor_pos": 10,
@@ -495,7 +3707,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:ciencia-y-tecnologia"
 },
@@ -515,10 +3727,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 44
+"home_mejor_pos": 40
 },
 "ca8f55cac48c": {
 "id": "ca8f55cac48c",
@@ -535,7 +3747,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -554,9 +3766,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
-"motivo": "seccion:deportes"
+"motivo": "seccion:deportes",
+"home_mejor_pos": 29
 },
 "4e38ce576f42": {
 "id": "4e38ce576f42",
@@ -573,9 +3786,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 65
 },
 "12069fbe7809": {
 "id": "12069fbe7809",
@@ -596,7 +3810,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:afa,futbol",
 "home_mejor_pos": 34
@@ -620,7 +3834,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -639,7 +3853,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -658,7 +3872,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -678,7 +3892,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -701,7 +3915,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -724,10 +3938,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 33
+"home_mejor_pos": 21
 },
 "77a173a3b3e3": {
 "id": "77a173a3b3e3",
@@ -745,7 +3959,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -768,7 +3982,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -787,7 +4001,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T08:45:58+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 23
@@ -807,7 +4021,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "futbol_exterior"
 },
@@ -826,7 +4040,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 23
@@ -847,7 +4061,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -870,7 +4084,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 12
@@ -890,7 +4104,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -909,10 +4123,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 17
+"home_mejor_pos": 15
 },
 "deb3936b3d3a": {
 "id": "deb3936b3d3a",
@@ -929,10 +4143,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 18
+"home_mejor_pos": 16
 },
 "cff13514ee8d": {
 "id": "cff13514ee8d",
@@ -949,10 +4163,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 19
+"home_mejor_pos": 17
 },
 "3cecebcfdb2f": {
 "id": "3cecebcfdb2f",
@@ -969,7 +4183,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -988,7 +4202,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -1011,10 +4225,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
-"home_mejor_pos": 20
+"home_mejor_pos": 19
 },
 "030e57d48e7d": {
 "id": "030e57d48e7d",
@@ -1031,7 +4245,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -1053,7 +4267,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 23
@@ -1075,7 +4289,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 36
@@ -1096,11 +4310,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 5,
-"home_top10_corridas": 2
+"home_top10_corridas": 3
 },
 "352a74f2e34b": {
 "id": "352a74f2e34b",
@@ -1121,10 +4335,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 65
+"home_mejor_pos": 63
 },
 "736c5c425786": {
 "id": "736c5c425786",
@@ -1145,7 +4359,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1167,7 +4381,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1187,7 +4401,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -1206,7 +4420,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1225,7 +4439,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 24
@@ -1249,7 +4463,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1272,7 +4486,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -1295,7 +4509,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1318,7 +4532,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1341,7 +4555,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -1364,7 +4578,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1387,7 +4601,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1406,7 +4620,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T06:45:32+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba"
 },
@@ -1425,7 +4639,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:america",
 "home_mejor_pos": 23
@@ -1449,10 +4663,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 46
+"home_mejor_pos": 37
 },
 "0709a09aa3ea": {
 "id": "0709a09aa3ea",
@@ -1470,7 +4684,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -1493,10 +4707,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 47
+"home_mejor_pos": 38
 },
 "7738b95b2cff": {
 "id": "7738b95b2cff",
@@ -1517,7 +4731,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1538,10 +4752,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 35,
+"home_mejor_pos": 33,
 "titulos_anteriores": [
 "\"Tardé 15 segundos en salir\": el impactante vuelco de un exdiputado de Neuquén en una carrera de kayak"
 ]
@@ -1561,7 +4775,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1581,10 +4795,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 32
+"home_mejor_pos": 12
 },
 "395cb10fafc3": {
 "id": "395cb10fafc3",
@@ -1601,7 +4815,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:torneo"
 },
@@ -1621,7 +4835,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -1644,7 +4858,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1667,7 +4881,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1690,7 +4904,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1711,7 +4925,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes",
 "home_mejor_pos": 37,
@@ -1738,9 +4952,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "ciudad",
-"motivo": "palabras:ciudad de buenos aires"
+"motivo": "palabras:ciudad de buenos aires",
+"home_mejor_pos": 105
 },
 "bf6ff64600bf": {
 "id": "bf6ff64600bf",
@@ -1757,7 +4972,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1776,7 +4991,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1795,7 +5010,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1815,7 +5030,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1834,10 +5049,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 48
+"home_mejor_pos": 46
 },
 "e59176e2466e": {
 "id": "e59176e2466e",
@@ -1854,7 +5069,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1873,7 +5088,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia"
 },
@@ -1892,7 +5107,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -1911,7 +5126,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -1933,7 +5148,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica"
 },
@@ -1952,7 +5167,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 54
@@ -1973,7 +5188,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -1992,7 +5207,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -2011,7 +5226,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -2030,7 +5245,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:economia-politica"
 },
@@ -2052,10 +5267,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 143
+"home_mejor_pos": 140
 },
 "6e30de56c3cc": {
 "id": "6e30de56c3cc",
@@ -2076,10 +5291,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 111
+"home_mejor_pos": 109
 },
 "f52ca75d9505": {
 "id": "f52ca75d9505",
@@ -2099,10 +5314,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 87
+"home_mejor_pos": 85
 },
 "5e4de5ada331": {
 "id": "5e4de5ada331",
@@ -2122,10 +5337,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 85
+"home_mejor_pos": 83
 },
 "9f9834a34dc2": {
 "id": "9f9834a34dc2",
@@ -2150,7 +5365,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 43
@@ -2172,7 +5387,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 53
@@ -2197,7 +5412,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 50
@@ -2222,7 +5437,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 45
@@ -2245,7 +5460,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2274,7 +5489,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 42
@@ -2297,7 +5512,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 44
@@ -2319,7 +5534,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 38
@@ -2341,7 +5556,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 30
@@ -2370,7 +5585,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "ciudad",
 "motivo": "palabras:palermo"
 },
@@ -2391,7 +5606,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 31
@@ -2422,9 +5637,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "futbol",
-"motivo": "palabras:2+salvo_local:copa libertadores"
+"motivo": "palabras:2+salvo_local:copa libertadores",
+"home_mejor_pos": 49
 },
 "e7ee567f0c3a": {
 "id": "e7ee567f0c3a",
@@ -2446,7 +5662,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 33
@@ -2468,10 +5684,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 40
+"home_mejor_pos": 39
 },
 "a947c5250378": {
 "id": "a947c5250378",
@@ -2490,7 +5706,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
 "home_mejor_pos": 37
@@ -2512,7 +5728,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2533,7 +5749,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 39
@@ -2557,7 +5773,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 27
@@ -2579,7 +5795,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -2601,11 +5817,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 1,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "588cd0161fc2": {
 "id": "588cd0161fc2",
@@ -2627,7 +5843,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 8,
@@ -2650,10 +5866,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 80
+"home_mejor_pos": 78
 },
 "5ec873d7cd58": {
 "id": "5ec873d7cd58",
@@ -2672,10 +5888,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 11
+"home_mejor_pos": 10,
+"home_top10_corridas": 1
 },
 "e26108d6b938": {
 "id": "e26108d6b938",
@@ -2694,7 +5911,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 35
@@ -2716,7 +5933,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 57
@@ -2742,7 +5959,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 34
@@ -2764,7 +5981,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -2786,11 +6003,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 5,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "085f9b7c2a00": {
 "id": "085f9b7c2a00",
@@ -2810,7 +6027,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "palabras:2",
 "home_mejor_pos": 10,
@@ -2833,7 +6050,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 6,
@@ -2855,7 +6072,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2876,7 +6093,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -2897,7 +6114,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 28
@@ -2919,7 +6136,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "ciudad",
 "motivo": "palabras:trenes"
 },
@@ -2940,10 +6157,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 36
+"home_mejor_pos": 9,
+"home_top10_corridas": 1
 },
 "0f2d739235d2": {
 "id": "0f2d739235d2",
@@ -2964,10 +6182,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:2",
-"home_mejor_pos": 14
+"home_mejor_pos": 7,
+"home_top10_corridas": 1
 },
 "24cdfdbcc069": {
 "id": "24cdfdbcc069",
@@ -2988,9 +6207,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
-"motivo": "palabras:2"
+"motivo": "palabras:2",
+"home_mejor_pos": 36
 },
 "ac259a34cf95": {
 "id": "ac259a34cf95",
@@ -3009,11 +6229,11 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
-"home_mejor_pos": 3,
-"home_top10_corridas": 3
+"home_mejor_pos": 2,
+"home_top10_corridas": 4
 },
 "5f0316d3c836": {
 "id": "5f0316d3c836",
@@ -3036,7 +6256,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -3058,10 +6278,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "sindicales",
 "motivo": "palabras:bancarios",
-"home_mejor_pos": 86
+"home_mejor_pos": 84
 },
 "a269b22f5ae2": {
 "id": "a269b22f5ae2",
@@ -3071,14 +6291,16 @@
 "bajada": "Conoc&#233; las cotizaciones d&#243;lar blue, el oficial, el MEP y el CCL.",
 "fecha": "2026-12-01T03:07:13+00:00",
 "seccion": "finanzas",
-"palabras_clave": [],
+"palabras_clave": [
+"Finanzas"
+],
 "edicion_impresa": false,
 "fuentes": [
 "ambito/rss:finanzas"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas"
 },
@@ -3090,14 +6312,16 @@
 "bajada": "Conoc&#233; las cotizaciones d&#243;lar blue, el oficial, el MEP y el CCL.",
 "fecha": "2026-12-01T03:07:11+00:00",
 "seccion": "finanzas",
-"palabras_clave": [],
+"palabras_clave": [
+"Finanzas"
+],
 "edicion_impresa": false,
 "fuentes": [
 "ambito/rss:finanzas"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas"
 },
@@ -3119,7 +6343,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3143,7 +6367,7 @@
 "visto_ultimo": "2026-12-01T08:45:58+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
-"home_mejor_pos": 79
+"home_mejor_pos": 77
 },
 "470a3358dc99": {
 "id": "470a3358dc99",
@@ -3165,7 +6389,7 @@
 "visto_ultimo": "2026-12-01T08:45:58+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
-"home_mejor_pos": 78
+"home_mejor_pos": 76
 },
 "9825658953b0": {
 "id": "9825658953b0",
@@ -3187,7 +6411,7 @@
 "visto_ultimo": "2026-12-01T08:45:58+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
-"home_mejor_pos": 81
+"home_mejor_pos": 79
 },
 "d60d2d2b6859": {
 "id": "d60d2d2b6859",
@@ -3207,7 +6431,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -3229,7 +6453,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -3252,7 +6476,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3275,7 +6499,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -3294,7 +6518,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "sindicales",
 "motivo": "palabras:sindicato",
 "home_mejor_pos": 56
@@ -3314,7 +6538,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 55
@@ -3336,10 +6560,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 139
+"home_mejor_pos": 137
 },
 "be7d2ea5b119": {
 "id": "be7d2ea5b119",
@@ -3360,7 +6584,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3379,7 +6603,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:internacional"
 },
@@ -3402,10 +6626,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 110
+"home_mejor_pos": 108
 },
 "9f7452595079": {
 "id": "9f7452595079",
@@ -3426,10 +6650,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 21
+"home_mejor_pos": 20
 },
 "fac80ade778c": {
 "id": "fac80ade778c",
@@ -3446,7 +6670,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3466,7 +6690,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3489,7 +6713,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3514,7 +6738,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 16
@@ -3537,10 +6761,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "palabras:3",
-"home_mejor_pos": 19
+"home_mejor_pos": 3,
+"home_top10_corridas": 1
 },
 "d74a9e3300fd": {
 "id": "d74a9e3300fd",
@@ -3560,7 +6785,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "palabras:4",
 "home_mejor_pos": 29
@@ -3583,7 +6808,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 9,
@@ -3609,11 +6834,11 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "sindicales",
 "motivo": "palabras:reforma laboral",
 "home_mejor_pos": 2,
-"home_top10_corridas": 3
+"home_top10_corridas": 4
 },
 "e563dc5e2ef9": {
 "id": "e563dc5e2ef9",
@@ -3633,10 +6858,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:autos",
-"home_mejor_pos": 75
+"home_mejor_pos": 73
 },
 "0a15ca1b812f": {
 "id": "0a15ca1b812f",
@@ -3656,10 +6881,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:autos",
-"home_mejor_pos": 72
+"home_mejor_pos": 70
 },
 "0bdfcb711c7c": {
 "id": "0bdfcb711c7c",
@@ -3679,7 +6904,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -3702,7 +6927,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -3720,11 +6945,12 @@
 "edicion_impresa": false,
 "fuentes": [
 "ambito/rss:politica",
-"ambito/sitemap:sitemap"
+"ambito/sitemap:sitemap",
+"ambito/rss:ultimo"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 19
@@ -3744,14 +6970,15 @@
 "fuentes": [
 "ambito/rss:politica",
 "ambito/rss:mundo",
-"ambito/sitemap:sitemap"
+"ambito/sitemap:sitemap",
+"ambito/rss:ultimo"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "internacionales",
 "motivo": "seccion:mundo",
-"home_mejor_pos": 17
+"home_mejor_pos": 16
 },
 "9fa447933581": {
 "id": "9fa447933581",
@@ -3767,13 +6994,15 @@
 "edicion_impresa": false,
 "fuentes": [
 "ambito/rss:economia",
-"ambito/sitemap:sitemap"
+"ambito/sitemap:sitemap",
+"ambito/rss:ultimo"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-01T04:45:11+00:00",
-"visto_ultimo": "2026-12-01T08:45:58+00:00",
+"visto_ultimo": "2026-12-01T10:45:57+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
-"home_mejor_pos": 15
+"home_mejor_pos": 2,
+"home_top10_corridas": 1
 }
 }
