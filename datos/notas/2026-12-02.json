@@ -1,0 +1,2216 @@
+{
+"5f9eb315018d": {
+"id": "5f9eb315018d",
+"diario": "clarin",
+"url": "https://www.clarin.com/deportes/conmocion-mma-luchador-murio-sufrir-brutal-nocaut-pelea-japon_0_gyQQg7miDV.html",
+"titulo": "Conmoción en la MMA: un luchador murió tras sufrir un brutal nocaut en una pelea en Japón",
+"bajada": "",
+"fecha": "2026-12-02T04:44:32+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
+},
+"9e27dee7c03d": {
+"id": "9e27dee7c03d",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/deportes/futbol/bianchi-revivio-una-anecdota-desconocida-de-la-final-de-la-copa-intercontinental-con-velez-no-me-di-nid02122026/",
+"titulo": "Bianchi revivió una anécdota desconocida de la final de la copa Intercontinental con Vélez: “No me di cuenta”",
+"bajada": "El exentrenador multicampeón con Boca y el Fortín rememoró un particular episodio del partido que el equipo de Liniers le ganó al Milan de Italia en 1994",
+"fecha": "2026-12-02T04:41:22+00:00",
+"seccion": "deportes",
+"palabras_clave": [
+"Fútbol"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:deportes",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:boca,futbol+salvo_local:velez",
+"home_mejor_pos": 29
+},
+"f9ae2af5148e": {
+"id": "f9ae2af5148e",
+"diario": "perfil",
+"url": "https://www.perfil.com/edicion-impresa/descarga-gratis-el-diario-perfil-del-miercoles-2-de-diciembre-la-foto-de-mauricio-macri-con-bullrich-y-caputo-en-la-mesa-politica-aGxnG7U4NtP8",
+"titulo": "Descargá gratis el diario PERFIL del miércoles 2 de diciembre: la foto de Mauricio Macri con Bullrich y Caputo en la mesa política",
+"bajada": "",
+"fecha": "2026-12-02T04:39:20+00:00",
+"seccion": "edicion-impresa",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 89
+},
+"1237b76339bd": {
+"id": "1237b76339bd",
+"diario": "clarin",
+"url": "https://www.clarin.com/internacional/oscar-palos-estilista-peluquero-tendencias-2027-veremos-cortes-pelo-aporten-movimiento-respeten-naturalidad_0_mPRKmTBl19.html",
+"titulo": "Óscar Palos, estilista y peluquero, sobre las tendencias para 2027: \"Veremos cortes de pelo que aporten movimiento y respeten la naturalidad\"",
+"bajada": "",
+"fecha": "2026-12-02T04:27:34+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional"
+},
+"0e65a24d0e6f": {
+"id": "0e65a24d0e6f",
+"diario": "infobae",
+"url": "https://www.infobae.com/vidriera/2026/12/02/las-73-fotos-del-lanzamiento-de-plaza-publyca-un-nuevo-espacio-para-debatir-sobre-justicia-liderazgo-y-tecnologia/",
+"titulo": "Las 73 fotos del lanzamiento de Plaza Publyca, un nuevo espacio para debatir sobre justicia, liderazgo y tecnología",
+"bajada": "El juez de la Corte Suprema Ricardo Lorenzetti y el fundador y CEO de Infobae Daniel Hadad encabezaron la presentación de “Plaza Publyca: Liderar en un mundo que cambia”, una iniciativa impulsada por la Fundación Publyca e Infobae. Del encuentro…",
+"fecha": "2026-12-02T04:27:03+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 17
+},
+"f02588e980d4": {
+"id": "f02588e980d4",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sabado/todos-portenos-cuales-son-los-siete-argentinos-en-el-ranking-de-los-50-mejores-restaurantes-de-nid02122026/",
+"titulo": "Todos porteños. Cuáles son los siete argentinos en el ranking de los 50 Mejores Restaurantes de América Latina",
+"bajada": "Esta noche se conoció la edición 2026 de uno de los premios más relevantes de la gastronomía",
+"fecha": "2026-12-02T04:17:51+00:00",
+"seccion": "sabado",
+"palabras_clave": [
+"Sábado"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "ciudad",
+"motivo": "palabras:portenos",
+"home_mejor_pos": 21
+},
+"afb6d679d186": {
+"id": "afb6d679d186",
+"diario": "perfil",
+"url": "https://www.perfil.com/ciencia-y-tecnologia/elon-musk-propone-crear-un-respaldo-del-conocimiento-humano-en-la-luna-a50-bgd-aU6hq8z8wGYL",
+"titulo": "El curioso plan de Elon Musk para guardar todo el saber humano en la Luna y evitar un colapso",
+"bajada": "El magnate tecnológico alertó sobre el riesgo de caer en una nueva edad oscura como ocurrió tras la caída de Roma. Busca instalar archivos fuera de la Tierra para asegurar nuestra memoria colectiva. Leer más",
+"fecha": "2026-12-02T04:05:57+00:00",
+"seccion": "ciencia-y-tecnologia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:ciencia-y-tecnologia",
+"home_mejor_pos": 90
+},
+"a651484c1597": {
+"id": "a651484c1597",
+"diario": "perfil",
+"url": "https://www.perfil.com/clima/clima-en-buenos-aires-frente-frio-y-rafagas-de-60-kmh-el-miercoles-2-a50-bgd-aHNxG9F21rVm",
+"titulo": "Brusco descenso térmico en Buenos Aires: llega un frente frío con ráfagas de hasta 60 km/h este miércoles",
+"bajada": "El Servicio Meteorológico Nacional y Meteored detallan el ingreso de aire frío en el AMBA este miércoles 2 de diciembre. Habrá viento sur intenso y temperaturas máximas que caerán a 23 o 24 grados. Leer más",
+"fecha": "2026-12-02T04:05:19+00:00",
+"seccion": "clima",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "ciudad",
+"motivo": "palabras:amba",
+"home_mejor_pos": 43
+},
+"b95a80eb7762": {
+"id": "b95a80eb7762",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/seguridad/una-mujer-de-55-anos-murio-tras-permanecer-dos-meses-en-estado-vegetativo-luego-de-someterse-a-una-nid02122026/",
+"titulo": "Una mujer de 55 años murió tras permanecer dos meses en estado vegetativo luego de someterse a una cirugía estética",
+"bajada": "Claudia Trucco sufrió un paro cardiorrespiratorio durante una intervención quirúrgica que le provocó un daño cerebral grave; ahora sus familiares buscan esclarecer las circunstancias en que murió",
+"fecha": "2026-12-02T04:01:13+00:00",
+"seccion": "seguridad",
+"palabras_clave": [
+"Seguridad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:seguridad",
+"home_mejor_pos": 30
+},
+"9f6cc807f87b": {
+"id": "9f6cc807f87b",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-2-de-diciembre-nid02122026/",
+"titulo": "Bitcoin hoy: la cotización al 2 de diciembre",
+"bajada": "",
+"fecha": "2026-12-02T04:00:42+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Criptomonedas",
+"Bitcoins",
+"Futuria"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"f1d17aa84bd0": {
+"id": "f1d17aa84bd0",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-2-de-diciembre-nid02122026/",
+"titulo": "Criptomonedas hoy: cotización de las principales divisas digitales al 2 de diciembre",
+"bajada": "",
+"fecha": "2026-12-02T04:00:19+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Criptomonedas",
+"Bitcoins",
+"Futuria"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"ad7b0d80ab45": {
+"id": "ad7b0d80ab45",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/economia/IA/ethereum-cotizacion-actual-cuanto-vale-hoy-y-como-cambia-al-2-de-diciembre-nid02122026/",
+"titulo": "Ethereum: cotización actual, cuánto vale hoy y cómo cambia al 2 de diciembre",
+"bajada": "",
+"fecha": "2026-12-02T04:00:15+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Criptomonedas",
+"Bitcoins",
+"Futuria"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:economia"
+},
+"306d40540ed4": {
+"id": "306d40540ed4",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/revista-jardin/el-errante-la-nueva-obra-de-matias-duville-en-pinamar-nid02122026/",
+"titulo": "El errante, la monumental obra del artista Matías Duville en Pinamar realizada con basura plástica",
+"bajada": "Creó una pieza con desechos del verano y la instaló sobre un médano frente al mar, en el circuito de arte público Pinamar Contemporáneo",
+"fecha": "2026-12-02T04:00:00+00:00",
+"seccion": "revista-jardin",
+"palabras_clave": [
+"Revista Jardín"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 137
+},
+"d304b89b7cce": {
+"id": "d304b89b7cce",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/enrique-horacio-fernandez-samar-osvaldo-enrique-fraga-tenorio/",
+"titulo": "Enrique Horacio Fernández Samar, Osvaldo Enrique Fraga Tenorio",
+"bajada": "Desde hace más de 38 años, Página/12 publica a diario los recordatorios de los desaparecidos y las desaparecidas que sus familias y amigos acercan a nuestra redacción en cada aniversario. Con el mismo compromiso que hemos asumido en todos estos…",
+"fecha": "2026-12-02T04:00:00+00:00",
+"seccion": "",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 21
+},
+"fce109f7f648": {
+"id": "fce109f7f648",
+"diario": "infobae",
+"url": "https://www.infobae.com/cultura/2026/12/02/lacan-y-el-marques-de-sade-un-libro-que-une-a-kant-con-el-goce-y-el-deseo-para-discutir-que-significa-ser-sadico-de-verdad/",
+"titulo": "Lacan y el Marques de Sade: un libro que une a Kant con el goce y el deseo para discutir qué significa ser sádico de verdad",
+"bajada": "El psicoanalista francés examina la voz del imperativo categórico y el lugar del objeto en la ley moral, para plantear una distinción entre el fantasma literario y la vida del autor de ‘Filosofía en el tocador’",
+"fecha": "2026-12-02T04:00:00+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"68ef03e5be0c": {
+"id": "68ef03e5be0c",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/12/02/israel-abatio-en-gaza-al-subjefe-de-la-division-de-operaciones-con-drones-del-grupo-terrorista-hamas/",
+"titulo": "Israel abatió en Gaza al subjefe de la división de operaciones con drones del grupo terrorista Hamas",
+"bajada": "La eliminación del alto mando del grupo terrorista fue llevada adelante durante un operativo de las Fuerzas de Defensa israelíes en un bastión de la milicia",
+"fecha": "2026-12-02T03:58:34+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 23
+},
+"27b4727aef7d": {
+"id": "27b4727aef7d",
+"diario": "perfil",
+"url": "https://www.perfil.com/protagonistas/patricia-bullrich-tras-la-foto-con-macri-gracias-mauricio-por-invitarnos-a-los-que-formamos-parte-de-aquel-gobierno-ahiBI5u8zDbK",
+"titulo": "Patricia Bullrich, tras la foto con Macri: \"Gracias Mauricio, por invitarnos a los que formamos parte de aquel Gobierno\"",
+"bajada": "La exministra de Seguridad destacó en La Rural la gestión de JxC entre 2015 y 2019, recordó \"la mentira de Maldonado\" y señaló que trabaja \"con la misma convicción de siempre\". Leer más",
+"fecha": "2026-12-02T03:57:13+00:00",
+"seccion": "protagonistas",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 2,
+"home_top10_corridas": 1
+},
+"354035d32a43": {
+"id": "354035d32a43",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/america-latina/2026/12/02/la-presidenta-del-banco-central-de-chile-presento-su-renuncia-y-dejara-su-cargo-en-2027/",
+"titulo": "La presidenta del Banco Central de Chile presentó su renuncia y dejará su cargo en 2027",
+"bajada": "“Su trabajo fue clave resguardar la estabilidad y seriedad de nuestra economía”, destacó el presidente chileno José Antonio Kast",
+"fecha": "2026-12-02T03:57:04+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 82
+},
+"50b5502e5a7e": {
+"id": "50b5502e5a7e",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-miercoles-2-de-diciembre-las-nid02122026/",
+"titulo": "Hay alerta naranja y amarilla por tormentas y calor extremo para este miércoles 2 de diciembre: las provincias afectadas",
+"bajada": "El Servicio Meteorológico Nacional advirtió por condiciones adversas y altas temperaturas; en la Ciudad, se esperan precipitaciones y la máxima será de 24 °C",
+"fecha": "2026-12-02T03:53:58+00:00",
+"seccion": "sociedad",
+"palabras_clave": [
+"Sociedad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:sociedad",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"aa9b46db746e": {
+"id": "aa9b46db746e",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/12/02/el-dictador-norcoreano-kim-jong-un-prometio-convertir-los-vinculos-con-el-regimen-chino-en-una-alianza-estrategica-especial-y-duradera/",
+"titulo": "El dictador norcoreano Kim Jong-un prometió convertir los vínculos con el régimen chino en una alianza estratégica “especial y duradera”",
+"bajada": "El dictador aseguró que buscará profundizar los lazos bilaterales “hasta convertirlos en vínculos (...) que actúen como una fuerza socialista inagotable en la nueva era y promuevan la prosperidad de ambos países”",
+"fecha": "2026-12-02T03:53:27+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america",
+"home_mejor_pos": 24
+},
+"25b7f2d506e3": {
+"id": "25b7f2d506e3",
+"diario": "perfil",
+"url": "https://www.perfil.com/internacional/como-es-la-regla-de-las-20-ranuras-que-hizo-rico-a-warren-buffett-el-hombre-que-era-agresivo-cuando-todos-tenian-miedo-a62rv1f758QZ",
+"titulo": "Cómo es \"la regla de las 20 ranuras\" que hizo rico a Warren Buffett, el hombre “que era agresivo cuando todos tenían miedo”",
+"bajada": "Leyenda entre los inversores globales, el \"Oráculo de Omaha\" empezó con algunas acciones de Berkshire Hathaway en 1962 y lideró durante el último medio siglo uno de los “holdings” más grandes de Estados Unidos, con participaciones en American Express, Coca-Cola,…",
+"fecha": "2026-12-02T03:49:28+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/rss:mundo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional",
+"home_mejor_pos": 9,
+"home_top10_corridas": 1
+},
+"e61797058ba5": {
+"id": "e61797058ba5",
+"diario": "cronista",
+"url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-2-de-diciembre-con-el-mep-y-el-ccl/",
+"titulo": "Dólar blue hoy: a cuánto cotiza este miércoles 2 de diciembre con el MEP y el CCL",
+"bajada": "",
+"fecha": "2026-12-02T03:48:41+00:00",
+"seccion": "finanzas-mercados",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:finanzas-mercados",
+"home_mejor_pos": 53
+},
+"3c1e2cba5dd8": {
+"id": "3c1e2cba5dd8",
+"diario": "perfil",
+"url": "https://www.perfil.com/economia/mercado-pago-podra-pagar-sueldos-y-jubilaciones-aoHoU2p217Gb",
+"titulo": "Mercado Pago recibió la licencia del Banco Central y podrá pagar sueldos y jubilaciones",
+"bajada": "El BCRA habilitó a la firma a funcionar como entidad financiera 100% digital en la Argentina. Esa operatoria no será inmediata, llevará algunos meses, pero la empresa proyecta convertirse en el mayor banco digital de la región. Leer más",
+"fecha": "2026-12-02T03:41:57+00:00",
+"seccion": "economia",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 6,
+"home_top10_corridas": 1
+},
+"81b63ebac70e": {
+"id": "81b63ebac70e",
+"diario": "clarin",
+"url": "https://www.clarin.com/mundo/intensas-lluvias-vinculadas-nino-provocan-inundaciones-angeles-autos-agua-gente-atrapada-rescates-helicoptero_0_F45Jce1TlR.html",
+"titulo": "Intensas lluvias vinculadas a El Niño provocan inundaciones en Los Ángeles: autos bajo el agua, gente atrapada y rescates en helicóptero",
+"bajada": "También se registraron cierres de caminos, mientras que una persona estaba desaparecida tras ser arrastrada por la corriente. Los socorristas rescataron a cinco personas y dos perros.",
+"fecha": "2026-12-02T03:39:07+00:00",
+"seccion": "mundo",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/rss:ultimo",
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:mundo",
+"home_mejor_pos": 38
+},
+"73d6489e2c11": {
+"id": "73d6489e2c11",
+"diario": "cronista",
+"url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-a-cuanto-cotiza-en-los-bancos-de-la-city-hoy-miercoles-2-de-diciembre/",
+"titulo": "Dólar oficial: a cuánto cotiza en los bancos de la City hoy miércoles 2 de diciembre",
+"bajada": "",
+"fecha": "2026-12-02T03:38:31+00:00",
+"seccion": "finanzas-mercados",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:finanzas-mercados",
+"home_mejor_pos": 54
+},
+"419b414748c6": {
+"id": "419b414748c6",
+"diario": "infobae",
+"url": "https://www.infobae.com/deportes/2026/12/02/surgio-en-river-gano-la-libertadores-con-palmeiras-y-revelo-su-vinculo-con-boca-antes-de-la-final-de-recopa-sudamericana/",
+"titulo": "Surgió en River, ganó la Libertadores con Palmeiras y reveló su vínculo con Boca antes de la final de Recopa Sudamericana",
+"bajada": "Alexander Barboza explicó por qué el duelo ante el Xeneize será especial. Viene de lograr su segunda conquista en el máximo torneo continental",
+"fecha": "2026-12-02T03:36:31+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:deportes"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:boca,river,sudamericana"
+},
+"d45eb838a570": {
+"id": "d45eb838a570",
+"diario": "infobae",
+"url": "https://www.infobae.com/cultura/2026/12/02/uno-de-los-economistas-mas-influyentes-del-mundo-explica-por-que-el-auge-de-china-cambio-el-modelo-del-poder-global/",
+"titulo": "Uno de los economistas más influyentes del mundo explica por qué el auge de China cambió el modelo del poder global",
+"bajada": "En su nuevo libro, el economista analiza cómo el ascenso del gigante asiático, la desigualdad y el repliegue nacionalista están desarmando el sistema que dominó al mundo durante cuatro décadas",
+"fecha": "2026-12-02T03:30:00+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"bc6e7dbaaf4d": {
+"id": "bc6e7dbaaf4d",
+"diario": "infobae",
+"url": "https://www.infobae.com/sociedad/2026/12/02/una-adolescente-sufrio-quemaduras-en-el-60-del-cuerpo-mientras-grababa-un-reto-para-redes-sociales/",
+"titulo": "Una adolescente sufrió quemaduras en el 60% del cuerpo mientras grababa un reto para redes sociales",
+"bajada": "La menor fue hospitalizada tras un episodio con alcohol durante la grabación de un video junto a su hermano. Aún no se informó qué desafío intentaban realizar",
+"fecha": "2026-12-02T03:17:57+00:00",
+"seccion": "sociedad",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:sociedad"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"9e1c715c19a1": {
+"id": "9e1c715c19a1",
+"diario": "cronista",
+"url": "https://www.cronista.com/economia-politica/los-jacarandas-de-karina-los-faltazos-del-gobierno-y-el-reencuentro-con-bullrich-asi-fue-el-estreno-de-macri/",
+"titulo": "Los jacarandás de Karina, faltazos y el reencuentro con Bullrich: el detrás de escena del estreno de Macri",
+"bajada": "",
+"fecha": "2026-12-02T03:17:51+00:00",
+"seccion": "economia-politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "seccion:economia-politica"
+},
+"717ae92f2faa": {
+"id": "717ae92f2faa",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/america-latina/2026/12/02/dos-capturados-en-huehuetenango-acusados-de-cobrar-extorsion-por-el-supuesto-secuestro-de-un-migrante-guatemalteco-por-un-cartel-en-mexico/",
+"titulo": "Dos capturados en Huehuetenango acusados de cobrar extorsión por el supuesto secuestro de un migrante guatemalteco por un cartel en México",
+"bajada": "Un operativo de la PNC y el Ministerio Público con helicóptero sacudió a los vecinos de San Pedro Soloma, conocida como la Tierra de Coyotes por sus vínculos con el tráfico de personas",
+"fecha": "2026-12-02T03:17:09+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america"
+},
+"783896fa4835": {
+"id": "783896fa4835",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/2026/12/02/empresarios-analizaron-en-panama-futuro-de-la-industria-de-inversion-y-de-la-conexion-de-los-mercados/",
+"titulo": "Empresarios analizaron en Panamá futuro de la industria de inversión y de la conexión de los mercados",
+"bajada": "Aseguran que persiste el desafío de acercar estos instrumentos a personas que aún tienen una participación limitada en los mercados de inversión",
+"fecha": "2026-12-02T03:15:35+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america"
+},
+"455520a42b6f": {
+"id": "455520a42b6f",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/adios-a-michael-caine-icono-britanico-del-cine/",
+"titulo": "Adiós a Michael Caine, icono británico del cine",
+"bajada": "",
+"fecha": "2026-12-02T03:15:22+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 54
+},
+"f64a16f4d8e7": {
+"id": "f64a16f4d8e7",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/teatro-abierto-sera-homenajeado-en-la-legislatura-portena/",
+"titulo": "Teatro Abierto será homenajeado en la Legislatura porteña",
+"bajada": "",
+"fecha": "2026-12-02T03:15:21+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "ciudad",
+"motivo": "palabras:legislatura portena",
+"home_mejor_pos": 57
+},
+"e95de749ce9b": {
+"id": "e95de749ce9b",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/racing-el-cruce-entre-diego-milito-gustavo-costas-y-victor-blanco/",
+"titulo": "Racing: el cruce entre Diego Milito, Gustavo Costas y Víctor Blanco",
+"bajada": "",
+"fecha": "2026-12-02T03:15:20+00:00",
+"seccion": "",
+"palabras_clave": [
+"Racing Club",
+"Diego Milito",
+"Victor Blanco",
+"Fútbol",
+"Edición Impresa",
+"Video"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 38
+},
+"e0c4b321062a": {
+"id": "e0c4b321062a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/simeone-elogio-a-julian-alvarez-antes-del-barcelona-atletico/",
+"titulo": "Simeone elogió a Julián Álvarez antes del Barcelona-Atlético",
+"bajada": "",
+"fecha": "2026-12-02T03:15:19+00:00",
+"seccion": "",
+"palabras_clave": [
+"Atlético de Madrid",
+"FC Barcelona",
+"Julián Alvarez",
+"Diego Simeone",
+"Fútbol",
+"Liga de España",
+"Edición Impresa",
+"Video"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 40
+},
+"8c82e98a2866": {
+"id": "8c82e98a2866",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/a-fondo-con-thiago-tirante-el-costado-humano-de-un-tenista-que-decidio-hablar/",
+"titulo": "A fondo con Thiago Tirante: el costado humano de un tenista que decidió hablar",
+"bajada": "",
+"fecha": "2026-12-02T03:15:19+00:00",
+"seccion": "",
+"palabras_clave": [
+"Tenis",
+"ATP",
+"Argentina Open",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 42
+},
+"5a4af24a0d8e": {
+"id": "5a4af24a0d8e",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/audiencia-por-ypf-y-aerolineas/",
+"titulo": "Audiencia por YPF y Aerolíneas",
+"bajada": "",
+"fecha": "2026-12-02T03:15:17+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 48
+},
+"922780f03f1a": {
+"id": "922780f03f1a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/torneo-clausura-ya-hay-dia-y-horarios-para-las-semifinales/",
+"titulo": "Torneo Clausura: ya hay día y horarios para las semifinales",
+"bajada": "",
+"fecha": "2026-12-02T03:15:15+00:00",
+"seccion": "",
+"palabras_clave": [
+"Fútbol Argentino",
+"Liga Profesional de Fútbol",
+"Torneo Clausura",
+"River Plate",
+"Independiente",
+"Rosario Central",
+"Boca Juniors",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "futbol",
+"motivo": "palabras:1",
+"home_mejor_pos": 7,
+"home_top10_corridas": 1
+},
+"d3331a5270a5": {
+"id": "d3331a5270a5",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/de-argentina-gnl-a-argentina-lng/",
+"titulo": "De Argentina GNL a Argentina LNG",
+"bajada": "",
+"fecha": "2026-12-02T03:15:14+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 29
+},
+"bb9e328c4b71": {
+"id": "bb9e328c4b71",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/boca-va-contra-platense-por-la-copa-argentina-el-tercero-de-los-cinco-titulos-que-quiere/",
+"titulo": "Boca va contra Platense por la Copa Argentina, el tercero de los cinco títulos que quiere",
+"bajada": "",
+"fecha": "2026-12-02T03:15:13+00:00",
+"seccion": "",
+"palabras_clave": [
+"Boca Juniors",
+"Platense",
+"Copa Argentina",
+"Fútbol Argentino",
+"Video",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 41
+},
+"939a183a1bcd": {
+"id": "939a183a1bcd",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/primera-nacional-arrancan-las-semifinales-por-un-boleto-a-la-maxima-categoria/",
+"titulo": "Primera Nacional: arrancan las semifinales por un boleto a la máxima categoría",
+"bajada": "",
+"fecha": "2026-12-02T03:15:09+00:00",
+"seccion": "",
+"palabras_clave": [
+"Primera Nacional",
+"Ascenso",
+"Fútbol Argentino",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"c4ba24cba285": {
+"id": "c4ba24cba285",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/entro-en-vigencia-el-plan-de-seguridad-en-los-medanos-de-pinamar/",
+"titulo": "Entró en vigencia el plan de seguridad en los médanos de Pinamar",
+"bajada": "",
+"fecha": "2026-12-02T03:15:07+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"1683ad93b925": {
+"id": "1683ad93b925",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/gta-vi-y-las-fantasias-de-poder-masculino/",
+"titulo": "GTA VI y las fantasías de poder masculino",
+"bajada": "",
+"fecha": "2026-12-02T03:15:03+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 8,
+"home_top10_corridas": 1
+},
+"b00832ba7a0b": {
+"id": "b00832ba7a0b",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/no-pretendi-entrar-en-el-debate-aseguro-el-espanol-cesc-fabregas/",
+"titulo": "“No pretendí entrar en el debate”, aseguró el español Cesc Fábregas",
+"bajada": "",
+"fecha": "2026-12-02T03:15:01+00:00",
+"seccion": "",
+"palabras_clave": [
+"Fútbol",
+"Opinión",
+"Elecciones",
+"España",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1"
+},
+"ed8315cb4ea2": {
+"id": "ed8315cb4ea2",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/que-sale/la-frontera-de-los-100-puntos-el-secreto-de-la-bodega-mendocina-que-sumo-16-calificaciones-perfectas-nid02122026/",
+"titulo": "La frontera de los 100 puntos: el secreto de la bodega mendocina que sumó 16 calificaciones perfectas",
+"bajada": "",
+"fecha": "2026-12-02T03:15:00+00:00",
+"seccion": "que-sale",
+"palabras_clave": [
+"Content Lab",
+"Qué sale?"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"40d4e092dd0a": {
+"id": "40d4e092dd0a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/anthropic-avanza-en-criptografia/",
+"titulo": "Anthropic avanza en criptografía",
+"bajada": "",
+"fecha": "2026-12-02T03:15:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"c41a839fe073": {
+"id": "c41a839fe073",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/colombia-firmo-un-decreto-que-fija-sus-limites-en-torno-a-un-archipielago-en-el-caribe/",
+"titulo": "Colombia firmó un decreto que fija sus límites en torno a un archipiélago en el Caribe",
+"bajada": "",
+"fecha": "2026-12-02T03:14:59+00:00",
+"seccion": "",
+"palabras_clave": [
+"Colombia",
+"Nicaragua",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2"
+},
+"09be6eea76c1": {
+"id": "09be6eea76c1",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/reclamos-en-la-legislatura-portena-por-la-muerte-de-priscila-romero/",
+"titulo": "Reclamos en la Legislatura porteña por la muerte de Priscila Romero",
+"bajada": "",
+"fecha": "2026-12-02T03:14:58+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "ciudad",
+"motivo": "palabras:legislatura portena",
+"home_mejor_pos": 9,
+"home_top10_corridas": 1
+},
+"c178e741d407": {
+"id": "c178e741d407",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/canada-sufrio-un-ciberataque-asistido-por-ia/",
+"titulo": "Canadá sufrió un ciberataque asistido por IA",
+"bajada": "",
+"fecha": "2026-12-02T03:14:55+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"99fade983f6b": {
+"id": "99fade983f6b",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/amplian-la-denuncia-contra-milei-caputo-y-bausili-por-el-oro/",
+"titulo": "Amplían la denuncia contra Milei, Caputo y Bausili por el oro",
+"bajada": "",
+"fecha": "2026-12-02T03:14:53+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 2,
+"home_top10_corridas": 1
+},
+"b8dc055074b7": {
+"id": "b8dc055074b7",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/chuck-schumer-fue-reelecto-como-lider-de-los-democratas-en-el-senado-de-eeuu/",
+"titulo": "Chuck Schumer fue reelecto como líder de los demócratas en el Senado de EE.UU.",
+"bajada": "",
+"fecha": "2026-12-02T03:14:52+00:00",
+"seccion": "",
+"palabras_clave": [
+"Estados Unidos",
+"Donald Trump",
+"Demócratas",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2"
+},
+"ff3b41a51756": {
+"id": "ff3b41a51756",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/mora-en-alza-en-deudas-familiares/",
+"titulo": "Mora en alza en deudas familiares",
+"bajada": "",
+"fecha": "2026-12-02T03:14:50+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 47
+},
+"f1c0aeb6ca71": {
+"id": "f1c0aeb6ca71",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/detienen-en-paraguay-a-la-esposa-del-expresidente-santiago-pena-por-el-caso-ueno-bank/",
+"titulo": "Detienen en Paraguay a la esposa del expresidente Santiago Peña por el caso Ueno Bank",
+"bajada": "",
+"fecha": "2026-12-02T03:14:49+00:00",
+"seccion": "",
+"palabras_clave": [
+"Paraguay",
+"Santiago Peña",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2",
+"home_mejor_pos": 31
+},
+"c9647381c514": {
+"id": "c9647381c514",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/eisenkot-logra-avances-para-formar-un-gobierno-de-coalicion-en-israel/",
+"titulo": "Eisenkot logra avances para formar un gobierno de coalición en Israel",
+"bajada": "",
+"fecha": "2026-12-02T03:14:48+00:00",
+"seccion": "",
+"palabras_clave": [
+"Israel",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2"
+},
+"5735d8dbd421": {
+"id": "5735d8dbd421",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/el-papa-confirma-el-cisma-de-los-lefebvrianos/",
+"titulo": "El Papa confirma el cisma de los lefebvrianos",
+"bajada": "",
+"fecha": "2026-12-02T03:14:47+00:00",
+"seccion": "",
+"palabras_clave": [
+"Vaticano",
+"Papa León XIV",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 5,
+"home_top10_corridas": 1
+},
+"d4dcd2590b77": {
+"id": "d4dcd2590b77",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/menores-liquidaciones-del-agro/",
+"titulo": "Menores liquidaciones del agro",
+"bajada": "",
+"fecha": "2026-12-02T03:14:45+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"0ece6011a52d": {
+"id": "0ece6011a52d",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/plan-financiero-en-zona-de-riesgo/",
+"titulo": "Plan financiero en zona de riesgo",
+"bajada": "",
+"fecha": "2026-12-02T03:14:43+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 27
+},
+"4d18151e6558": {
+"id": "4d18151e6558",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/murio-raul-perrone-el-procer-mas-genuino-del-cine-argentino-independiente/",
+"titulo": "Murió Raúl Perrone, el prócer más genuino del cine argentino independiente",
+"bajada": "",
+"fecha": "2026-12-02T03:14:40+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 14
+},
+"ffd7504927a3": {
+"id": "ffd7504927a3",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/american-football-no-especulamos-con-el-pasado/",
+"titulo": "American Football: “No especulamos con el pasado”",
+"bajada": "",
+"fecha": "2026-12-02T03:14:38+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 55
+},
+"efebfd413228": {
+"id": "efebfd413228",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/cortes-de-luz-en-todo-el-pais/",
+"titulo": "Cortes de luz en todo el país",
+"bajada": "",
+"fecha": "2026-12-02T03:14:37+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"a40927505600": {
+"id": "a40927505600",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/cayo-la-recaudacion-en-noviembre/",
+"titulo": "Cayó la recaudación en noviembre",
+"bajada": "",
+"fecha": "2026-12-02T03:14:36+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"54c1a2ace8cc": {
+"id": "54c1a2ace8cc",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/la-mesa-politica-pierde-fuerza-pero-insiste-en-ordenar-la-agenda-legislativa-para-extraordinarias/",
+"titulo": "La mesa política pierde fuerza, pero insiste en ordenar la agenda legislativa para extraordinarias",
+"bajada": "",
+"fecha": "2026-12-02T03:14:34+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"bacdee982ee0": {
+"id": "bacdee982ee0",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/el-pendulo-vota/",
+"titulo": "El péndulo vota",
+"bajada": "",
+"fecha": "2026-12-02T03:14:32+00:00",
+"seccion": "",
+"palabras_clave": [
+"Elecciones",
+"España",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1"
+},
+"7449f40902ec": {
+"id": "7449f40902ec",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/orrego-impulsa-una-reforma-electoral-con-multas-millonarias-que-ponen-en-alerta-a-la-prensa/",
+"titulo": "Orrego impulsa una reforma electoral con multas millonarias que ponen en alerta a la prensa",
+"bajada": "",
+"fecha": "2026-12-02T03:14:31+00:00",
+"seccion": "",
+"palabras_clave": [
+"San Juan",
+"reformas",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 16
+},
+"f0721f9370ac": {
+"id": "f0721f9370ac",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/la-abstencion-socialista-que-no-llegara-y-el-pacto-inevitable-con-la-ultraderecha/",
+"titulo": "La abstención socialista que no llegará y el pacto inevitable con la ultraderecha",
+"bajada": "",
+"fecha": "2026-12-02T03:14:30+00:00",
+"seccion": "",
+"palabras_clave": [
+"España",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 4,
+"home_top10_corridas": 1
+},
+"bd4d48a62bf5": {
+"id": "bd4d48a62bf5",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/editoriales/causa-oil-un-paso-adelante-pero-lejos-de-la-verdad-completa-nid02122026/",
+"titulo": "Causa Oil: un paso adelante, pero lejos de la verdad completa",
+"bajada": "Es preciso que el Poder Judicial establezca todas las responsabilidades de un colosal desfalco en perjuicio del Estado",
+"fecha": "2026-12-02T03:10:00+00:00",
+"seccion": "editoriales",
+"palabras_clave": [
+"Editoriales"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 78
+},
+"722a1a24f2b2": {
+"id": "722a1a24f2b2",
+"diario": "cronista",
+"url": "https://www.cronista.com/avisos-legales/asociacion-de-farmaceuticos-de-municipales-2x3/",
+"titulo": "Asociacion de Farmaceuticos de Municipales 2x3",
+"bajada": "",
+"fecha": "2026-12-02T03:09:00+00:00",
+"seccion": "avisos-legales",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 55
+},
+"49f9060805af": {
+"id": "49f9060805af",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/vih-hay-medicamentos-pero-cada-vez-menos-prevencion-y-testeos/",
+"titulo": "VIH: hay medicamentos, pero cada vez menos prevención y testeos",
+"bajada": "En Rosario, organizaciones advierten sobre la falta de preservativos, la caída de los testeos y el aumento de diagnósticos tardíos. Mariana González, de Vox, cuestiona la retirada del Estado.",
+"fecha": "2026-12-02T03:08:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"VIH"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 32
+},
+"755b82ddda41": {
+"id": "755b82ddda41",
+"diario": "ambito",
+"url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-miercoles-2-diciembre-n6351516",
+"titulo": "Dólar blue hoy: a cuánto opera este miércoles 2 de diciembre",
+"bajada": "Conoc&#233; las cotizaciones d&#243;lar blue, el oficial, el MEP y el CCL.",
+"fecha": "2026-12-02T03:07:13+00:00",
+"seccion": "finanzas",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:finanzas"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:finanzas"
+},
+"db831a41d346": {
+"id": "db831a41d346",
+"diario": "ambito",
+"url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-2-diciembre-n6351515",
+"titulo": "Dólar hoy: a cuánto cotiza este miércoles 2 de diciembre",
+"bajada": "Conoc&#233; las cotizaciones d&#243;lar blue, el oficial, el MEP y el CCL.",
+"fecha": "2026-12-02T03:07:11+00:00",
+"seccion": "finanzas",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:finanzas"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:finanzas"
+},
+"bcb97b32c94f": {
+"id": "bcb97b32c94f",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/tambien-en-la-vida-sindical-dios-atiende-en-buenos-aires/",
+"titulo": "También en la vida sindical, Dios atiende en Buenos Aires",
+"bajada": "El secretario general de APEL, Oscar Daniele, denunció el destrato de la central obrera nacional hacia la regional rosarina y planteó la necesidad de convocar a un nuevo congreso normalizador.",
+"fecha": "2026-12-02T03:07:00+00:00",
+"seccion": "",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "sindicales",
+"motivo": "palabras:sindical",
+"home_mejor_pos": 33
+},
+"2f46c9f7f2be": {
+"id": "2f46c9f7f2be",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/el-centro-que-la-provincia-le-tiro-al-canaya/",
+"titulo": "El centro que la provincia le tiró al canaya",
+"bajada": "El ministerio de Seguridad no aprobó un operativo se seguridad para el lunes. La dirigencia abrió ayer su segundo mandato de gestión.",
+"fecha": "2026-12-02T03:06:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Video"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"ba68946b76e8": {
+"id": "ba68946b76e8",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/opinion/reforma-electoral-liberales-o-republicanos-nid02122026/",
+"titulo": "Reforma electoral: ¿liberales o republicanos?",
+"bajada": "El proyecto del Gobierno parece soslayar una tradición que caracteriza a nuestra Constitución, que le da importancia a la formación de los ciudadanos y no los concibe como meros consumidores o átomos fragmentados",
+"fecha": "2026-12-02T03:05:00+00:00",
+"seccion": "opinion",
+"palabras_clave": [
+"Opinión"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion",
+"home_mejor_pos": 80
+},
+"4d85be580e36": {
+"id": "4d85be580e36",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/editoriales/justicia-e-ideologia-nid02122026/",
+"titulo": "Justicia e ideología",
+"bajada": "",
+"fecha": "2026-12-02T03:05:00+00:00",
+"seccion": "editoriales",
+"palabras_clave": [
+"Editoriales"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 79
+},
+"1ec91e7acffd": {
+"id": "1ec91e7acffd",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/opinion/en-eeuu-un-camino-rispido-hacia-2028-nid02122026/",
+"titulo": "En EE.UU, un camino ríspido hacia 2028",
+"bajada": "El tsunami demócrata en las legislativas abre un período no exento de tensiones. Los comicios del año próximo dirán si la era trumpiana es una aberración temporal o una tendencia estructural que cambiará la naturaleza de la democracia estadounidense",
+"fecha": "2026-12-02T03:05:00+00:00",
+"seccion": "opinion",
+"palabras_clave": [
+"Opinión"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion",
+"home_mejor_pos": 77
+},
+"1eab3b64ecdc": {
+"id": "1eab3b64ecdc",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/opinion/carta-de-lectores/cartas-de-lectores-traslados-el-barro-la-politica-no-es-normal-nid02122026/",
+"titulo": "Cartas de lectores: Traslados; el barro, la política; “no es normal”",
+"bajada": "",
+"fecha": "2026-12-02T03:05:00+00:00",
+"seccion": "opinion",
+"palabras_clave": [
+"Carta de lectores"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:opinion"
+},
+"c2c415d7088e": {
+"id": "c2c415d7088e",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/rosario-votara-su-primera-convencion-municipal-en-abril/",
+"titulo": "Las PASO en Santa Fe serán el 18 de abril y el 13 de junio las elecciones provinciales",
+"bajada": "Junto a las primarias, se elegirán los 28 integrantes de la Convención Municipal que tendrán a su cargo la redacción de la carta orgánica de la ciudad. En junio se disputarán la gobernación y la intendencia, entre otros cargos.",
+"fecha": "2026-12-02T03:05:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"Elecciones"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:2"
+},
+"7ca23cbd331a": {
+"id": "7ca23cbd331a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/osfa-convocamos-a-los-militares-a-que-pidan-la-reapertura-de-la-delegacion/",
+"titulo": "Osfa: “Convocamos a los militares a que pidan la reapertura de la delegación”",
+"bajada": "La delegación Rosario de la obra social de las Fuerzas Armadas amaneció cerrada, mientras está vigente una medida cautelar.",
+"fecha": "2026-12-02T03:04:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"Despidos"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"e4a97949db7a": {
+"id": "e4a97949db7a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/maltrato-animal-en-zona-norte-fueron-rescatados-mas-de-60-animales-en-condiciones-de-hacinamiento/",
+"titulo": "Maltrato animal en Rosario: fueron rescatados más de 60 animales en condiciones de hacinamiento",
+"bajada": "Ante la denuncia se dispuso la aplicación del protocolo de rescate animal, el secuestro de los animales y la aprehensión de un hombre.",
+"fecha": "2026-12-02T03:03:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"bac6187dfa80": {
+"id": "bac6187dfa80",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/comunidad/en-todo-el-pais-hay-solo-29-inscriptos-para-adoptar-chicos-de-mas-de-10-anos-nid02122026/",
+"titulo": "En todo el país hay solo 29 inscriptos para adoptar chicos de más de 10 años",
+"bajada": "",
+"fecha": "2026-12-02T03:02:00+00:00",
+"seccion": "comunidad",
+"palabras_clave": [
+"Comunidad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"9b67509bdcb7": {
+"id": "9b67509bdcb7",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/el-acceso-a-la-prevencion-y-tratamiento-del-sida-esta-en-riesgo/",
+"titulo": "El acceso a la prevención y tratamiento del sida está en riesgo",
+"bajada": "En cuatro décadas, la ciencia y la lucha social transformaron el VIH en una condición crónica con la que se vive una vida plena. Hoy ese camino está amenazado: el país tiene una de las mejores leyes de la región,…",
+"fecha": "2026-12-02T03:02:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"VIH"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"57d98ed5f18d": {
+"id": "57d98ed5f18d",
+"diario": "clarin",
+"url": "https://www.clarin.com/cartas-al-pais/despues-importante-amor_0_SBW9uIW4su.html",
+"titulo": "“Después de todo, ¿qué es más importante que el amor?”",
+"bajada": "",
+"fecha": "2026-12-02T03:01:32+00:00",
+"seccion": "cartas-al-pais",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"4c24f591516d": {
+"id": "4c24f591516d",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/caminos-cruzados-kicillof-desembarca-con-su-armado-en-santa-fe-mientras-pullaro-se-ve-con-milei-en-nid02122026/",
+"titulo": "Caminos cruzados: Kicillof desembarca con su armado en Santa Fe, mientras Pullaro se ve con Milei en Buenos Aires",
+"bajada": "El gobernador bonaerense será recibido por un ministro con el que firmará convenios de cooperación; luego hará actos políticos, pero no se verá con su par radical",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 18
+},
+"7bf27f46bf63": {
+"id": "7bf27f46bf63",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/el-gobierno-quiere-vender-el-desempleo-como-una-explosion-de-candidatos-a-espias/",
+"titulo": "El Gobierno quiere vender el desempleo como una explosión de candidatos a espías",
+"bajada": "Desde la oposición remarcan que el proceso de reclutamiento es cuanto menos opaco. Agustín Rossi, exinterventor en la Agencia Federal de Inteligencia, reclama que Cristian Auguadra vaya a explicar la movida a la Bicameral de Inteligencia.",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa",
+"Diario"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 1,
+"home_top10_corridas": 1
+},
+"ef73da5d0ed6": {
+"id": "ef73da5d0ed6",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/abogados-de-represores-quieren-quitarle-el-nombre-a-la-estacion-rodolfo-walsh-de-la-linea-e/",
+"titulo": "Abogados de represores quieren quitarle el nombre a la estación “Rodolfo Walsh” de la línea E",
+"bajada": "La Asociación por “La Justicia y la Concordia” en conjunto con Cecilia Pando presentaron una carta para retirar el nombre del periodista del lugar. El autor de la “Carta Abierta a la Junta Militar” fue emboscado y secuestrado en la…",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rodolfo Walsh",
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1"
+},
+"44f5caf5dff1": {
+"id": "44f5caf5dff1",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/03/una-bala-en-hebron/",
+"titulo": "Una bala en Hebrón",
+"bajada": "Cruzo desde Jerusalén a Hebrón en Cisjordania para caminar la calle Shuhada, paradigma del apartheid en Palestina: todas sus tiendas tienen la puerta de hierro soldada con una traba por las Fuerzas de Defensa de Israel. En 1996 fue cerrada…",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Israel",
+"Palestina",
+"Edición Impresa",
+"Diario"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2",
+"home_mejor_pos": 18
+},
+"fac80ade778c": {
+"id": "fac80ade778c",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar",
+"titulo": "TAPA",
+"bajada": "La tapa va firmada",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"ee46a9878f31": {
+"id": "ee46a9878f31",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/la-uia-confirma-que-la-recesion-sigue/",
+"titulo": "La UIA confirma que la recesión sigue",
+"bajada": "Hubo una baja interanual del 1,9 por ciento y del 0,3 contra septiembre. La comparación de Milei contra el gobierno anterior espanta.",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 28
+},
+"b1be61f1dc0c": {
+"id": "b1be61f1dc0c",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/el-fuego-amigo-se-enciende-otra-vez-entre-martin-menem-y-las-fuerzas-del-cielo/",
+"titulo": "Se vuelve a encender el fuego “amigo” entre Martín Menem y Las Fuerzas del Cielo",
+"bajada": "El presidente de la Cámara de Diputados postergó el debate por la Ley de Soberanía para mediados de diciembre y desató el enojo del sector de Santiago Caputo.",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 11
+},
+"0293cd0b49c8": {
+"id": "0293cd0b49c8",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/causa-libra-sin-pia-ni-querellantes/",
+"titulo": "Causa $LIBRA: Sin PIA ni querellantes",
+"bajada": "El juez consideró que no hay elementos suficientes como para que la Procuraduría de Investigaciones Administrativas (PIA) pueda reabrir el caso. Tampoco se hizo lugar a la apelación de los sobreseimientos. Los querellantes quedaron afuera.",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 12
+},
+"bd996065d9de": {
+"id": "bd996065d9de",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/cuando-defender-el-presupuesto-universitario-se-convierte-en-una-obligacion-institucional/",
+"titulo": "Cuando defender el presupuesto universitario se convierte en una obligación institucional",
+"bajada": "Luego de que una madre lo cuestionara por el tono de su discurso en el Pabellón Argentina, el decano de la UNC, Pedro Pérez, reivindicó el rol de la educación estatal y advirtió sobre el impacto del ajuste de Javier…",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"ed7cb775365e": {
+"id": "ed7cb775365e",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/01/herramientas-para-construir-un-futuro/",
+"titulo": "Herramientas para construir un futuro",
+"bajada": "",
+"fecha": "2026-12-02T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"Educación",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"1abe853c9525": {
+"id": "1abe853c9525",
+"diario": "cronista",
+"url": "https://www.cronista.com/informacion-gral/se-aproximan-tormentas-y-vientos-este-miercoles-2-de-diciembre-se-esperan-abundantes-lluvias-actividad-electrica-granizo-y-rafagas-de-hasta-90-kmh-en-mendoza/",
+"titulo": "Se aproximan tormentas y vientos este miércoles 2 de diciembre: se esperan abundantes lluvias, actividad eléctrica, granizo y ráfagas de hasta 90 km/h en Mendoza",
+"bajada": "",
+"fecha": "2026-12-02T03:00:01+00:00",
+"seccion": "informacion-gral",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 56
+},
+"5e700c968194": {
+"id": "5e700c968194",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/autos/el-fenomeno-de-las-motos-por-que-es-uno-de-los-pocos-mercados-que-se-expande-en-un-contexto-de-nid02122026/",
+"titulo": "El fenómeno de las motos: por qué es uno de los pocos mercados que se expande en un contexto de ajuste económico",
+"bajada": "Los costos, el poder adquisitivo y el cambio en el esquema laboral posicionan a los motovehículos como una de las primeras opciones de compra, según analizan especialistas y fabricantes",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "autos",
+"palabras_clave": [
+"Autos"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:autos",
+"home_mejor_pos": 57
+},
+"fbfab0428803": {
+"id": "fbfab0428803",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/revista-living/christmasworld-2026-cuando-la-navidad-se-vuelve-experiencia-nid02122026/",
+"titulo": "Christmasworld 2026: cuando la Navidad se vuelve experiencia",
+"bajada": "Estuvimos de visita en la feria de decoración navideña más importante del mundo. De Frankfurt a Argentina, las principales tendencias para estas fiestas",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "revista-living",
+"palabras_clave": [
+"Revista Living"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 140
+},
+"2ab307fe73b2": {
+"id": "2ab307fe73b2",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/autos/los-autos-electricos-casi-no-suenan-y-las-marcas-gastan-millones-en-inventarles-un-sonido-nid02122026/",
+"titulo": "Los autos eléctricos casi no suenan y las marcas gastan millones en inventarles un sonido",
+"bajada": "",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "autos",
+"palabras_clave": [
+"Autos eléctricos",
+"Autos"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "seccion:autos",
+"home_mejor_pos": 72
+},
+"f40737e8e8af": {
+"id": "f40737e8e8af",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/la-memoria-de-un-teatrero/",
+"titulo": "La memoria de un teatrero",
+"bajada": "Este jueves 3 de diciembre, a las 18.45, se presenta en el auditorio Homo Sapiens, Sarmiento 829, el libro Néstor Zapata – Crónica de una pasión , con la participación del actor Luis Machín, el autor del libro, Cristian Marchesi,…",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"Libro"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"b5fd7261a924": {
+"id": "b5fd7261a924",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/02/cantar-la-llanura-que-imagina/",
+"titulo": "Cantar la llanura que imagina",
+"bajada": "El segundo disco del músico rosarino reúne canciones íntimas y luminosas, entre el rock y la impronta litoraleña. Este jueves en Casa Brava.",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Rosario",
+"Cultura",
+"Música"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"e43a59ae1076": {
+"id": "e43a59ae1076",
+"diario": "ambito",
+"url": "https://www.ambito.com/economia/wall-street-tasas-y-dolar-los-10-pronosticos-bank-of-america-la-y-los-mercados-2027-n6351498",
+"titulo": "Wall Street, tasas y dólar: los 10 pronósticos de Bank of America para la economía y los mercados en 2027",
+"bajada": "BofA Global Research prevé un crecimiento económico mundial sostenido en 2027, impulsado por una continua y sólida inversión en IA. El sólido crecimiento del PBI y de los beneficios, junto con valoraciones más atractivas, debería traducirse en un potencial alcista…",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "economia",
+"palabras_clave": [
+"Economía"
+],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/rss:economia",
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:economia",
+"home_mejor_pos": 15
+},
+"08520f1334f5": {
+"id": "08520f1334f5",
+"diario": "ambito",
+"url": "https://www.ambito.com/negocios/inversion-inteligente-2027-como-asegurar-la-capacitacion-idiomas-todo-el-ano-12-cuotas-n6350917",
+"titulo": "Inversión inteligente para 2027: cómo asegurar la capacitación en idiomas todo el año en 12 cuotas",
+"bajada": "",
+"fecha": "2026-12-02T03:00:00+00:00",
+"seccion": "negocios",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"ambito/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-02T04:48:54+00:00",
+"visto_ultimo": "2026-12-02T04:48:54+00:00",
+"tema": "economia",
+"motivo": "seccion:negocios",
+"home_mejor_pos": 33
+}
+}
