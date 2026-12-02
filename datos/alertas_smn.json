@@ -1,209 +1,20 @@
 {
- "actualizado": "2026-12-02T16:51:55+00:00",
+ "actualizado": "2026-12-02T18:52:02+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
- "amba": [
-  {
-   "evento": "Viento",
-   "titular": "Viento",
-   "nivel": "amarilla",
-   "desde": "2026-12-02T15:46:43-03:00",
-   "hasta": "2026-12-02T14:59:59-03:00",
-   "zonas": [
-    "Ciudad de Buenos Aires",
-    "zona oeste (La Matanza)",
-    "zona oeste (Morón)",
-    "zona oeste (Pilar)",
-    "zona norte (Tigre)",
-    "zona norte (San Isidro)",
-    "zona sur (Quilmes)",
-    "zona sur (Lomas de Zamora)",
-    "La Plata"
-   ]
-  }
- ],
+ "amba": [],
  "zonas_vistas": [
   "Pehuajo y alrededores",
   "Trenque Lauquen y alrededores",
   "Gral Pico y alrededores",
   "Buena Esperanza y alrededores"
  ],
- "avisos_leidos": 67,
+ "avisos_leidos": 70,
  "control": {
-  "vigentes": 65,
+  "vigentes": 30,
   "amba_cualquier_vigencia": 6,
   "eventos": [
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.7,
-     -58.5,
-     -34.2,
-     -57.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.4,
-     -62.9,
-     -32.9,
-     -61.1
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.1,
-     -62.2,
-     -30.6,
-     -60.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -36.8,
-     -58.8,
-     -35.3,
-     -57.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -36.6,
-     -57.9,
-     -34.9,
-     -57.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -37.9,
-     -59.6,
-     -37.2,
-     -58.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -38.0,
-     -60.9,
-     -36.0,
-     -58.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.8,
-     -61.7,
-     -32.4,
-     -60.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.9,
-     -63.6,
-     -32.0,
-     -61.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.7,
-     -58.5,
-     -34.5,
-     -58.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.5,
-     -59.8,
-     -33.8,
-     -58.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.1,
-     -63.3,
-     -30.3,
-     -61.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.0,
-     -59.6,
-     -31.7,
-     -58.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.8,
-     -60.7,
-     -32.2,
-     -59.1
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.7,
-     -60.8,
-     -30.3,
-     -58.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.6,
-     -64.7,
-     -31.4,
-     -63.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -31.5,
-     -64.3,
-     -31.3,
-     -64.1
-    ]
-   ],
    [
     "Viento",
     "amarilla",
@@ -258,90 +69,10 @@
     "Viento",
     "amarilla",
     [
-     -38.7,
-     -61.7,
-     -37.6,
-     -58.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -38.9,
-     -60.6,
-     -38.2,
-     -58.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -38.1,
      -59.1,
      -36.3,
      -57.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.3,
-     -65.5,
-     -32.3,
-     -64.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.2,
-     -65.1,
-     -31.9,
-     -64.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.3,
-     -65.4,
-     -30.9,
-     -64.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.8,
-     -64.3,
-     -30.5,
-     -62.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -30.8,
-     -65.1,
-     -29.5,
-     -62.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -31.9,
-     -64.9,
-     -30.6,
-     -64.3
     ]
    ],
    [
@@ -352,16 +83,6 @@
      -66.5,
      -26.3,
      -65.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -36.0,
-     -61.5,
-     -34.6,
-     -59.5
     ]
    ],
    [
@@ -498,20 +219,20 @@
     "Tormentas",
     "amarilla",
     [
+     -26.4,
+     -65.9,
+     -24.4,
+     -65.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
      -27.2,
      -66.2,
      -26.3,
      -65.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -35.1,
-     -59.9,
-     -34.2,
-     -58.7
     ]
    ],
    [
@@ -525,76 +246,6 @@
     ]
    ],
    [
-    "Viento",
-    "amarilla",
-    [
-     -35.0,
-     -58.9,
-     -34.6,
-     -58.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.7,
-     -59.1,
-     -34.3,
-     -58.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.6,
-     -58.9,
-     -34.0,
-     -58.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -35.0,
-     -58.5,
-     -34.6,
-     -58.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -35.6,
-     -62.3,
-     -33.5,
-     -59.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -36.4,
-     -60.7,
-     -34.8,
-     -58.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -35.2,
-     -58.3,
-     -34.8,
-     -57.7
-    ]
-   ],
-   [
     "Tormentas",
     "amarilla",
     [
@@ -602,16 +253,6 @@
      -62.3,
      -22.5,
      -60.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -35.5,
-     -58.9,
-     -34.9,
-     -57.6
     ]
    ],
    [
@@ -632,16 +273,6 @@
      -61.1,
      -24.0,
      -58.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.2,
-     -60.5,
-     -33.3,
-     -59.2
     ]
    ],
    [

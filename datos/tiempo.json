@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-02T13:54:22-03:00",
+ "actualizado": "2026-12-02T15:52:34-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 22.1,
+   "temp": 22.2,
    "estado": "Despejado",
-   "hora": "2026-12-02T13:45:00-03:00",
+   "hora": "2026-12-02T15:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 14.8,
@@ -18,7 +18,7 @@
    "nombre": "Gran Buenos Aires",
    "temp": 21.0,
    "estado": "Despejado",
-   "hora": "2026-12-02T13:45:00-03:00",
+   "hora": "2026-12-02T15:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 14.2,
