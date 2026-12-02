@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T10:50:45+00:00",
+ "actualizado": "2026-12-02T12:51:27+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -31,7 +31,7 @@
  ],
  "avisos_leidos": 89,
  "control": {
-  "vigentes": 87,
+  "vigentes": 74,
   "amba_cualquier_vigencia": 6,
   "eventos": [
    [
@@ -698,46 +698,6 @@
     "Viento",
     "amarilla",
     [
-     -37.7,
-     -66.0,
-     -35.8,
-     -63.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -35.9,
-     -65.1,
-     -35.0,
-     -63.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -39.3,
-     -64.5,
-     -37.7,
-     -63.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.2,
-     -65.2,
-     -32.3,
-     -63.1
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -36.8,
      -58.8,
      -35.3,
@@ -798,40 +758,20 @@
     "Viento",
     "amarilla",
     [
-     -35.0,
-     -65.1,
-     -33.8,
-     -62.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -41.0,
-     -63.0,
-     -39.6,
-     -62.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -39.9,
-     -62.9,
-     -38.4,
-     -60.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -34.7,
      -58.5,
      -34.2,
      -57.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -34.4,
+     -62.9,
+     -32.9,
+     -61.1
     ]
    ]
   ],
