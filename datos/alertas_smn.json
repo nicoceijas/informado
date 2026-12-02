@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T10:06:16+00:00",
+ "actualizado": "2026-12-02T10:50:45+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -24,27 +24,16 @@
   }
  ],
  "zonas_vistas": [
-  "MISIONES: GRAL MANUEL BELGRANO - IGUAZU.",
   "Pehuajo y alrededores",
   "Trenque Lauquen y alrededores",
   "Gral Pico y alrededores",
   "Buena Esperanza y alrededores"
  ],
- "avisos_leidos": 90,
+ "avisos_leidos": 89,
  "control": {
-  "vigentes": 88,
+  "vigentes": 87,
   "amba_cualquier_vigencia": 6,
   "eventos": [
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -26.0,
-     -54.6,
-     -25.5,
-     -53.8
-    ]
-   ],
    [
     "Tormentas",
     "naranja",
@@ -69,6 +58,16 @@
     "Viento",
     "amarilla",
     [
+     -38.9,
+     -60.6,
+     -38.2,
+     -58.2
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
      -35.4,
      -58.2,
      -34.4,
@@ -83,16 +82,6 @@
      -61.1,
      -24.0,
      -58.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -38.9,
-     -60.6,
-     -38.2,
-     -58.2
     ]
    ],
    [
@@ -149,10 +138,10 @@
     "Viento",
     "amarilla",
     [
-     -37.0,
-     -57.2,
-     -36.3,
-     -56.7
+     -37.5,
+     -57.4,
+     -36.8,
+     -56.8
     ]
    ],
    [
@@ -216,13 +205,13 @@
     ]
    ],
    [
-    "Tormentas",
+    "Viento",
     "amarilla",
     [
-     -28.2,
-     -55.9,
-     -26.7,
-     -53.9
+     -37.0,
+     -57.2,
+     -36.3,
+     -56.7
     ]
    ],
    [
@@ -246,23 +235,23 @@
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -37.5,
-     -57.4,
-     -36.8,
-     -56.8
+     -28.2,
+     -55.9,
+     -26.7,
+     -53.9
     ]
    ],
    [
     "Tormentas",
     "amarilla",
     [
-     -26.3,
-     -65.6,
-     -24.1,
-     -62.9
+     -27.8,
+     -56.1,
+     -26.6,
+     -54.7
     ]
    ],
    [
@@ -406,13 +395,13 @@
     ]
    ],
    [
-    "Lluvias",
+    "Tormentas",
     "amarilla",
     [
-     -55.1,
-     -68.6,
-     -54.5,
-     -65.1
+     -26.3,
+     -65.6,
+     -24.1,
+     -62.9
     ]
    ],
    [
@@ -466,13 +455,13 @@
     ]
    ],
    [
-    "Tormentas",
+    "Lluvias",
     "amarilla",
     [
-     -27.8,
-     -56.1,
-     -26.6,
-     -54.7
+     -55.1,
+     -68.6,
+     -54.5,
+     -65.1
     ]
    ],
    [
@@ -834,8 +823,18 @@
      -38.4,
      -60.5
     ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -34.7,
+     -58.5,
+     -34.2,
+     -57.9
+    ]
    ]
   ],
-  "enlaces_en_indice": 90
+  "enlaces_en_indice": 89
  }
 }
