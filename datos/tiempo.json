@@ -1,30 +1,27 @@
 {
- "actualizado": "2026-12-01T22:13:04-03:00",
+ "actualizado": "2026-12-01T23:50:16-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 22.4,
-   "estado": "Algo nublado",
-   "hora": "2026-12-01T21:00:00-03:00",
+   "temp": 21.4,
+   "estado": "Despejado",
+   "hora": "2026-12-01T23:00:00-03:00",
    "fuente": "SMN",
-   "url": "https://www.smn.gob.ar",
-   "min": 21.3,
-   "max": 26.9,
-   "fuente_minmax": "Open-Meteo"
+   "url": "https://www.smn.gob.ar"
   },
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 20.0,
-   "estado": "Algo nublado",
-   "hora": "2026-12-01T21:00:00-03:00",
+   "temp": 18.7,
+   "estado": "Parcialmente nublado",
+   "hora": "2026-12-01T23:00:00-03:00",
    "fuente": "SMN",
-   "url": "https://www.smn.gob.ar",
-   "min": 19.4,
-   "max": 26.7,
-   "fuente_minmax": "Open-Meteo"
+   "url": "https://www.smn.gob.ar"
   }
  ],
- "errores": []
+ "errores": [
+  "Open-Meteo caba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Open-Meteo gba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
