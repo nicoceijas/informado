@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-02T05:53:33-03:00",
+ "actualizado": "2026-12-02T06:54:54-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 18.8,
+   "temp": 17.8,
    "estado": "Cubierto",
-   "hora": "2026-12-02T05:00:00-03:00",
+   "hora": "2026-12-02T06:00:00-03:00",
    "fuente": "SMN",
    "url": "https://www.smn.gob.ar",
    "min": 14.8,
@@ -16,9 +16,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 17.5,
+   "temp": 16.0,
    "estado": "Cubierto",
-   "hora": "2026-12-02T05:00:00-03:00",
+   "hora": "2026-12-02T06:00:00-03:00",
    "fuente": "SMN",
    "url": "https://www.smn.gob.ar",
    "min": 13.5,
