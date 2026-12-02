@@ -28,7 +28,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from .historias import PARAMS_HISTORIAS, armar_historias, propuesta
 from .stopwords import CLAVES_GENERICAS, STOPWORDS
 from .fechas import estado_por_fecha, fechas_en
-from .texto import coincidencias, normalizar
+from .texto import coincidencias, normalizar, quitar
 
 RAIZ = Path(__file__).resolve().parent.parent
 NOTAS = RAIZ / "datos" / "notas"
@@ -225,6 +225,15 @@ MARCHA = ["marcha", "movilizacion", "manifestacion", "protesta"]
 LUGARES_MARCHA = ["congreso", "plaza de mayo", "obelisco", "puente pueyrredon", "9 de julio", "casa rosada"]
 NO_AFECTA = ["marcha atras", "puesta en marcha", "en marcha", "pone en marcha", "poner en marcha",
              "convenio colectivo", "convenios colectivos", "capacidad de movilizacion"]
+# «Corte» también es el tribunal, el de pelo o el de carne (2/12: una nota sobre YPF y Aerolíneas en la
+# Corte de los Estados Unidos entró como aviso de vuelos). Estas frases se borran antes de buscar «corte».
+OTRA_CORTE = ["la corte", "las cortes", "una corte", "corte suprema", "cortes supremas", "corte de apelaciones",
+              "corte de casacion", "corte de justicia", "corte federal", "corte interamericana", "corte internacional",
+              "corte penal", "corte de distrito", "corte de nueva york", "corte de los estados unidos",
+              "corte de estados unidos", "corte de ee uu", "corte de eeuu", "corte estadounidense",
+              "corte norteamericana", "corte bonaerense", "corte provincial", "corte electoral", "corte de cuentas",
+              "corte de pelo", "corte de carne", "cortes de carne", "punto de corte", "fecha de corte",
+              "corte y confeccion"]
 SIN_PARO = ["acuerdo salarial", "cerro un acuerdo", "hubo acuerdo", "acordo", "acordaron", "se levanto",
             "levantaron", "levanto el paro", "se diluyo", "suspendio el paro", "suspendieron el paro",
             "suspenden el paro", "desactivo", "desactivaron", "no habra paro", "conciliacion obligatoria",
@@ -233,6 +242,30 @@ SIGUE_PARO = ["sin acuerdo", "no hubo acuerdo", "fracaso", "fracaso la negociaci
 CLIMA = ["tormenta", "tormentas", "lluvia", "lluvias", "calor", "temperatura", "temperaturas", "alerta amarilla",
          "alerta naranja", "alerta roja", "vientos", "granizo", "clima", "tiempo"]
 DIAS_SEMANA = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
+
+
+def _sin_falsos(texto_normalizado):
+    for x in NO_AFECTA:
+        texto_normalizado = texto_normalizado.replace(x, " ")
+    return quitar(texto_normalizado, OTRA_CORTE)
+
+
+def afecta_transporte(n):
+    """Si la nota anuncia algo que afecta el tránsito o el transporte (decisión de Nico del 27/11)."""
+    txt_sin = _sin_falsos(normalizar(n["titulo"] + " " + n.get("bajada", "")))
+    servs = set(coincidencias(txt_sin, list(SERVICIOS)))
+    if servs and servs <= TRANSITO_LOCAL and n["tema"] != "ciudad" and not coincidencias(txt_sin, MARCAS_AMBA):
+        servs = set()
+    # Al menos una de las dos señales tiene que estar en el título (la bajada sola da falsos positivos).
+    tit = _sin_falsos(normalizar(n["titulo"]))
+    return bool(servs and coincidencias(txt_sin, AFECTA_TRANSITO) and (
+        coincidencias(tit, list(servs)) or coincidencias(tit, AFECTA_TRANSITO)))
+
+
+def es_marcha(n):
+    """Una marcha corta el tránsito si el título dice adónde va."""
+    tit = _sin_falsos(normalizar(n["titulo"]))
+    return bool(coincidencias(tit, MARCHA) and coincidencias(tit, LUGARES_MARCHA))
 
 
 def estado_aviso(notas, ahora, hoy):
@@ -282,20 +315,8 @@ def armar_tu_dia(todas, ahora, hoy, id_tema, temas_por_id=None):
         txt = normalizar(n["titulo"] + " " + n.get("bajada", ""))
         if coincidencias(normalizar(n["titulo"]), CLIMA):
             continue
-        txt_sin = txt
-        for x in NO_AFECTA:
-            txt_sin = txt_sin.replace(x, " ")
-        servs = set(coincidencias(txt_sin, list(SERVICIOS)))
-        if servs and servs <= TRANSITO_LOCAL and n["tema"] != "ciudad" and not coincidencias(txt_sin, MARCAS_AMBA):
-            servs = set()
-        # Al menos una de las dos señales tiene que estar en el título (la bajada sola da falsos positivos).
-        tit = normalizar(n["titulo"])
-        for x in NO_AFECTA:
-            tit = tit.replace(x, " ")
-        transporte = servs and coincidencias(txt_sin, AFECTA_TRANSITO) and (
-            coincidencias(tit, list(servs)) or coincidencias(tit, AFECTA_TRANSITO))
-        marcha = coincidencias(tit, MARCHA) and coincidencias(tit, LUGARES_MARCHA)
-        if not (transporte or marcha):
+        marcha = es_marcha(n)
+        if not (afecta_transporte(n) or marcha):
             continue
         if n["tema"] in ("internacionales", "otros") and not coincidencias(txt, ["amba", "caba", "conurbano", "subte", "colectivos", "trenes"]):
             continue

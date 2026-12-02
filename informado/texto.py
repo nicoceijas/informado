@@ -42,3 +42,10 @@ def coincidencias(texto_normalizado: str, palabras) -> list:
     if not palabras:
         return []
     return _patron(tuple(palabras)).findall(texto_normalizado)
+
+
+def quitar(texto_normalizado: str, palabras) -> str:
+    """El texto sin esas palabras o frases (solo completas), para que no cuenten en una búsqueda."""
+    if not palabras:
+        return texto_normalizado
+    return _patron(tuple(palabras)).sub(" ", texto_normalizado)

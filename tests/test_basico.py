@@ -381,3 +381,14 @@ def test_tiempo_lectura_y_respaldo():
     assert t.elegir(zona, fuentes(viejo, smn), [], None, ahora)["fuente"] == "SMN"
     assert t.elegir(zona, fuentes(None, None), [], om, ahora) == om
     assert t.elegir(zona, fuentes(None, None), [], om, datetime.fromisoformat("2026-12-01T18:00:00-03:00")) is None
+
+
+def test_corte_judicial_no_es_aviso():
+    # 2/12: «Corte» como tribunal entró en «Antes de salir» como aviso de vuelos.
+    from informado.agrupar import afecta_transporte
+    nota = lambda t, tema="economia": {"titulo": t, "bajada": "", "tema": tema}
+    assert not afecta_transporte(nota("YPF y Aerolíneas Argentinas: La Argentina enfrenta dos definiciones clave "
+                                      "por sus expropiaciones en la Corte de los Estados Unidos"))
+    assert not afecta_transporte(nota("Aerolíneas Argentinas: la Corte Suprema revisa el caso"))
+    assert afecta_transporte(nota("Corte total en la Panamericana por obras este sábado", "ciudad"))
+    assert afecta_transporte(nota("Habrá corte de calles y desvíos de colectivos en Palermo", "ciudad"))

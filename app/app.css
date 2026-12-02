@@ -69,7 +69,7 @@ h3::after{content:"";flex:1;height:2px;background:var(--tinta)}
 .tiempo .temp strong{font-size:28px;font-weight:800;margin-right:10px}
 .tiempo .fuente{color:var(--mute);font-size:13px}
 .cajaav{margin-top:14px;border:2px solid var(--tinta);background:var(--sup)}
-.cajaav>a{display:flex;gap:12px;align-items:center;padding:14px;text-decoration:none;color:#fff;background:var(--morado)}
+.cajaav>a,.av-fila>a{display:flex;gap:12px;align-items:center;padding:14px;text-decoration:none;color:#fff;background:var(--morado)}
 .cajaav .tx{flex:1;min-width:0}
 .cajaav .tx b{display:block;font:900 18px Montserrat;text-transform:uppercase;letter-spacing:.02em}
 .cajaav .tx>span{display:block;font-size:14.5px;line-height:1.35;margin-top:2px}
@@ -79,6 +79,9 @@ h3::after{content:"";flex:1;height:2px;background:var(--tinta)}
 .contador{display:inline-flex;align-items:baseline;gap:5px;background:var(--amar);color:#141014;font:700 14px Montserrat;padding:5px 10px;border:2px solid #141014;flex:none;white-space:nowrap}
 .contador b{font:900 19px/1 Montserrat}
 .cajaav .flecha{color:#fff;padding:0}
+.av-fila{position:relative}
+.flag.clara{color:#fff;position:absolute;top:2px;right:2px}
+.av .tipo .flag{margin:-10px -10px -10px auto}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--tinta)}
 .nums a{padding:10px 12px;text-decoration:none;min-width:0}
 .nums a+a{border-left:1px solid var(--tinta)}

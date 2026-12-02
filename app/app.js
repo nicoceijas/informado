@@ -149,9 +149,10 @@ const avisosCerca = () => avisos().filter(p => CERCA[p.estado]);
 const avisosLejos = () => avisos().filter(p => !CERCA[p.estado]);
 const estCls = e => e === 'Sin paro' ? 'ok' : CERCA[e] ? 'urg' : 'prox';
 const tituloAviso = p => p.notas[0] ? p.notas[0].titulo : p.quien;
+const banderaAviso = (p, cls = 'flag') => p.notas[0] ? `<button class="${cls}" data-reportar-aviso="${esc(p.notas[0].id)}" aria-label="Reportar un error con este aviso">${ICONO.bandera}</button>` : '';
 function avisoHTML(p) {
   const vistos = new Set(), ns = p.notas.filter(n => !vistos.has(n.diario) && vistos.add(n.diario));
-  return `<div class="av"><span class="tipo"><span class="est ${estCls(p.estado)}">${esc(p.estado)}</span><span class="est">${esc(p.quien)}</span></span><p>${esc(tituloAviso(p))}</p>
+  return `<div class="av"><span class="tipo"><span class="est ${estCls(p.estado)}">${esc(p.estado)}</span><span class="est">${esc(p.quien)}</span>${banderaAviso(p)}</span><p>${esc(tituloAviso(p))}</p>
     <span class="links">${ns.map(n => `<a class="link" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(nombreDiario(n.diario))} ↗</a>`).join('')}${p.tema_id && DE_TEMA[p.tema_id] ? `<a href="#tema/${DE_TEMA[p.tema_id].id}" style="font-weight:700;text-decoration:none">Ver el tema ›</a>` : ''}</span></div>`;
 }
 // Alerta oficial del SMN para el AMBA (27/11). Si el SMN no respondió, se usa la señal de los diarios.
@@ -202,8 +203,8 @@ function indicadores() {
 const numsHTML = () => { const l = indicadores(); return l.length ? `<div class="nums">${l.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${esc(x.v)}</b><small class="${x.viejo ? 'viejo' : ''}">${esc(x.f)} ↗</small></a>`).join('')}</div>` : ''; };
 function cajaAntes() {
   const c = avisosCerca(), urg = c.filter(p => p.estado !== 'Sin paro'), p0 = urg[0] || c[0];
-  return `<section class="cajaav"><a href="#antes"><span class="tx"><b>Antes de salir</b><span>${p0 ? `<span class="tag${p0.estado === 'Sin paro' ? ' ok' : ''}">${esc(p0.estado)}</span>${esc(tituloAviso(p0))}` : 'No hay cortes ni problemas en el transporte anunciados para hoy y mañana.'}</span></span>
-    <span class="contador"><b>${c.length}</b>${c.length === 1 ? 'aviso' : 'avisos'}</span>${flecha()}</a>${numsHTML()}</section>`;
+  return `<section class="cajaav"><div class="av-fila"><a href="#antes"><span class="tx"><b>Antes de salir</b><span>${p0 ? `<span class="tag${p0.estado === 'Sin paro' ? ' ok' : ''}">${esc(p0.estado)}</span>${esc(tituloAviso(p0))}` : 'No hay cortes ni problemas en el transporte anunciados para hoy y mañana.'}</span></span>
+    <span class="contador"><b>${c.length}</b>${c.length === 1 ? 'aviso' : 'avisos'}</span>${flecha()}</a>${p0 ? banderaAviso(p0, 'flag clara') : ''}</div>${numsHTML()}</section>`;
 }
 function regla24() {
   const ahora = horaCorta(new Date().toISOString()), pct = (+ahora.slice(0, 2) * 60 + +ahora.slice(3, 5)) / 1440 * 100;
@@ -410,6 +411,7 @@ const TIPOS = {
   nota: ['No pertenece a este tema', 'Está en la sección equivocada', 'Es una nota de servicio (clima, dólar, horarios…)', 'Está repetida', 'Otro'],
   tema: ['El nombre está mal', 'Mezcla asuntos distintos', 'Debería unirse con otro tema', 'No es un tema (servicio o poca importancia)', 'Está en la sección equivocada', 'Otro'],
   titulo: ['El nombre está mal', 'Toma una reacción y no el hecho', 'Está cortado o no se entiende', 'Otro'],
+  aviso: ['No afecta el tránsito ni el transporte', 'El día o el estado están mal', 'Está repetido', 'Otro'],
 };
 const esNico = () => leer('modo_nico', false) === true;
 const pendientes = () => leer('reportes_pendientes', []);   // reportes hechos en este celular, sin enviar
@@ -417,7 +419,7 @@ const recibidos = () => leer('reportes_recibidos', []);     // solo en el celula
 const miNombre = () => leer('mi_nombre', '');
 const nuevoId = () => 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 const plural = (n, s, p) => `${n} ${n === 1 ? s : p}`;
-let reporte = null;   // lo que se está reportando: {sobre, h, n, g}
+let reporte = null;   // lo que se está reportando: {sobre, h, n, g, p}
 let envio = null;     // lo que se está enviando: {paquete, ids}
 
 function abrirHoja(html, etiqueta) {
@@ -431,16 +433,20 @@ function cerrarHoja() { const v = document.getElementById('velo-reporte'); if (v
 
 function abrirReporte(sobre, id) {
   const idVista = location.hash.split('/')[1];
-  const g = guardadas().temas[idVista];
-  const n = sobre === 'nota' ? (NOTA[id] || ((g && g.notas) || []).find(x => x.id === id) || null) : null;
-  const h = sobre === 'nota' ? (H[idVista] || DE_TEMA[TEMA_DE_NOTA[id]] || null) : (H[id] || DE_TEMA[id] || null);
-  if (sobre !== 'nota' && !h) return;
-  reporte = {sobre, h, n, g: h ? null : g};
+  // Aviso de «Antes de salir» o «Lo que viene» (2/12): se identifica por su nota más nueva.
+  const p = sobre === 'aviso' ? avisos().find(x => x.notas[0] && x.notas[0].id === id) : null;
+  if (sobre === 'aviso' && !p) return;
+  const g = p ? null : guardadas().temas[idVista];
+  const n = p ? p.notas[0] : sobre === 'nota' ? (NOTA[id] || ((g && g.notas) || []).find(x => x.id === id) || null) : null;
+  const h = p ? (p.tema_id && DE_TEMA[p.tema_id]) || null : sobre === 'nota' ? (H[idVista] || DE_TEMA[TEMA_DE_NOTA[id]] || null) : (H[id] || DE_TEMA[id] || null);
+  if (sobre !== 'nota' && sobre !== 'aviso' && !h) return;
+  reporte = {sobre, h, n, g: h ? null : g, p};
   const titulo = h ? nombre(h) : (g ? g.titulo : '');
-  const sobreTxt = sobre === 'nota' ? `${nombreDiario(n.diario)}: ${n.titulo}`
+  const sobreTxt = sobre === 'aviso' ? `${p.estado} · ${p.quien} · ${nombreDiario(n.diario)}: ${n.titulo}`
+    : sobre === 'nota' ? `${nombreDiario(n.diario)}: ${n.titulo}`
     : sobre === 'titulo' ? `«${titulo}»${titulo !== h.titulo ? ` · el automático es «${h.titulo}»` : ''}` : titulo;
   const nico = esNico();
-  abrirHoja(`<h3>${{nota: 'Error con esta nota', tema: 'Error con este tema', titulo: 'Error con el nombre del tema'}[sobre]}</h3>
+  abrirHoja(`<h3>${{nota: 'Error con esta nota', tema: 'Error con este tema', titulo: 'Error con el nombre del tema', aviso: 'Error con este aviso'}[sobre]}</h3>
     <p class="sobre">${esc(sobreTxt)}</p>
     ${TIPOS[sobre].map((t, i) => `<label><input type="radio" name="tipo-error" value="${esc(t)}"${i === 0 ? ' checked' : ''}>${esc(t)}</label>`).join('')}
     <textarea id="comentario-error" placeholder="${sobre === 'titulo' ? 'Comentario (opcional): ¿cómo debería llamarse?' : 'Comentario (opcional): qué está mal y cómo debería ser'}"></textarea>
@@ -449,8 +455,9 @@ function abrirReporte(sobre, id) {
     <div class="botones"><button class="btn" data-cerrar-hoja>Cancelar</button><button class="btn prim" data-guardar-reporte>${nico ? 'Enviar a GitHub' : 'Guardar reporte'}</button></div>`, 'Reportar un error');
 }
 function armarDatos(tipo, comentario) {
-  const {sobre, h, n, g} = reporte;
+  const {sobre, h, n, g, p} = reporte;
   return {id: nuevoId(), sobre, tipo, comentario,
+    aviso_estado: p ? p.estado : null, aviso_quien: p ? p.quien : null, aviso_fecha: p ? p.fecha : null,
     historia_id: h ? h.id : (g ? g.id : null), historia_titulo: h ? nombre(h) : (g ? g.titulo : null), rotulo_automatico: h ? h.titulo : null,
     temas: h ? h.temas : (g ? g.temas || [] : []), puesto: h ? h.puesto : null,
     seccion: h ? h.seccion : (g ? g.seccion : null), seccion_nombre: h ? h.seccion_nombre : (g ? g.seccion_nombre : null),
@@ -474,7 +481,8 @@ function guardarReporte() {
 // Abre el issue ya escrito. Si el reporte es de otra persona, lleva la etiqueta «de-otros» y su nombre.
 function abrirIssue(d) {
   const de = d.reportado_por || null;
-  const lineaSobre = d.sobre === 'nota' ? `Nota: ${nombreDiario(d.diario)} · ${d.nota_titulo}\n${d.nota_url}`
+  const lineaSobre = d.sobre === 'aviso' ? `Aviso de «Antes de salir»: ${d.aviso_estado} · ${d.aviso_quien}\nNota: ${nombreDiario(d.diario)} · ${d.nota_titulo}\n${d.nota_url}`
+    : d.sobre === 'nota' ? `Nota: ${nombreDiario(d.diario)} · ${d.nota_titulo}\n${d.nota_url}`
     : d.sobre === 'titulo' ? `Nombre automático: «${d.rotulo_automatico}»${d.historia_titulo !== d.rotulo_automatico ? ` (en el celular figuraba «${d.historia_titulo}»)` : ''}` : '';
   const json = JSON.stringify(d, null, 1).replace(/`/g, '\\u0060');
   const cuerpo = [`**${d.tipo}**`, '', de ? `Reportado por: ${de} (lo revisó y lo subió Nico)` : '', lineaSobre,
@@ -542,7 +550,8 @@ function terminarEnvio() {
 
 /* --- cargar los reportes recibidos (celular de Nico) --- */
 const CAMPOS = ['id', 'sobre', 'tipo', 'comentario', 'historia_id', 'historia_titulo', 'rotulo_automatico', 'temas', 'puesto', 'seccion', 'seccion_nombre',
-  'nota_id', 'nota_titulo', 'nota_url', 'diario', 'datos_generados', 'semana', 'enviado', 'reportado_por'];
+  'nota_id', 'nota_titulo', 'nota_url', 'diario', 'datos_generados', 'semana', 'enviado', 'reportado_por',
+  'aviso_estado', 'aviso_quien', 'aviso_fecha'];
 function leerPaquete(texto) {
   const i = texto.indexOf('{'), j = texto.lastIndexOf('}');
   if (i < 0 || j < i) throw new Error('No encontré reportes en ese texto.');
@@ -579,7 +588,8 @@ function cargarPaquete(texto) {
   render(); actualizarPildora();
 }
 function sobreReporte(r) {
-  return r.sobre === 'nota' ? `${nombreDiario(r.diario)}: ${r.nota_titulo || ''}` : r.sobre === 'titulo' ? `Nombre: «${r.rotulo_automatico || r.historia_titulo || ''}»` : `Tema: ${r.historia_titulo || ''}`;
+  return r.sobre === 'aviso' ? `Aviso (${r.aviso_estado || ''} · ${r.aviso_quien || ''}): ${nombreDiario(r.diario)}: ${r.nota_titulo || ''}`
+    : r.sobre === 'nota' ? `${nombreDiario(r.diario)}: ${r.nota_titulo || ''}` : r.sobre === 'titulo' ? `Nombre: «${r.rotulo_automatico || r.historia_titulo || ''}»` : `Tema: ${r.historia_titulo || ''}`;
 }
 const fechaHora = iso => iso ? new Date(iso).toLocaleString('es-AR', {day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: TZ}) : '';
 function tarjetaReporte(r, acciones) {
@@ -750,6 +760,7 @@ app.addEventListener('click', e => {
     return;
   }
   if ('separar' in ds) { const h = H[location.hash.split('/')[1]]; guardar('uniones', uniones().filter(([a, b]) => !h.temas.includes(a) && !h.temas.includes(b))); toast('Unión deshecha'); prepararHistorias(); location.hash = '#tema/' + DE_TEMA[h.temas[0]].id; render(); return; }
+  if (ds.reportarAviso) { e.preventDefault(); abrirReporte('aviso', ds.reportarAviso); return; }
   if (ds.reportarNota) { abrirReporte('nota', ds.reportarNota); return; }
   if (ds.reportarTema) { abrirReporte('tema', ds.reportarTema); return; }
   if (ds.reportarTitulo) { e.preventDefault(); abrirReporte('titulo', ds.reportarTitulo); return; }
