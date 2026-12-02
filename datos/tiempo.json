@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T07:04:05-03:00",
+ "actualizado": "2026-12-02T07:06:20-03:00",
  "zonas": [
   {
    "id": "caba",
@@ -21,13 +21,10 @@
    "hora": "2026-12-02T07:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 13.5,
-   "max": 21.5,
-   "fuente_minmax": "Open-Meteo"
+   "min": 14.2,
+   "max": 24.4,
+   "fuente_minmax": "SMN"
   }
  ],
- "errores": [],
- "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n    219 |   7         0.0 \r\n  03/DIC/2026 09Hs.        11.8       186 |   8         0.0 \r\n  03/DIC/2026 12Hs.        12.1       187 |   7         0.0 \r\n  03/DIC/2026 15Hs.        12.2       191 |  10         0.0 \r\n  03/DIC/2026 18Hs.        13.1       205 |   3         0.0 \r\n  03/DIC/2026 21Hs.        13.1       212 |   5         0.0 \r\n  04/DIC/2026 00Hs.        13.0       195 |   6         0.0 \r\n  04/DIC/2026 03Hs.        12.6       203 |   7         0.0 \r\n  04/DIC/2026 06Hs.        12.1       179 |   2         0.0 \r\n  04/DIC/2026 09Hs.        14.4       225 |   5         0.0 \r\n  04/DIC/2026 12Hs.        18.2       216 |   9         0.0 \r\n  04/DIC/2026 15Hs.        19.8       179 |  10         0.0 \r\n  04/DIC/2026 18Hs.        19.8       107 |   9         0.0 \r\n  04/DIC/2026 21Hs.        18.4        92 |  10         0.0 \r\n  05/DIC/2026 00Hs.        16.7        98 |   5         0.0 \r\n  05/DIC/2026 03Hs.        15.0       194 |   7         0.0 \r\n  05/DIC/2026 06Hs.        13.4       207 |   4         0.0 \r\n  05/DIC/2026 09Hs.        16.2       207 |   4         0.0 \r\n  05/DIC/2026 12Hs.        21.0       212 |  10         0.0 \r\n  05/DIC/2026 15Hs.        24.9       201 |  18         "
- }
+ "errores": []
 }
