@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-02T03:51:16-03:00",
+ "actualizado": "2026-12-02T05:53:33-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 21.2,
-   "estado": "Despejado",
-   "hora": "2026-12-02T03:00:00-03:00",
+   "temp": 18.8,
+   "estado": "Cubierto",
+   "hora": "2026-12-02T05:00:00-03:00",
    "fuente": "SMN",
    "url": "https://www.smn.gob.ar",
-   "min": 16.2,
-   "max": 23.1,
-   "fuente_minmax": "Open-Meteo"
+   "min": 14.8,
+   "max": 24.6,
+   "fuente_minmax": "SMN"
   },
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 17.8,
+   "temp": 17.5,
    "estado": "Cubierto",
-   "hora": "2026-12-02T03:00:00-03:00",
+   "hora": "2026-12-02T05:00:00-03:00",
    "fuente": "SMN",
    "url": "https://www.smn.gob.ar",
-   "min": 14.4,
-   "max": 22.2,
+   "min": 13.5,
+   "max": 21.5,
    "fuente_minmax": "Open-Meteo"
   }
  ],
  "errores": [],
  "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  02/DIC/2026 00Hs.        16.5       218 |   6         0.0 \r\n  02/DIC/2026 03Hs.        15.9       218 |  11         0.0 \r\n  02/DIC/2026 06Hs.        16.3       187 |  21         0.0 \r\n  02/DIC/2026 09Hs.        16.6       180 |  24         0.0 \r\n  02/DIC/2026 12Hs.        20.5       151 |  17         0.0 \r\n  02/DIC/2026 15Hs.        23.0       128 |  18         0.0 \r\n  02/DIC/2026 18Hs.        21.5        98 |  18         0.0 \r\n  02/DIC/2026 21Hs.        17.0        91 |  18         0.0 \r\n  03/DIC/2026 00H"
+  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n    219 |   7         0.0 \r\n  03/DIC/2026 09Hs.        11.8       186 |   8         0.0 \r\n  03/DIC/2026 12Hs.        12.1       187 |   7         0.0 \r\n  03/DIC/2026 15Hs.        12.2       191 |  10         0.0 \r\n  03/DIC/2026 18Hs.        13.1       205 |   3         0.0 \r\n  03/DIC/2026 21Hs.        13.1       212 |   5         0.0 \r\n  04/DIC/2026 00Hs.        13.0       195 |   6         0.0 \r\n  04/DIC/2026 03Hs.        12.6       203 |   7         0.0 \r\n  04/DIC/2026 06Hs.        12.1       179 |   2         0.0 \r\n  04/DIC/2026 09Hs.        14.4       225 |   5         0.0 \r\n  04/DIC/2026 12Hs.        18.2       216 |   9         0.0 \r\n  04/DIC/2026 15Hs.        19.8       179 |  10         0.0 \r\n  04/DIC/2026 18Hs.        19.8       107 |   9         0.0 \r\n  04/DIC/2026 21Hs.        18.4        92 |  10         0.0 \r\n  05/DIC/2026 00Hs.        16.7        98 |   5         0.0 \r\n  05/DIC/2026 03Hs.        15.0       194 |   7         0.0 \r\n  05/DIC/2026 06Hs.        13.4       207 |   4         0.0 \r\n  05/DIC/2026 09Hs.        16.2       207 |   4         0.0 \r\n  05/DIC/2026 12Hs.        21.0       212 |  10         0.0 \r\n  05/DIC/2026 15Hs.        24.9       201 |  18         "
  }
 }
