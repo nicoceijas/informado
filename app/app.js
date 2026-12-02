@@ -169,14 +169,12 @@ setInterval(() => {
   zonaTiempo++;
   el.innerHTML = tiempoInterior();
 }, 8000);
+// La caja roja es solo para alertas oficiales del SMN (decisión de Nico del 2/12). Las notas de los diarios van siempre en «Clima».
 function climaHTML() {
-  const smn = alertaSMN(), c = D.tu_dia && D.tu_dia.clima;
+  const c = D.tu_dia && D.tu_dia.clima;
   if (!c || !c.notas.length) return '';
-  const alertaDiarios = c.alerta_amba && !(SMN && SMN.ok);
-  const n = c.notas[0], leer = `<a href="${esc(n.url)}" target="_blank" rel="noopener"${alertaDiarios ? '' : ' class="link"'}>Leer en ${esc(nombreDiario(n.diario))} ↗</a>`;
-  if (smn) return `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
-  return alertaDiarios ? `<div class="alerta">${ICONO.viento}<div><b>Alerta en el AMBA</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`
-    : `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
+  const n = c.notas[0], leer = `<a class="link" href="${esc(n.url)}" target="_blank" rel="noopener">Leer en ${esc(nombreDiario(n.diario))} ↗</a>`;
+  return `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
 }
 const pesos = v => '$ ' + Number(v).toLocaleString('es-AR', {minimumFractionDigits: 0, maximumFractionDigits: 2});
 const fechaCorta = iso => iso ? `${+iso.slice(8, 10)}/${+iso.slice(5, 7)}` : '';

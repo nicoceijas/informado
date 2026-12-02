@@ -143,6 +143,8 @@ Aprobado por Nico el 1/12 («Dale. Respetá el estilo»). Caja «El tiempo» (Ci
 - **Falta:** subirlo (esperando el visto bueno de Nico), y en la primera corrida revisar `datos/tiempo.json`: `errores` y `muestra`. La lectura de `tiepre` y `pron5d` del SMN se escribió **sin ver los archivos reales**; si no se entienden, entra Open-Meteo y queda la muestra para corregirla.
 - *2/12, revisión diaria:* el commit está en `main` (subido el 1/12 a las 22:08, hora argentina) y corre en cada recolección. `datos/tiempo.json` de las últimas 5 corridas: la temperatura actual sale del SMN (`tiepre`) en las dos zonas, sin errores salvo un vencimiento de Open-Meteo a las 23:50 del 1/12. La mínima y la máxima del SMN (`pron5d`) aparecieron una sola vez, para la Ciudad a las 05:53; Gran Buenos Aires siempre usa Open-Meteo. Puede ser normal de noche (el código exige que el pronóstico cubra la mañana y la tarde del día), o que el nombre de la estación de Ezeiza no coincida en `pron5d`. *Para mirar en la próxima revisión* (corridas de la tarde) antes de tocar nada.
 
+- **2/12, caja roja solo del SMN** (pedido de Nico): sin el SMN, las notas de los diarios ya no pintan «Alerta en el AMBA» (el 1/12 salía con una nota de Misiones porque otra nota del día mencionaba el AMBA). El campo `alerta_amba` del agrupador queda sin uso en la app.
+
 ## Para retomar
 
 La revisión diaria trae estos temas el día indicado. No se implementan sin una conversación con Nico.
