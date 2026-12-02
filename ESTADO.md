@@ -145,6 +145,10 @@ Aprobado por Nico el 1/12 («Dale. Respetá el estilo»). Caja «El tiempo» (Ci
 
 - **2/12, caja roja solo del SMN** (pedido de Nico): sin el SMN, las notas de los diarios ya no pintan «Alerta en el AMBA» (el 1/12 salía con una nota de Misiones porque otra nota del día mencionaba el AMBA). El campo `alerta_amba` del agrupador queda sin uso en la app.
 
+- **2/12, el tiempo cada 10 minutos** (aprobado por Nico: «Sí a todo»). Reloj aparte, `.github/workflows/tiempo.yml`: mide, guarda `tiempo.json` en la rama `tiempo` (un solo commit, se reemplaza) y lanza la próxima vuelta a los 10 minutos. La app lo lee de `raw.githubusercontent.com/.../tiempo/tiempo.json`, se queda con el más nuevo entre ese y la copia de la página, y lo vuelve a pedir cada 5 minutos y al volver a la app. El resto sigue cada 2 horas; `recolectar.yml` también mide el tiempo, como respaldo.
+  - **Fuentes:** Open-Meteo primero (datos cada 15 min), después el archivo horario del SMN y el último dato. El servicio en vivo de la web del SMN pide una clave que se toma de su portada: se descartó porque no es un acceso autorizado.
+  - **Entorno «tiempo»:** se crea solo en la primera vuelta. Si Nico le pone espera de 10 minutos (Settings → Environments → tiempo → Wait timer), la espera no ocupa máquina; si no, se espera con `sleep`.
+
 ## Para retomar
 
 La revisión diaria trae estos temas el día indicado. No se implementan sin una conversación con Nico.

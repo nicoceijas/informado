@@ -371,7 +371,12 @@ def test_tiempo_lectura_y_respaldo():
     assert t.leer_pron5d(pr.replace(" 03Hs", " 12Hs").replace(" 09Hs", " 18Hs"), "buenos aires", date(2026, 12, 1)) is None
     om = {"temp": 24.0, "estado": "Nublado", "hora": "2026-12-01T14:15:00-03:00", "min": 16.0, "max": 28.0}
     ahora, zona = datetime.fromisoformat("2026-12-01T14:30:00-03:00"), t.ZONAS[0]
-    assert t.elegir(zona, smn, None, om, None, ahora)["fuente_minmax"] == "Open-Meteo"
-    assert t.elegir(zona, None, None, om, None, ahora)["fuente"] == "Open-Meteo"
-    assert t.elegir(zona, None, None, None, om, ahora) == om
-    assert t.elegir(zona, None, None, None, om, datetime.fromisoformat("2026-12-01T18:00:00-03:00")) is None
+    fuentes = lambda o, s: [("openmeteo", o), ("smn_horario", s)]
+    d = t.elegir(zona, fuentes(om, smn), [("SMN", None), ("Open-Meteo", om)], None, ahora)
+    assert d["fuente"] == "Open-Meteo" and d["temp"] == 24.0 and d["fuente_minmax"] == "Open-Meteo"
+    d = t.elegir(zona, fuentes(None, smn), [("SMN", {"min": 17.0, "max": 27.5}), ("Open-Meteo", None)], None, ahora)
+    assert d["fuente"] == "SMN" and d["max"] == 27.5
+    viejo = {**om, "hora": "2026-12-01T13:30:00-03:00"}   # Open-Meteo de hace 1 h: pasa al SMN horario
+    assert t.elegir(zona, fuentes(viejo, smn), [], None, ahora)["fuente"] == "SMN"
+    assert t.elegir(zona, fuentes(None, None), [], om, ahora) == om
+    assert t.elegir(zona, fuentes(None, None), [], om, datetime.fromisoformat("2026-12-01T18:00:00-03:00")) is None

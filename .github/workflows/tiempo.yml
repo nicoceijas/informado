@@ -1,0 +1,73 @@
+name: El tiempo (cada 10 minutos)
+
+# Solo el tiempo (aprobado por Nico el 2/12). El resto de la app sigue cada 2 horas (reloj.yml).
+#   1. «medir» corre informado/tiempo.py y guarda tiempo.json en la rama «tiempo», siempre con un
+#      solo commit (se reemplaza), para no llenar el historial de main. La app lo lee desde ahí.
+#   2. «esperar» completa los 10 minutos desde que empezó la vuelta y lanza la próxima.
+#      Si el entorno «tiempo» tiene una espera (Settings → Environments → tiempo → Wait timer: 10),
+#      la espera no ocupa ninguna máquina; si no, se espera con «sleep» (gratis: el repositorio es público).
+# El horario programado es solo un respaldo para reiniciar la cadena si alguna vez se corta.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/tiempo.yml"
+  schedule:
+    - cron: "3 * * * *"   # respaldo: reinicia la cadena si se cortó
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+# Una sola cadena a la vez: una vuelta nueva queda en espera y reemplaza a la que esperaba antes.
+concurrency:
+  group: tiempo
+  cancel-in-progress: false
+
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Traer el último dato guardado
+        run: |
+          git fetch -q --depth=1 origin tiempo && git show FETCH_HEAD:tiempo.json > datos/tiempo.json || echo "sin dato previo"
+      - name: Medir
+        run: python -m informado.tiempo
+      - name: Guardar en la rama «tiempo»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/rama && cp datos/tiempo.json /tmp/rama/ && cd /tmp/rama
+          git init -q -b tiempo
+          git add tiempo.json
+          git -c user.name=informado-bot -c user.email=informado-bot@users.noreply.github.com commit -q -m "El tiempo $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" tiempo
+
+  esperar:
+    needs: medir
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: tiempo
+    steps:
+      - name: Completar 10 minutos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          inicio=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
+          resto=$(( 600 - ( $(date -u +%s) - $(date -u -d "$inicio" +%s) ) ))
+          echo "Faltan $resto segundos para los 10 minutos."
+          if [ "$resto" -gt 0 ]; then sleep "$resto"; fi
+      - name: Lanzar la próxima vuelta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run tiempo.yml --repo "$GITHUB_REPOSITORY" --ref main

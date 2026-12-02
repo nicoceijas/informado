@@ -19,6 +19,18 @@ let IND = null;          // indicadores (dólar, riesgo país, inflación)
 let SMN = null;          // alertas oficiales del SMN para el AMBA
 let TIEMPO = null;       // temperatura de la Ciudad y el Gran Buenos Aires
 let zonaTiempo = 0;      // zona que se está mostrando (rotan)
+// El tiempo se mide cada 10 minutos y se guarda en la rama «tiempo» (2/12). La copia de la página (cada 2 h) es el respaldo.
+const TIEMPO_VIVO = 'https://raw.githubusercontent.com/' + REPO + '/tiempo/tiempo.json';
+async function cargarTiempo() {
+  const pedir = u => fetch(u, {cache: 'no-store'}).then(x => x.ok ? x.json() : null).catch(() => null);
+  const [vivo, pagina] = await Promise.all([pedir(TIEMPO_VIVO + '?t=' + Date.now()), pedir('datos/tiempo.json')]);
+  const nuevo = [vivo, pagina, TIEMPO].filter(x => x && x.actualizado).sort((x, y) => new Date(y.actualizado) - new Date(x.actualizado))[0];
+  if (nuevo) TIEMPO = nuevo;
+  const el = document.getElementById('tiempo');
+  if (el && !el.contains(document.activeElement)) el.innerHTML = tiempoInterior();
+}
+setInterval(cargarTiempo, 5 * 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && D) cargarTiempo(); });
 const ui = {filtro: null, filtroHoy: null, vistaTema: 'historia', afuera: false, renombrando: false, uniendo: false};
 const app = document.getElementById('app');
 
@@ -799,7 +811,7 @@ async function iniciar() {
     D = await r.json();
     IND = await fetch('datos/indicadores.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
     SMN = await fetch('datos/alertas_smn.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
-    TIEMPO = await fetch('datos/tiempo.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
+    await cargarTiempo();
     prepararHistorias();
     render();
   } catch (e) {

@@ -1,10 +1,12 @@
 """El tiempo en la Ciudad y el Gran Buenos Aires (decisión de Nico del 1/12).
 
-Orden de respaldo, por zona:
-  1. SMN, datos abiertos: tiempo presente (tiepre) y pronóstico a 5 días (pron5d).
-  2. Open-Meteo (sin clave, uso no comercial, CC BY 4.0).
+Orden de respaldo, por zona (2/12: corre cada 10 minutos en tiempo.yml y se guarda en la rama «tiempo»):
+  1. Open-Meteo (sin clave, uso no comercial, CC BY 4.0), con datos cada 15 minutos.
+  2. SMN, datos abiertos: tiempo presente (tiepre), que se actualiza cada hora.
   3. El último dato bueno, si tiene menos de 3 horas.
   4. Nada: la app muestra un mensaje fijo con el enlace al SMN.
+El servicio en vivo de la web del SMN pide una clave que se toma de su portada: no se usa.
+Mínima y máxima: pronóstico a 5 días del SMN (pron5d) o, si no, Open-Meteo.
 El Gran Buenos Aires se representa con Ezeiza.
 
 Salida: datos/tiempo.json. Uso: python -m informado.tiempo
@@ -26,6 +28,8 @@ ART = timezone(timedelta(hours=-3))
 VIGENCIA = timedelta(hours=3)
 SMN = "https://ssl.smn.gob.ar/dpd/zipopendata.php?dato="
 SMN_PAGINA = "https://www.smn.gob.ar"
+# Un dato más viejo que esto no se usa y se pasa a la fuente siguiente.
+FRESCURA = {"openmeteo": timedelta(minutes=45), "smn_horario": timedelta(minutes=90)}
 OM_PAGINA = "https://open-meteo.com/"
 OM = ("https://api.open-meteo.com/v1/forecast?latitude={}&longitude={}&current=temperature_2m,weather_code"
       "&daily=temperature_2m_max,temperature_2m_min&forecast_days=1&timezone=America%2FArgentina%2FBuenos_Aires")
@@ -116,21 +120,26 @@ def leer_openmeteo(d):
             "min": dia["temperature_2m_min"][0], "max": dia["temperature_2m_max"][0]}
 
 
-def vigente(dato, ahora):
-    return bool(dato) and ahora - datetime.fromisoformat(dato["hora"]) < VIGENCIA
+def vigente(dato, ahora, limite=VIGENCIA):
+    return bool(dato) and ahora - datetime.fromisoformat(dato["hora"]) < limite
 
 
-def elegir(zona, smn, minmax, om, anterior, ahora):
-    """Aplica el orden de respaldo. Devuelve el dato de la zona o None."""
-    base = {"id": zona["id"], "nombre": zona["nombre"]}
-    if vigente(smn, ahora):
-        extra, fuente_mm = (minmax, "SMN") if minmax else (om, "Open-Meteo")
-        d = {**base, **smn, "fuente": "SMN", "url": SMN_PAGINA}
-        if extra:
-            d.update(min=extra["min"], max=extra["max"], fuente_minmax=fuente_mm)
+ETIQUETA = {"smn_horario": ("SMN", SMN_PAGINA), "openmeteo": ("Open-Meteo", OM_PAGINA)}
+
+
+def elegir(zona, candidatos, minmaxs, anterior, ahora):
+    """Aplica el orden de respaldo. `candidatos`: [(origen, dato)] en orden; `minmaxs`: [(fuente, dato)].
+    Devuelve el dato de la zona o None."""
+    for origen, dato in candidatos:
+        if not vigente(dato, ahora, FRESCURA[origen]):
+            continue
+        fuente, url = ETIQUETA[origen]
+        d = {"id": zona["id"], "nombre": zona["nombre"], "temp": dato["temp"], "estado": dato["estado"],
+             "hora": dato["hora"], "fuente": fuente, "url": url}
+        mm = next(((f, x) for f, x in minmaxs if x), None)
+        if mm:
+            d.update(min=mm[1]["min"], max=mm[1]["max"], fuente_minmax=mm[0])
         return d
-    if vigente(om, ahora):
-        return {**base, **om, "fuente": "Open-Meteo", "url": OM_PAGINA, "fuente_minmax": "Open-Meteo"}
     return anterior if vigente(anterior, ahora) else None
 
 
@@ -161,7 +170,8 @@ def main():
         except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
             om = None
             errores.append(f"Open-Meteo {z['id']}: {type(e).__name__}: {e}"[:200])
-        d = elegir(z, smn, minmax, om, previo.get(z["id"]), ahora)
+        d = elegir(z, [("openmeteo", om), ("smn_horario", smn)], [("SMN", minmax), ("Open-Meteo", om)],
+                   previo.get(z["id"]), ahora)
         if d:
             zonas.append(d)
     datos = {"actualizado": ahora.isoformat(timespec="seconds"), "zonas": zonas, "errores": errores}
