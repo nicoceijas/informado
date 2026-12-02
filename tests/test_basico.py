@@ -368,6 +368,7 @@ def test_tiempo_lectura_y_respaldo():
     assert smn["temp"] == 25.3 and smn["hora"].startswith("2026-12-01T14:00")
     pr = "BUENOS_AIRES\n====\n" + "".join(f" 01/DIC/2026 {h:02d}Hs.   {v}   90 | 11   0.0\n" for h, v in ((3, 17.0), (9, 20.0), (15, 27.5), (21, 22.0)))
     assert t.leer_pron5d(pr, "buenos aires", date(2026, 12, 1)) == {"min": 17.0, "max": 27.5}
+    assert t.leer_pron5d(pr.replace("BUENOS_AIRES", "EZEIZA_AERO"), "ezeiza", date(2026, 12, 1)) == {"min": 17.0, "max": 27.5}
     assert t.leer_pron5d(pr.replace(" 03Hs", " 12Hs").replace(" 09Hs", " 18Hs"), "buenos aires", date(2026, 12, 1)) is None
     om = {"temp": 24.0, "estado": "Nublado", "hora": "2026-12-01T14:15:00-03:00", "min": 16.0, "max": 28.0}
     ahora, zona = datetime.fromisoformat("2026-12-01T14:30:00-03:00"), t.ZONAS[0]

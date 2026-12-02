@@ -101,7 +101,8 @@ def leer_pron5d(texto, estacion, dia):
     for linea in texto.splitlines():
         limpia = linea.strip()
         if re.fullmatch(r"[A-Z0-9_ÁÉÍÓÚÑ ]+", limpia) and re.search("[A-Z]", limpia):
-            en_estacion = normalizar(limpia.replace("_", " ")).strip() == estacion
+            nombre = normalizar(limpia.replace("_", " ")).strip()
+            en_estacion = nombre == estacion or nombre.startswith(estacion + " ")  # «EZEIZA_AERO»
             continue
         m = re.match(r"(\d{1,2})/([A-Za-z]{3})/(\d{4})\s+(\d{1,2})\s*Hs\.?\s+(-?\d+(?:\.\d+)?)", limpia)
         if not (en_estacion and m) or normalizar(m.group(2)) not in MESES:
