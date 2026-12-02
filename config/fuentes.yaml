@@ -73,6 +73,20 @@ clima_tema_principal: [clima, tiempo, pronostico, calor, frio, lluvia, lluvias, 
                        alertas, temperatura, temperaturas, termico, termica, veranito, maxima, minima, nino,
                        ola, viento, vientos, humedad, granizo, nevada, smn, meteorologico, llueve, llovera]
 
+# Solo cuenta el clima de la Argentina (error marcado por Nico el 2/12: «Alerta extrema en Australia…» salía
+# en la caja «Clima»). Una nota de clima de la sección internacional, o que nombra un lugar de clima_exterior,
+# no es nota de clima salvo que también nombre un lugar de clima_argentina. Palabras completas, sin tildes.
+clima_exterior: [australia, nueva zelanda, europa, europeo, europea, espana, italia, francia, alemania, portugal,
+                 grecia, reino unido, inglaterra, londres, paris, madrid, estados unidos, eeuu, ee uu, florida, texas,
+                 california, nueva york, canada, mexico, caribe, cuba, brasil, rio de janeiro, san pablo, sao paulo,
+                 chile, santiago de chile, uruguay, montevideo, paraguay, bolivia, peru, colombia, venezuela, ecuador,
+                 china, india, japon, pakistan, filipinas, indonesia, asia, africa, medio oriente, rusia, siberia]
+clima_argentina: [argentina, argentino, argentinos, argentinas, amba, caba, conurbano, gba, gran buenos aires,
+                  buenos aires, smn, servicio meteorologico nacional, catamarca, chaco, chubut, cordoba, corrientes,
+                  entre rios, formosa, jujuy, la pampa, la rioja, mendoza, misiones, neuquen, rio negro, salta,
+                  san juan, san luis, santa cruz, santa fe, santiago del estero, tierra del fuego, tucuman, malvinas,
+                  patagonia, cuyo, litoral, rosario, mar del plata, bahia blanca, la plata]
+
 diarios:
   clarin:
     nombre: Clarín

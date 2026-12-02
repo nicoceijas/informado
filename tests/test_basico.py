@@ -392,3 +392,16 @@ def test_corte_judicial_no_es_aviso():
     assert not afecta_transporte(nota("Aerolíneas Argentinas: la Corte Suprema revisa el caso"))
     assert afecta_transporte(nota("Corte total en la Panamericana por obras este sábado", "ciudad"))
     assert afecta_transporte(nota("Habrá corte de calles y desvíos de colectivos en Palermo", "ciudad"))
+
+
+def test_clima_solo_de_la_argentina():
+    # 2/12: «Alerta extrema en Australia…» salía en la caja «Clima».
+    import yaml
+    from informado.agrupar import categoria_servicio, RAIZ
+    cats = yaml.safe_load((RAIZ / "config/fuentes.yaml").read_text(encoding="utf-8"))["servicio_sin_tema"]
+    assert categoria_servicio("Alerta extrema en Australia: el verano arrancó con una ola de calor que supera los 40 grados",
+                              cats, "internacionales") is None
+    assert categoria_servicio("Ola de calor en España: alerta roja en Madrid", cats, "sociedad") is None
+    assert categoria_servicio("Alerta amarilla por vientos fuertes en el AMBA y tormentas en 11 provincias",
+                              cats, "sociedad") == "clima"
+    assert categoria_servicio("Ola de calor en Brasil y Argentina: alerta en Misiones", cats, "internacionales") == "clima"

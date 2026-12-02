@@ -178,10 +178,20 @@ def resumen_nota(n):
     return {k: n.get(k) for k in ("id", "diario", "titulo", "bajada", "url", "fecha", "edicion_impresa", "home_mejor_pos")}
 
 
-CLIMA_PRINCIPAL = (yaml.safe_load((RAIZ / "config" / "fuentes.yaml").read_text(encoding="utf-8")) or {}).get("clima_tema_principal", [])
+_CFG_FUENTES = yaml.safe_load((RAIZ / "config" / "fuentes.yaml").read_text(encoding="utf-8")) or {}
+CLIMA_PRINCIPAL = _CFG_FUENTES.get("clima_tema_principal", [])
+CLIMA_EXTERIOR = _CFG_FUENTES.get("clima_exterior", [])
+CLIMA_ARGENTINA = _CFG_FUENTES.get("clima_argentina", [])
 
 
-def categoria_servicio(titulo, categorias):
+def clima_de_afuera(titulo, tema=None):
+    """Si una nota de clima habla del clima de otro país (2/12: «Alerta extrema en Australia…»)."""
+    t = normalizar(titulo)
+    return bool((tema == "internacionales" or coincidencias(t, CLIMA_EXTERIOR))
+                and not coincidencias(t, CLIMA_ARGENTINA))
+
+
+def categoria_servicio(titulo, categorias, tema=None):
     """Categoría de servicio de una nota (dolar, clima, cotizaciones, pagos…) o None."""
     t = normalizar(titulo)
     for cat, patrones in categorias.items():
@@ -190,6 +200,8 @@ def categoria_servicio(titulo, categorias):
                 antes = normalizar(titulo.split(":", 1)[0])
                 if not (coincidencias(antes, CLIMA_PRINCIPAL) or coincidencias(antes, patrones)):
                     continue  # «Llega la Noche de los Templos: cómo estará el clima» trata de otra cosa
+            if cat == "clima" and clima_de_afuera(titulo, tema):
+                continue  # el clima de otro país es una noticia más, no una nota de servicio
             return cat
     return None
 
@@ -385,7 +397,7 @@ def main():
         n["dia"] = datetime.fromisoformat(n["fecha"]).astimezone(AR).date().isoformat()
     servicio = cfg_fuentes.get("servicio_sin_tema", {}) or {}
     for n in todas:
-        n["_servicio"] = categoria_servicio(n["titulo"], servicio)
+        n["_servicio"] = categoria_servicio(n["titulo"], servicio, n.get("tema"))
 
     # IDF sobre todo lo retenido (3 semanas): define qué es "habitual".
     vec = TfidfVectorizer(analyzer=tokens, sublinear_tf=True, min_df=2, max_df=0.25)
