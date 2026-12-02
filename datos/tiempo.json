@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-02T01:50:27-03:00",
+ "actualizado": "2026-12-02T03:51:16-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 21.0,
+   "temp": 21.2,
    "estado": "Despejado",
-   "hora": "2026-12-02T01:00:00-03:00",
+   "hora": "2026-12-02T03:00:00-03:00",
    "fuente": "SMN",
    "url": "https://www.smn.gob.ar",
    "min": 16.2,
@@ -16,9 +16,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 18.5,
-   "estado": "Parcialmente nublado",
-   "hora": "2026-12-02T01:00:00-03:00",
+   "temp": 17.8,
+   "estado": "Cubierto",
+   "hora": "2026-12-02T03:00:00-03:00",
    "fuente": "SMN",
    "url": "https://www.smn.gob.ar",
    "min": 14.4,
@@ -26,5 +26,8 @@
    "fuente_minmax": "Open-Meteo"
   }
  ],
- "errores": []
+ "errores": [],
+ "muestra": {
+  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  02/DIC/2026 00Hs.        16.5       218 |   6         0.0 \r\n  02/DIC/2026 03Hs.        15.9       218 |  11         0.0 \r\n  02/DIC/2026 06Hs.        16.3       187 |  21         0.0 \r\n  02/DIC/2026 09Hs.        16.6       180 |  24         0.0 \r\n  02/DIC/2026 12Hs.        20.5       151 |  17         0.0 \r\n  02/DIC/2026 15Hs.        23.0       128 |  18         0.0 \r\n  02/DIC/2026 18Hs.        21.5        98 |  18         0.0 \r\n  02/DIC/2026 21Hs.        17.0        91 |  18         0.0 \r\n  03/DIC/2026 00H"
+ }
 }
