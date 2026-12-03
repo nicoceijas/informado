@@ -405,3 +405,17 @@ def test_clima_solo_de_la_argentina():
     assert categoria_servicio("Alerta amarilla por vientos fuertes en el AMBA y tormentas en 11 provincias",
                               cats, "sociedad") == "clima"
     assert categoria_servicio("Ola de calor en Brasil y Argentina: alerta en Misiones", cats, "internacionales") == "clima"
+
+
+def test_tiempo_pronostico():
+    # Opción C de Nico (3/12): los 3 días siguientes, desde Open-Meteo.
+    from datetime import date
+    from informado.tiempo import leer_pronostico
+    d = {"daily": {"time": ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"],
+                   "weather_code": [0, 63, 95, 2], "temperature_2m_min": [14.1, 15.0, 16.2, 17.0],
+                   "temperature_2m_max": [24.0, 21.5, 26.3, 28.0],
+                   "precipitation_probability_max": [0, 80, 60, 10]}}
+    p = leer_pronostico(d, date(2026, 12, 3))
+    assert [x["fecha"] for x in p] == ["2026-12-04", "2026-12-05", "2026-12-06"]
+    assert p[0] == {"fecha": "2026-12-04", "estado": "Lluvia", "min": 15.0, "max": 21.5, "lluvia": 80}
+    assert p[1]["estado"] == "Tormentas"

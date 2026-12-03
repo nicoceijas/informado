@@ -7,6 +7,8 @@ Orden de respaldo, por zona (2/12: corre cada 10 minutos en tiempo.yml y se guar
   4. Nada: la app muestra un mensaje fijo con el enlace al SMN.
 El servicio en vivo de la web del SMN pide una clave que se toma de su portada: no se usa.
 Mínima y máxima: pronóstico a 5 días del SMN (pron5d) o, si no, Open-Meteo.
+Pronóstico de los 3 días siguientes (opción C de Nico, 3/12: reemplaza a la caja «Clima»): Open-Meteo, con estado
+del cielo, mínima, máxima y probabilidad de lluvia. Si falla, se conserva el anterior (solo los días que faltan).
 El Gran Buenos Aires se representa con Ezeiza.
 
 Salida: datos/tiempo.json. Uso: python -m informado.tiempo
@@ -32,7 +34,9 @@ SMN_PAGINA = "https://www.smn.gob.ar"
 FRESCURA = {"openmeteo": timedelta(minutes=45), "smn_horario": timedelta(minutes=90)}
 OM_PAGINA = "https://open-meteo.com/"
 OM = ("https://api.open-meteo.com/v1/forecast?latitude={}&longitude={}&current=temperature_2m,weather_code"
-      "&daily=temperature_2m_max,temperature_2m_min&forecast_days=1&timezone=America%2FArgentina%2FBuenos_Aires")
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=4"
+      "&timezone=America%2FArgentina%2FBuenos_Aires")
+DIAS_PRONOSTICO = 3
 ZONAS = [
     {"id": "caba", "nombre": "Ciudad de Buenos Aires", "tiepre": "buenos aires", "pron": "buenos aires",
      "coord": (-34.6037, -58.3816)},
@@ -121,6 +125,21 @@ def leer_openmeteo(d):
             "min": dia["temperature_2m_min"][0], "max": dia["temperature_2m_max"][0]}
 
 
+def leer_pronostico(d, hoy):
+    """Los días siguientes a hoy: [{fecha, estado, min, max, lluvia}] (lluvia: probabilidad máxima en %)."""
+    dia, out = d["daily"], []
+    for i, fecha in enumerate(dia["time"]):
+        if fecha <= hoy.isoformat():
+            continue
+        mn, mx = dia["temperature_2m_min"][i], dia["temperature_2m_max"][i]
+        if mn is None or mx is None:
+            continue
+        lluvia = (dia.get("precipitation_probability_max") or [None] * len(dia["time"]))[i]
+        out.append({"fecha": fecha, "estado": CODIGOS.get((dia.get("weather_code") or [None] * len(dia["time"]))[i], ""),
+                    "min": mn, "max": mx, "lluvia": lluvia})
+    return out[:DIAS_PRONOSTICO]
+
+
 def vigente(dato, ahora, limite=VIGENCIA):
     return bool(dato) and ahora - datetime.fromisoformat(dato["hora"]) < limite
 
@@ -166,14 +185,21 @@ def main():
                 t = textos[nombre]
                 i = max(normalizar(t.replace("_", " ")).find(z["pron"]), 0)
                 muestra.setdefault(nombre, t[:300] + "\n[...]\n" + t[i:i + 1200])
+        pron = None
         try:
-            om = leer_openmeteo(json.loads(bajar(OM.format(*z["coord"]))))
+            crudo = json.loads(bajar(OM.format(*z["coord"])))
+            om = leer_openmeteo(crudo)
+            pron = leer_pronostico(crudo, ahora.date())
         except (OSError, ValueError, KeyError, IndexError, TypeError) as e:
             om = None
             errores.append(f"Open-Meteo {z['id']}: {type(e).__name__}: {e}"[:200])
         d = elegir(z, [("openmeteo", om), ("smn_horario", smn)], [("SMN", minmax), ("Open-Meteo", om)],
                    previo.get(z["id"]), ahora)
         if d:
+            if not pron:  # sin pronóstico nuevo: el anterior, sin los días que ya pasaron
+                pron = [x for x in (previo.get(z["id"]) or {}).get("pronostico", []) if x["fecha"] > ahora.date().isoformat()]
+            if pron:
+                d = {**d, "pronostico": pron, "fuente_pronostico": "Open-Meteo", "url_pronostico": OM_PAGINA}
             zonas.append(d)
     datos = {"actualizado": ahora.isoformat(timespec="seconds"), "zonas": zonas, "errores": errores}
     if muestra:

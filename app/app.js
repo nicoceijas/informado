@@ -173,7 +173,22 @@ function tiempoInterior() {
   if (!l.length) return `<b>El tiempo</b><span>No pudimos obtener el clima. <a class="link" href="https://www.smn.gob.ar" target="_blank" rel="noopener">Consultalo en el SMN ↗</a></span>`;
   const z = l[zonaTiempo % l.length];
   const mm = z.min != null && z.max != null ? `Mín. ${grados(z.min)} · Máx. ${grados(z.max)}${z.fuente_minmax && z.fuente_minmax !== z.fuente ? ` (${esc(z.fuente_minmax)})` : ''}` : '';
-  return `<b>El tiempo</b><span class="zona">${esc(z.nombre)}</span><span class="temp"><strong>${grados(z.temp)}</strong>${esc(z.estado)}</span>${mm ? `<span>${mm}</span>` : ''}<span class="fuente">Dato de las ${esc(horaCorta(z.hora))} · <a class="link" href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.fuente)} ↗</a></span>`;
+  const pron = pronosticoHTML(z);
+  const fpron = pron && z.fuente_pronostico && z.fuente_pronostico !== z.fuente ? ` · Pronóstico: <a class="link" href="${esc(z.url_pronostico)}" target="_blank" rel="noopener">${esc(z.fuente_pronostico)} ↗</a>` : '';
+  return `<b>El tiempo</b><span class="zona">${esc(z.nombre)}</span><span class="temp"><strong>${grados(z.temp)}</strong>${esc(z.estado)}</span>${mm ? `<span>${mm}</span>` : ''}${pron}<span class="fuente">Dato de las ${esc(horaCorta(z.hora))} · <a class="link" href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.fuente)} ↗</a>${fpron}</span>`;
+}
+// Pronóstico de los días siguientes (opción C de Nico, 3/12: reemplaza a la caja «Clima»).
+const DIA_CORTO = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+function pronosticoHTML(z) {
+  const hoy = new Date().toLocaleDateString('en-CA');
+  const dias = (z.pronostico || []).filter(x => x.fecha > hoy);
+  if (!dias.length) return '';
+  const fila = x => {
+    const d = new Date(x.fecha + 'T12:00:00');
+    const lluvia = x.lluvia != null && x.lluvia >= 30 ? `<small>Prob. de lluvia: ${Math.round(x.lluvia)} %</small>` : '';
+    return `<li><b>${DIA_CORTO[d.getDay()]} ${d.getDate()}</b><span>${esc(x.estado)}${lluvia}</span><em>${grados(x.min)} / ${grados(x.max)}</em></li>`;
+  };
+  return `<ul class="pron">${dias.map(fila).join('')}</ul>`;
 }
 const tiempoHTML = () => `<div class="clima tiempo">${ICONO.clima}<div id="tiempo">${tiempoInterior()}</div></div>`;
 setInterval(() => {
@@ -182,13 +197,8 @@ setInterval(() => {
   zonaTiempo++;
   el.innerHTML = tiempoInterior();
 }, 8000);
-// La caja roja es solo para alertas oficiales del SMN (decisión de Nico del 2/12). Las notas de los diarios van siempre en «Clima».
-function climaHTML() {
-  const c = D.tu_dia && D.tu_dia.clima;
-  if (!c || !c.notas.length) return '';
-  const n = c.notas[0], leer = `<a class="link" href="${esc(n.url)}" target="_blank" rel="noopener">Leer en ${esc(nombreDiario(n.diario))} ↗</a>`;
-  return `<div class="clima">${ICONO.clima}<div><b>Clima</b><span>${esc(n.titulo)}. ${leer}</span></div></div>`;
-}
+// La caja roja es solo para alertas oficiales del SMN (decisión de Nico del 2/12). La caja «Clima» con notas
+// de los diarios se sacó el 3/12 (opción C): el pronóstico de los próximos días va dentro de «El tiempo».
 const pesos = v => '$ ' + Number(v).toLocaleString('es-AR', {minimumFractionDigits: 0, maximumFractionDigits: 2});
 const fechaCorta = iso => iso ? `${+iso.slice(8, 10)}/${+iso.slice(5, 7)}` : '';
 const fuenteCorta = f => String(f || '').split(/,? vía | \(/)[0];
@@ -219,7 +229,7 @@ function vistaHoy() {
   const secs = Object.keys(D.secciones).filter(s => agenda.some(h => h.seccion === s));
   if (ui.filtroHoy && !secs.includes(ui.filtroHoy)) ui.filtroHoy = null;
   const l = agenda.filter(h => !ui.filtroHoy || h.seccion === ui.filtroHoy);
-  app.innerHTML = `${cabecera()}${alertaSMN()}${tiempoHTML()}${climaHTML()}${cajaAntes()}
+  app.innerHTML = `${cabecera()}${alertaSMN()}${tiempoHTML()}${cajaAntes()}
   <section class="d24"><div class="top"><b>Hoy</b><span>${esc(fechaLarga(D.hoy.fecha))} · lo que está en la agenda de los diarios en estas 24 horas</span></div>${regla24()}
     <div class="pie24">Se actualiza cada 2 horas · última actualización: ${esc(horaCorta(D.generado))} (${esc(hace(D.generado))})</div></section>
   ${chipsHTML(secs, ui.filtroHoy, 'filtroHoy')}

@@ -68,6 +68,11 @@ h3::after{content:"";flex:1;height:2px;background:var(--tinta)}
 .tiempo span{display:block}
 .tiempo .temp strong{font-size:28px;font-weight:800;margin-right:10px}
 .tiempo .fuente{color:var(--mute);font-size:13px}
+.tiempo .pron{list-style:none;margin:8px 0 6px;padding:0;border-top:1px solid var(--linea,#ddd)}
+.tiempo .pron li{display:grid;grid-template-columns:4.2em 1fr auto;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--linea,#ddd);font-size:14.5px}
+.tiempo .pron span{display:block}
+.tiempo .pron small{display:block;color:var(--mute);font-size:12.5px}
+.tiempo .pron em{font-style:normal;font-weight:700;white-space:nowrap}
 .cajaav{margin-top:14px;border:2px solid var(--tinta);background:var(--sup)}
 .cajaav>a,.av-fila>a{display:flex;gap:12px;align-items:center;padding:14px;text-decoration:none;color:#fff;background:var(--morado)}
 .cajaav .tx{flex:1;min-width:0}
