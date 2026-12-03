@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-03T03:54:06-03:00",
+ "actualizado": "2026-12-03T05:54:16-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 12.0,
+   "temp": 10.9,
    "estado": "Despejado",
-   "hora": "2026-12-03T03:45:00-03:00",
+   "hora": "2026-12-03T05:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 10.9,
-   "max": 22.7,
-   "fuente_minmax": "Open-Meteo"
+   "min": 5.0,
+   "max": 24.9,
+   "fuente_minmax": "SMN"
   },
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 9.8,
+   "temp": 9.0,
    "estado": "Despejado",
-   "hora": "2026-12-03T03:45:00-03:00",
+   "hora": "2026-12-03T05:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 8.9,
-   "max": 22.4,
-   "fuente_minmax": "Open-Meteo"
+   "min": 7.4,
+   "max": 24.3,
+   "fuente_minmax": "SMN"
   }
  ],
  "errores": []
