@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:54:56+00:00",
+ "actualizado": "2026-12-03T00:53:06+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -16,16 +16,6 @@
   "vigentes": 10,
   "amba_cualquier_vigencia": 0,
   "eventos": [
-   [
-    "TEMPERATURAS EXTREMAS CALOR - ALERTA AMARILLA",
-    "amarilla",
-    [
-     -44.7,
-     -71.5,
-     -42.0,
-     -69.4
-    ]
-   ],
    [
     "Lluvias",
     "amarilla",
@@ -90,6 +80,16 @@
     "Tormentas",
     "amarilla",
     [
+     -38.4,
+     -68.3,
+     -36.0,
+     -67.1
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
      -37.7,
      -67.1,
      -36.0,
@@ -107,13 +107,13 @@
     ]
    ],
    [
-    "Tormentas",
+    "TEMPERATURAS EXTREMAS CALOR - ALERTA AMARILLA",
     "amarilla",
     [
-     -38.4,
-     -68.3,
-     -36.0,
-     -67.1
+     -44.7,
+     -71.5,
+     -42.0,
+     -69.4
     ]
    ]
   ],
