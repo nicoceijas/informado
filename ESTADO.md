@@ -174,6 +174,8 @@ Aprobado por Nico el 1/12 («Dale. Respetá el estilo»). Caja «El tiempo» (Ci
   - **Fuentes:** Open-Meteo primero (datos cada 15 min), después el archivo horario del SMN y el último dato. El servicio en vivo de la web del SMN pide una clave que se toma de su portada: se descartó porque no es un acceso autorizado.
   - **Entorno «tiempo»:** se crea solo en la primera vuelta. Si Nico le pone espera de 10 minutos (Settings → Environments → tiempo → Wait timer), la espera no ocupa máquina; si no, se espera con `sleep`.
 
+- **4/12, «El tiempo» con transición «Deslizar»** (Nico eligió la prueba A de la maqueta https://claude.ai/artifact/Uf84FTBmUXtZ3PqbyzVV8t): pestañas «Ciudad» y «Gran Buenos Aires» con un recuadro amarillo que se corre, barra violeta que marca los 8 s hasta el próximo cambio y el contenido que se desliza de costado. Tocar una pestaña cambia de zona y reinicia los 8 s. Código: `mostrarZona` en `app/app.js`, estilos `.tiempo .pestanas/.marca/.progreso/.pista/.zpanel`.
+
 ## Para retomar
 
 La revisión diaria trae estos temas el día indicado. No se implementan sin una conversación con Nico.

@@ -63,11 +63,23 @@ h3::after{content:"";flex:1;height:2px;background:var(--tinta)}
 .clima{display:flex;gap:12px;align-items:flex-start;margin-top:16px;background:var(--sup);border:2px solid var(--tinta);padding:12px 14px}
 .clima b{display:block;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.05em}
 .clima span{font-size:14.5px}
-.tiempo>div{flex:1}
+.tiempo>div{flex:1;min-width:0}
 .tiempo .zona{font-weight:700}
 .tiempo span{display:block}
 .tiempo .temp strong{font-size:28px;font-weight:800;margin-right:10px}
 .tiempo .fuente{color:var(--mute);font-size:13px}
+/* Ciudad / Gran Buenos Aires: prueba A «Deslizar» (Nico, 4/12) */
+.tiempo .pestanas{position:relative;display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));margin-top:8px;border:2px solid var(--tinta)}
+.tiempo .marca{position:absolute;top:0;bottom:0;left:calc(var(--zona,0) * 100% / var(--n,2));width:calc(100% / var(--n,2));background:var(--amar);transition:left .5s cubic-bezier(.65,0,.35,1)}
+.tiempo .pestanas button{position:relative;min-height:44px;border:0;background:transparent;font-family:inherit;font-size:13.5px;font-weight:600;line-height:1.2;color:var(--tinta);padding:4px 6px;cursor:pointer}
+.tiempo .pestanas button[aria-selected=true]{font-weight:800}
+.tiempo .progreso{height:3px;background:var(--suave);margin-top:6px}
+.tiempo .progreso i{display:block;height:3px;width:0;background:var(--violeta);animation:llenar 8s linear forwards}
+@keyframes llenar{to{width:100%}}
+.tiempo .ventana{overflow:hidden;margin-top:8px}
+.tiempo .pista{display:flex;align-items:flex-start;transform:translateX(calc(var(--zona,0) * -100%));transition:transform .5s cubic-bezier(.65,0,.35,1)}
+.tiempo .zpanel{flex:0 0 100%;min-width:0}
+@media (prefers-reduced-motion:reduce){.tiempo .marca,.tiempo .pista{transition:none}}
 .tiempo .pron{list-style:none;margin:8px 0 6px;padding:0;border-top:1px solid var(--linea,#ddd)}
 .tiempo .pron li{display:grid;grid-template-columns:4.2em 1fr auto;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--linea,#ddd);font-size:14.5px}
 .tiempo .pron span{display:block}

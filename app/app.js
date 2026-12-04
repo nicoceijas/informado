@@ -27,7 +27,7 @@ async function cargarTiempo() {
   const nuevo = [vivo, pagina, TIEMPO].filter(x => x && x.actualizado).sort((x, y) => new Date(y.actualizado) - new Date(x.actualizado))[0];
   if (nuevo) TIEMPO = nuevo;
   const el = document.getElementById('tiempo');
-  if (el && !el.contains(document.activeElement)) el.innerHTML = tiempoInterior();
+  if (el && !el.contains(document.activeElement)) { el.innerHTML = tiempoInterior(); mostrarZona(zonaTiempo); }
 }
 setInterval(cargarTiempo, 5 * 60000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && D) cargarTiempo(); });
@@ -168,14 +168,45 @@ function alertaSMN() {
 // El tiempo (1/12): rota entre la Ciudad y el Gran Buenos Aires. Un dato de 3 horas o más no se muestra.
 const grados = v => Math.round(v) + '°';
 const zonasTiempo = () => ((TIEMPO && TIEMPO.zonas) || []).filter(z => Date.now() - new Date(z.hora) < 3 * 3600000);
-function tiempoInterior() {
-  const l = zonasTiempo();
-  if (!l.length) return `<b>El tiempo</b><span>No pudimos obtener el clima. <a class="link" href="https://www.smn.gob.ar" target="_blank" rel="noopener">Consultalo en el SMN ↗</a></span>`;
-  const z = l[zonaTiempo % l.length];
+// Prueba A «Deslizar», elegida por Nico el 4/12: pestañas con un recuadro amarillo que se corre,
+// barra violeta con el tiempo hasta el próximo cambio y el contenido que se desliza de costado.
+const ZONA_CORTA = {caba: 'Ciudad', gba: 'Gran Buenos Aires'};
+function zonaPanel(z, i, activa) {
   const mm = z.min != null && z.max != null ? `Mín. ${grados(z.min)} · Máx. ${grados(z.max)}${z.fuente_minmax && z.fuente_minmax !== z.fuente ? ` (${esc(z.fuente_minmax)})` : ''}` : '';
   const pron = pronosticoHTML(z);
   const fpron = pron && z.fuente_pronostico && z.fuente_pronostico !== z.fuente ? ` · Pronóstico: <a class="link" href="${esc(z.url_pronostico)}" target="_blank" rel="noopener">${esc(z.fuente_pronostico)} ↗</a>` : '';
-  return `<b>El tiempo</b><span class="zona">${esc(z.nombre)}</span><span class="temp"><strong>${grados(z.temp)}</strong>${esc(z.estado)}</span>${mm ? `<span>${mm}</span>` : ''}${pron}<span class="fuente">Dato de las ${esc(horaCorta(z.hora))} · <a class="link" href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.fuente)} ↗</a>${fpron}</span>`;
+  return `<div class="zpanel" id="zona-${i}" role="tabpanel" aria-label="${esc(z.nombre)}"${activa ? '' : ' aria-hidden="true" inert'}><span class="temp"><strong>${grados(z.temp)}</strong>${esc(z.estado)}</span>${mm ? `<span>${mm}</span>` : ''}${pron}<span class="fuente">Dato de las ${esc(horaCorta(z.hora))} · <a class="link" href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.fuente)} ↗</a>${fpron}</span></div>`;
+}
+function tiempoInterior() {
+  const l = zonasTiempo();
+  if (!l.length) return `<b>El tiempo</b><span>No pudimos obtener el clima. <a class="link" href="https://www.smn.gob.ar" target="_blank" rel="noopener">Consultalo en el SMN ↗</a></span>`;
+  const act = zonaTiempo % l.length;
+  if (l.length === 1) return `<b>El tiempo</b><span class="zona">${esc(l[0].nombre)}</span>${zonaPanel(l[0], 0, true)}`;
+  const pestana = (z, i) => `<button type="button" role="tab" data-zona="${i}" aria-controls="zona-${i}" aria-selected="${i === act}">${esc(ZONA_CORTA[z.id] || z.nombre)}</button>`;
+  return `<b>El tiempo</b><div class="pestanas" role="tablist" aria-label="Zona" style="--n:${l.length}"><span class="marca" aria-hidden="true"></span>${l.map(pestana).join('')}</div>`
+    + `<div class="progreso" aria-hidden="true"><i></i></div>`
+    + `<div class="ventana"><div class="pista">${l.map((z, i) => zonaPanel(z, i, i === act)).join('')}</div></div>`;
+}
+// Muestra la zona i: corre el recuadro y la pista, reinicia la barra y el reloj de 8 s.
+let relojTiempo = null;
+function mostrarZona(i) {
+  clearTimeout(relojTiempo);
+  const el = document.getElementById('tiempo'), n = zonasTiempo().length;
+  if (!el || n < 2) return;
+  zonaTiempo = ((i % n) + n) % n;
+  el.style.setProperty('--zona', zonaTiempo);
+  el.querySelectorAll('[role=tab]').forEach((b, k) => b.setAttribute('aria-selected', k === zonaTiempo));
+  el.querySelectorAll('.zpanel').forEach((p, k) => {
+    p.toggleAttribute('inert', k !== zonaTiempo);
+    if (k === zonaTiempo) p.removeAttribute('aria-hidden'); else p.setAttribute('aria-hidden', 'true');
+  });
+  const barra = el.querySelector('.progreso i');
+  if (barra) { barra.style.animation = 'none'; void barra.offsetWidth; barra.style.animation = ''; }
+  relojTiempo = setTimeout(() => {
+    const e = document.getElementById('tiempo');
+    if (e && e.contains(document.activeElement)) { mostrarZona(zonaTiempo); return; }   // no se mueve mientras se usa con teclado
+    mostrarZona(zonaTiempo + 1);
+  }, 8000);
 }
 // Pronóstico de los días siguientes (opción C de Nico, 3/12: reemplaza a la caja «Clima»).
 const DIA_CORTO = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
@@ -190,13 +221,7 @@ function pronosticoHTML(z) {
   };
   return `<ul class="pron">${dias.map(fila).join('')}</ul>`;
 }
-const tiempoHTML = () => `<div class="clima tiempo">${ICONO.clima}<div id="tiempo">${tiempoInterior()}</div></div>`;
-setInterval(() => {
-  const el = document.getElementById('tiempo');
-  if (!el || el.contains(document.activeElement)) return;
-  zonaTiempo++;
-  el.innerHTML = tiempoInterior();
-}, 8000);
+const tiempoHTML = () => `<div class="clima tiempo">${ICONO.clima}<div id="tiempo" style="--zona:${zonaTiempo % Math.max(1, zonasTiempo().length)}">${tiempoInterior()}</div></div>`;
 // La caja roja es solo para alertas oficiales del SMN (decisión de Nico del 2/12). La caja «Clima» con notas
 // de los diarios se sacó el 3/12 (opción C): el pronóstico de los próximos días va dentro de «El tiempo».
 const pesos = v => '$ ' + Number(v).toLocaleString('es-AR', {minimumFractionDigits: 0, maximumFractionDigits: 2});
@@ -236,6 +261,7 @@ function vistaHoy() {
   ${l.length ? `<div class="caja">${l.map(h => filaHistoria(h, {hora: true, conNum: false, barras: false, bajada: ultimoDeHoy(h)})).join('')}</div>`
     : '<p class="vacio">Todavía no hay temas cubiertos por dos o más diarios hoy.</p>'}
   <div class="acciones"><a class="btn" href="#semana">Todos los temas de la semana ›</a></div>`;
+  mostrarZona(zonaTiempo);
 }
 function ultimoDeHoy(h) { const d = h.feed.find(x => x.dia === D.hoy.fecha); return d ? d.eventos[0].titulo : h.ultimo; }
 function vistaAntes() {
@@ -739,6 +765,7 @@ app.addEventListener('click', e => {
   const el = e.target.closest('button');
   if (!el) return;
   const ds = el.dataset;
+  if (ds.zona !== undefined) { mostrarZona(+ds.zona); return; }
   if ('abrir' in ds) { const f = el.parentElement; const ab = f.classList.toggle('abierta'); el.setAttribute('aria-expanded', ab); return; }
   if ('ev' in ds) { el.parentElement.classList.toggle('abierta'); return; }
   if (ds.orden) { guardar('orden_semana', ds.orden); recargar(); return; }
