@@ -60,7 +60,9 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt pytest
+      # El agrupador vive en nicoceijas/informado-procesamiento (desde el 4/12): se instala en cada
+      # corrida desde su rama main, así cada cambio que se sube allá entra en la corrida siguiente.
+      - run: pip install -r requirements.txt pytest "informado-procesamiento @ git+https://github.com/nicoceijas/informado-procesamiento@main"
         if: steps.ver.outputs.correr == 'true'
       - name: Pruebas
         if: steps.ver.outputs.correr == 'true'
@@ -68,9 +70,9 @@ jobs:
       - name: Recolectar
         if: steps.ver.outputs.correr == 'true'
         run: python -m informado.recolectar
-      - name: Agrupar temas
+      - name: Agrupar temas (agrupador de informado-procesamiento)
         if: steps.ver.outputs.correr == 'true'
-        run: python -m informado.agrupar
+        run: python -m agrupador --notas datos/notas --config config --salida datos/temas
       - name: Indicadores (dólar, riesgo país, inflación)
         if: steps.ver.outputs.correr == 'true'
         continue-on-error: true   # si una fuente falla, queda el último valor y la corrida sigue
