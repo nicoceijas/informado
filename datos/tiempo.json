@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-04T03:58:04-03:00",
+ "actualizado": "2026-12-04T05:58:26-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 17.3,
+   "temp": 15.4,
    "estado": "Despejado",
-   "hora": "2026-12-04T03:45:00-03:00",
-   "fuente": "Open-Meteo",
-   "url": "https://open-meteo.com/",
-   "min": 16.1,
-   "max": 28.6,
-   "fuente_minmax": "Open-Meteo",
+   "hora": "2026-12-04T05:00:00-03:00",
+   "fuente": "SMN",
+   "url": "https://www.smn.gob.ar",
+   "min": 9.4,
+   "max": 30.5,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-05",
@@ -41,14 +41,14 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 14.1,
+   "temp": 10.0,
    "estado": "Despejado",
-   "hora": "2026-12-04T03:45:00-03:00",
-   "fuente": "Open-Meteo",
-   "url": "https://open-meteo.com/",
-   "min": 12.9,
-   "max": 29.3,
-   "fuente_minmax": "Open-Meteo",
+   "hora": "2026-12-04T05:00:00-03:00",
+   "fuente": "SMN",
+   "url": "https://www.smn.gob.ar",
+   "min": 11.6,
+   "max": 30.7,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-05",
@@ -76,8 +76,8 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [],
- "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  04/DIC/2026 00Hs.        11.1       337 |   7         0.0 \r\n  04/DIC/2026 03Hs.         8.8       320 |   8         0.0 \r\n  04/DIC/2026 06Hs.         8.3       306 |   8         0.0 \r\n  04/DIC/2026 09Hs.        20.2       306 |   8         0.0 \r\n  04/DIC/2026 12Hs.        27.5        22 |   4         0.0 \r\n  04/DIC/2026 15Hs.        28.1        72 |  12         0.0 \r\n  04/DIC/2026 18Hs.        26.9        29 |   9         0.0 \r\n  04/DIC/2026 21Hs.        18.0       350 |   7         0.0 \r\n  05/DIC/2026 00H"
- }
+ "errores": [
+  "Open-Meteo caba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Open-Meteo gba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
