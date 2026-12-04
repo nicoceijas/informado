@@ -46,7 +46,7 @@ Cada pieza corre en sus propias máquinas y le pasa a la siguiente un archivo co
 | Repositorio | Qué hace | Publica |
 |---|---|---|
 | `informado` | Recolector y clasificador (por ahora), «Publicar» (el **único** que publica Pages) y la app | `datos/notas/`, `datos/cadena.jsonl`, Pages |
-| `informado-procesamiento` | Agrupador: temas, historias y avisos | rama `publicado`: `actual.json`, `notas_semana.json`, `origen.json` |
+| `informado-procesamiento` | Agrupador: temas, historias y avisos. Clasificador (en sombra desde el 4/12: todavía manda el del recolector) | rama `publicado`: `actual.json`, `notas_semana.json`, `origen.json`; rama `clasificado`: `secciones.json` (sombra) |
 | `informado-servicios` | **Carril chico:** el tiempo y las alertas del SMN (cada 10 min), el dólar (cada 30 min, lunes a viernes de 10 a 15:30), el riesgo país (una vez por día desde las 6) y la inflación (según el calendario del INDEC, con la provisoria de los diarios) | rama `publicado`: `tiempo.json`, `alertas_smn.json`, `indicadores.json`, `estado.json` |
 | `informado-titulos` | Titulador (prueba, no conectado) | — |
 
