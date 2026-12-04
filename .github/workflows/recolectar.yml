@@ -1,4 +1,4 @@
-name: Recolectar, agrupar y publicar
+name: Recolectar y publicar
 
 on:
   schedule:
@@ -60,9 +60,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      # El agrupador vive en nicoceijas/informado-procesamiento (desde el 4/12): se instala en cada
-      # corrida desde su rama main, así cada cambio que se sube allá entra en la corrida siguiente.
-      - run: pip install -r requirements.txt pytest "informado-procesamiento @ git+https://github.com/nicoceijas/informado-procesamiento@main"
+      - run: pip install -r requirements.txt pytest
         if: steps.ver.outputs.correr == 'true'
       - name: Pruebas
         if: steps.ver.outputs.correr == 'true'
@@ -70,9 +68,6 @@ jobs:
       - name: Recolectar
         if: steps.ver.outputs.correr == 'true'
         run: python -m informado.recolectar
-      - name: Agrupar temas (agrupador de informado-procesamiento)
-        if: steps.ver.outputs.correr == 'true'
-        run: python -m agrupador --notas datos/notas --config config --salida datos/temas
       - name: Indicadores (dólar, riesgo país, inflación)
         if: steps.ver.outputs.correr == 'true'
         continue-on-error: true   # si una fuente falla, queda el último valor y la corrida sigue
@@ -101,6 +96,17 @@ jobs:
             sleep 5
           done
           if [ "$guardado" != si ]; then echo "::error::No se pudieron guardar los datos en el repositorio"; exit 1; fi
+      # Los temas los arma nicoceijas/informado-procesamiento (decisión de Nico del 4/12): se le avisa
+      # que hay notas nuevas y, cuando publica el JSON, lanza «Publicar» acá. Mientras tanto, la app
+      # se publica con los indicadores, alertas y tiempo nuevos y los últimos temas buenos.
+      - name: Avisar a informado-procesamiento que hay notas nuevas
+        if: steps.ver.outputs.correr == 'true'
+        continue-on-error: true   # sin clave, procesamiento lo encuentra en su revisión cada 30 minutos
+        env:
+          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "Todavía no está la clave INFORMADO_AVISOS: queda el respaldo cada 30 minutos."; exit 0; fi
+          gh workflow run procesar.yml --repo nicoceijas/informado-procesamiento --ref main && echo "Aviso enviado a informado-procesamiento."
       - name: Armar sitio
         if: steps.ver.outputs.correr == 'true'
         run: |

@@ -37,4 +37,4 @@ El JSON del reporte trae `sobre`: `nota`, `tema`, `titulo` (error en el nombre a
 - Solo `nicoceijas` puede enviar feedback de curaduría. Se ignoran los *issues* de otros autores.
 - De cada nota se guarda título, bajada breve, fecha, sección y enlace. Nunca el cuerpo de la nota, y nada que saltee muros de pago.
 - El estado, las decisiones y los pendientes están en `ESTADO.md`. Leelo al empezar y actualizalo al terminar.
-- **Desde el 4/12, el agrupador vive en `nicoceijas/informado-procesamiento`** (paquete `agrupador/`: temas, historias y avisos). Informado lo instala en cada corrida desde la rama `main` de ese repositorio. Los cambios al agrupador se hacen allá, no en este repositorio. La configuración (`config/`) sigue acá.
+- **Desde el 4/12, los temas los arma `nicoceijas/informado-procesamiento`** (paquete `agrupador/`: temas, historias y avisos), en sus propias máquinas. Informado no ejecuta ese código: solo consume el JSON que procesamiento publica en su rama `publicado` (workflow «Publicar», `informado/consumir.py`). Los cambios al agrupador se hacen allá, no en este repositorio. La configuración (`config/`) sigue acá.

@@ -1,0 +1,100 @@
+name: Publicar (temas de informado-procesamiento)
+
+# Informado no arma los temas: los arma nicoceijas/informado-procesamiento y los publica en su
+# rama `publicado` (decisión de Nico del 4/12). Este workflow trae ese JSON, lo revisa
+# (informado/consumir.py: que se pueda leer, que tenga lo que la app necesita y que no sea más
+# viejo que el publicado), lo guarda en datos/temas/ y publica la app en GitHub Pages.
+# Si el JSON no sirve, no toca nada y la app sigue con el último bueno.
+#
+# Lo lanza informado-procesamiento apenas publica (clave INFORMADO_AVISOS). De respaldo, mira cada
+# 30 minutos si hay algo nuevo. También publica cuando cambia la app.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "26,56 * * * *"   # respaldo si el aviso no llega
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "informado/consumir.py"
+      - ".github/workflows/publicar.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url || steps.publicar2.outputs.page_url || steps.publicar3.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Traer el JSON publicado por informado-procesamiento
+        run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-procesamiento /tmp/publicado
+      - name: Revisar y guardar
+        run: |
+          RESULTADO=$(python3 -m informado.consumir /tmp/publicado)
+          echo "$RESULTADO"
+          case "$RESULTADO" in
+            nuevo) echo "PUBLICAR=si" >> "$GITHUB_ENV" ;;
+            rechazado*) echo "::warning::JSON de informado-procesamiento rechazado: $RESULTADO. La app sigue con el último bueno." ;;
+          esac
+          if [ "${{ github.event_name }}" = "push" ]; then echo "PUBLICAR=si" >> "$GITHUB_ENV"; fi
+      - name: Guardar en el repositorio
+        if: env.PUBLICAR == 'si'
+        run: |
+          git config user.name "informado-bot"
+          git config user.email "informado-bot@users.noreply.github.com"
+          git add datos/temas/
+          git commit -q -m "Temas: recolección $(python3 -c 'import json;print(json.load(open("datos/temas/origen.json"))["recoleccion_fin"])') (de informado-procesamiento)" || echo "sin cambios"
+          guardado=no
+          for i in 1 2 3; do
+            if git pull -q --rebase -X theirs && git push -q; then guardado=si; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          if [ "$guardado" != si ]; then echo "::error::No se pudieron guardar los temas en el repositorio"; exit 1; fi
+      - name: Armar sitio
+        if: env.PUBLICAR == 'si'
+        run: |
+          mkdir -p _sitio/datos
+          cp app/* _sitio/
+          cp datos/temas/actual.json datos/temas/notas_semana.json _sitio/datos/
+          if [ -f datos/indicadores.json ]; then cp datos/indicadores.json _sitio/datos/; fi
+          if [ -f datos/alertas_smn.json ]; then cp datos/alertas_smn.json _sitio/datos/; fi
+          if [ -f datos/tiempo.json ]; then cp datos/tiempo.json _sitio/datos/; fi
+      - uses: actions/configure-pages@v5
+        if: env.PUBLICAR == 'si'
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        if: env.PUBLICAR == 'si'
+        with:
+          path: _sitio
+      # Publicación con reintentos: a veces GitHub todavía no lista el paquete recién subido
+      # («No artifacts named github-pages were found»). Se prueba 3 veces, esperando 15 s y 45 s.
+      - id: publicar
+        if: env.PUBLICAR == 'si'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: env.PUBLICAR == 'si' && steps.publicar.outcome == 'failure'
+        run: sleep 15
+      - id: publicar2
+        if: env.PUBLICAR == 'si' && steps.publicar.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: env.PUBLICAR == 'si' && steps.publicar2.outcome == 'failure'
+        run: sleep 45
+      - id: publicar3
+        if: env.PUBLICAR == 'si' && steps.publicar2.outcome == 'failure'
+        uses: actions/deploy-pages@v4

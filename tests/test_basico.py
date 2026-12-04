@@ -234,3 +234,15 @@ def test_tiempo_pronostico():
     assert [x["fecha"] for x in p] == ["2026-12-04", "2026-12-05", "2026-12-06"]
     assert p[0] == {"fecha": "2026-12-04", "estado": "Lluvia", "min": 15.0, "max": 21.5, "lluvia": 80}
     assert p[1]["estado"] == "Tormentas"
+
+
+def test_consumir_rechaza_json_roto(tmp_path):
+    # 4/12: Informado solo consume el JSON de informado-procesamiento y no publica uno que no sirva.
+    import json
+    import pytest
+    from informado.consumir import revisar
+    (tmp_path / "actual.json").write_text(json.dumps({"generado": "2026-12-04T13:00:00+00:00"}), encoding="utf-8")
+    (tmp_path / "notas_semana.json").write_text("[]", encoding="utf-8")
+    (tmp_path / "origen.json").write_text("{}", encoding="utf-8")
+    with pytest.raises(ValueError):
+        revisar(tmp_path)
