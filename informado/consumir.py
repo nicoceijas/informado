@@ -65,6 +65,12 @@ def main():
     TEMAS.mkdir(parents=True, exist_ok=True)
     for f in ("actual.json", "notas_semana.json", "origen.json"):
         shutil.copyfile(carpeta / f, TEMAS / f)
+    # Ids que heredó la corrida (4/12, continuidad de ids): la verificación de procesamiento los usa
+    # para repetirla. Si la corrida no los trae, se borra el viejo para no repetirla con otros.
+    if (carpeta / "ids_anterior.json").exists():
+        shutil.copyfile(carpeta / "ids_anterior.json", TEMAS / "ids_anterior.json")
+    elif (TEMAS / "ids_anterior.json").exists():
+        (TEMAS / "ids_anterior.json").unlink()
     print("nuevo")
 
 
