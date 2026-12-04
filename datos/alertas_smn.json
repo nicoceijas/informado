@@ -1,9 +1,92 @@
 {
- "actualizado": "2026-12-03T22:56:16+00:00",
+ "actualizado": "2026-12-04T00:56:33+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
- "ok": false,
+ "ok": true,
  "amba": [],
- "zonas_vistas": [],
- "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ "zonas_vistas": [
+  "Alto Rio Senguer y alrededores",
+  "Cordillera Chubut Centro y alrededores",
+  "Cordillera Chubut Norte y alrededores",
+  "Cordillera Chubut Sur y alrededores",
+  "Esquel y alrededores"
+ ],
+ "avisos_leidos": 11,
+ "control": {
+  "vigentes": 7,
+  "amba_cualquier_vigencia": 0,
+  "eventos": [
+   [
+    "Viento",
+    "amarilla",
+    [
+     -52.4,
+     -61.0,
+     -51.3,
+     -57.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -38.4,
+     -68.3,
+     -36.0,
+     -67.1
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -37.7,
+     -67.1,
+     -36.0,
+     -65.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -38.9,
+     -67.1,
+     -37.7,
+     -64.5
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -38.9,
+     -67.1,
+     -37.7,
+     -64.5
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -37.7,
+     -67.1,
+     -36.0,
+     -65.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -38.4,
+     -68.3,
+     -36.0,
+     -67.1
+    ]
+   ]
+  ],
+  "enlaces_en_indice": 11
+ }
 }
