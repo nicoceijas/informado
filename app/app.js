@@ -18,6 +18,7 @@ let busqueda = null;     // notas de la semana para buscar temas propios (carga 
 let IND = null;          // indicadores (dólar, riesgo país, inflación)
 let SMN = null;          // alertas oficiales del SMN para el AMBA
 let TIEMPO = null;       // temperatura de la Ciudad y el Gran Buenos Aires
+let TIT = null;          // títulos del titulador (titulos.json de informado-titulos, 4/12)
 let zonaTiempo = 0;      // zona que se está mostrando (rotan)
 // Servicios (4/12, carril chico): el tiempo, las alertas del SMN y los indicadores los publica
 // nicoceijas/informado-servicios en su rama «publicado» y la app los lee de ahí. De respaldo, la rama
@@ -101,6 +102,105 @@ const listaAfuera = () => (ordenSemana() === 'variedad' ? D.semana.afuera_cuota 
 const propuesta = h => contiene(h, listaPropuestos());
 function enSemana(h, c = cur()) { return contiene(h, c.sumados) || (propuesta(h) && !contiene(h, c.quitados)); }
 
+/* ---------- títulos del titulador (4/12, aprobado por Nico) ---------- */
+// La app muestra el título de Qwen (informado-titulos). Si el control lo descartó o todavía no se
+// generó, queda el rótulo automático del agrupador. El rótulo se guarda en h.rotulo para el modo Nico
+// y para los reportes.
+function aplicarTitulos() {
+  const t = (TIT && TIT.titulos) || {};
+  D.historias.forEach(h => {
+    if (h.rotulo === undefined) h.rotulo = h.titulo;
+    h.tit = t[h.id] || null;
+    h.titulo = h.tit && h.tit.titulo ? h.tit.titulo : h.rotulo;
+  });
+}
+
+/* ---------- títulos del titulador: modo Nico (4/12, aprobado por Nico) ---------- */
+// Debajo de cada título, el rótulo automático; en el tema y en la pantalla «Títulos», «Bien» y «Mal».
+// Las marcas quedan en este celular y se mandan juntas como un issue (etiqueta «titulos»).
+const marcasTit = () => leer('marcas_titulos', {});
+const claveMarca = (id, e) => id + ':' + ((e && e.huella) || '');
+function lineaAuto(h, tag = 'span') {
+  if (!esNico() || !h.rotulo) return '';
+  const e = h.tit;
+  const estado = !e ? 'sin título todavía' : !e.titulo ? `descartado por el control: «${e.propuesto}»` : e.desactualizado ? 'por rehacer: cambiaron las notas' : '';
+  return `<${tag} class="auto">Auto: ${esc(h.rotulo)}${estado ? ` · <em>${esc(estado)}</em>` : ''}</${tag}>`;
+}
+function marcasHTML(h, id = h.id) {
+  const e = h.tit;
+  if (!esNico() || !e || !e.propuesto) return '';
+  const m = (marcasTit()[claveMarca(id, e)] || {}).marca;
+  return `<div class="marcas"><button class="btn${m === 'bien' ? ' on' : ''}" data-marcar-titulo="bien" data-hid="${esc(id)}">${ICONO.check}Bien</button><button class="btn${m === 'mal' ? ' on' : ''}" data-marcar-titulo="mal" data-hid="${esc(id)}">✕ Mal</button></div>`;
+}
+function marcarTitulo(id, marca) {
+  const h = H[id] || DE_TEMA[id] || D.historias.find(x => x.id === id), e = h && h.tit;
+  if (!e) return;
+  const ms = marcasTit(), k = claveMarca(id, e);
+  if (ms[k] && ms[k].marca === marca) { delete ms[k]; toast('Marca borrada'); }
+  else {
+    ms[k] = {id, huella: e.huella, marca, titulo: e.titulo || null, propuesto: e.propuesto, control_ok: e.control_ok, rotulo: h.rotulo,
+      seccion: h.seccion, n_notas: h.n_notas, generado: e.generado, marcado: new Date().toISOString(), enviado: null};
+    toast(marca === 'bien' ? 'Marcado: bien' : 'Marcado: mal');
+  }
+  guardar('marcas_titulos', ms);
+  render();
+}
+function enviarMarcas() {
+  const ms = marcasTit(), sin = Object.entries(ms).filter(([, m]) => !m.enviado);
+  if (!sin.length) { toast('No hay marcas sin enviar'); return; }
+  const bien = sin.filter(([, m]) => m.marca === 'bien').length;
+  const lineas = sin.map(([, m]) => `- ${m.marca === 'bien' ? '✅' : '❌'} «${m.titulo || m.propuesto}»${m.titulo ? '' : ' (descartado)'} · auto «${m.rotulo}» · ${m.id}`);
+  const json = JSON.stringify(sin.map(([, m]) => ({id: m.id, huella: m.huella, marca: m.marca, titulo: m.titulo, propuesto: m.propuesto, rotulo: m.rotulo, control_ok: m.control_ok, generado: m.generado, marcado: m.marcado})));
+  const cuerpo = [`**Evaluación de títulos:** ${bien} bien y ${sin.length - bien} mal (${sin.length} en total).`, '', ...lineas, '', '<!-- datos para la revisión diaria -->', '```json', json.replace(/`/g, '\\u0060'), '```'].join('\n');
+  const titulo = `Títulos: ${bien} bien, ${sin.length - bien} mal (${new Date().toLocaleDateString('es-AR', {timeZone: TZ})})`;
+  const base = `https://github.com/${REPO}/issues/new?labels=titulos&title=${encodeURIComponent(titulo)}&body=`;
+  let url = base + encodeURIComponent(cuerpo);
+  if (url.length > 7500) {  // demasiado largo para la dirección: se copia y se pega en GitHub
+    try { navigator.clipboard.writeText(cuerpo); } catch (e) {}
+    url = base + encodeURIComponent('Pegá acá el texto que copió la app (mantené apretado y «Pegar»).');
+    toast('Texto copiado: pegalo en GitHub');
+  }
+  window.open(url, '_blank', 'noopener');
+  const ahora = new Date().toISOString();
+  sin.forEach(([k]) => { ms[k].enviado = ahora; });
+  guardar('marcas_titulos', ms);
+  render();
+}
+function tarjetaTitulo(h, e) {
+  const hora = e && e.generado ? `${diaAR(e.generado) === diaAR(new Date().toISOString()) ? '' : fechaCorta(diaAR(e.generado)) + ' '}${horaCorta(e.generado)}` : '';
+  const ant = e && e.anteriores && e.anteriores[0];
+  const titulo = !e ? `<span class="t">${esc(h.rotulo)}</span><span class="b"><em>Sin título del titulador todavía</em></span>`
+    : e.titulo ? `<span class="t">${esc(e.titulo)}</span>`
+    : `<span class="t" style="text-decoration:line-through">${esc(e.propuesto || '')}</span><span class="b" style="color:var(--colorado)">Descartado: ${esc((e.control_motivos || []).join('; '))}</span>`;
+  return `<div class="hn"><div class="cuerpo"><span class="d"><b>${esc(h.seccion_nombre)}</b> · Nº ${h.puesto} · ${plural(h.n_notas, 'nota', 'notas')}${hora ? ` · ${esc(hora)}` : ''}${e && e.segundos ? ` · ${Math.round(e.segundos)} s` : ''}${e && e.desactualizado ? ' · <em>por rehacer</em>' : ''}</span>
+    ${titulo}${e ? `<span class="b">Auto: ${esc(h.rotulo)}</span>` : ''}${e && e.hecho_central && e.hecho_central !== e.titulo ? `<span class="b">Hecho central: ${esc(e.hecho_central)}</span>` : ''}${ant && (ant.titulo || ant.propuesto) ? `<span class="b">Antes: «${esc(ant.titulo || ant.propuesto)}»</span>` : ''}
+    ${marcasHTML(h)}<a class="leer" href="#tema/${h.id}">Abrir el tema ›</a></div></div>`;
+}
+function vistaTitulos() {
+  if (!esNico()) { location.replace('#guardadas'); return; }
+  const hoy = diaAR(new Date().toISOString());
+  const vis = [...new Set([...(D.semana.propuestos || []), ...(D.hoy.historias || []), ...(D.semana.propuestos_cuota || []), ...(D.semana.afuera || []), ...(D.semana.afuera_cuota || [])])]
+    .map(i => D.historias.find(h => h.id === i)).filter(Boolean);
+  const pend = vis.filter(h => !h.tit || h.tit.desactualizado);
+  const delDia = D.historias.filter(h => h.tit && h.tit.generado && diaAR(h.tit.generado) === hoy && !pend.includes(h)).sort((a, b) => b.tit.generado.localeCompare(a.tit.generado));
+  const antes = vis.filter(h => h.tit && !pend.includes(h) && !delDia.includes(h));
+  const ms = Object.values(marcasTit()), sinEnviar = ms.filter(m => !m.enviado).length;
+  const descHoy = delDia.filter(h => !h.tit.titulo).length;
+  const st = TIT ? TIT.estadisticas : null;
+  const caja = (titulo, lista) => lista.length ? `<h3>${titulo} · ${lista.length}</h3><div class="caja">${lista.map(h => tarjetaTitulo(h, h.tit)).join('')}</div>` : '';
+  app.innerHTML = `<a class="volver" href="#guardadas">${ICONO.atras}Guardadas</a><div class="tt"><h1>Títulos</h1></div>
+  <div class="caja resumen-tit"><div class="hn"><div class="cuerpo">
+    <span class="d"><b>${st ? `${st.visibles_con_titulo} de ${st.visibles}` : '0'}</b> temas visibles con título del titulador · <b>${pend.length}</b> pendientes</span>
+    <span class="d">Hoy: <b>${delDia.length}</b> generados, <b>${descHoy}</b> descartados por el control</span>
+    <span class="d">Tus marcas: <b>${ms.filter(m => m.marca === 'bien').length}</b> bien, <b>${ms.filter(m => m.marca === 'mal').length}</b> mal · ${sinEnviar} sin enviar</span>
+    <span class="b">${TIT ? `Última vuelta del titulador: ${esc(horaCorta(TIT.generado))}, con los temas de las ${esc(horaCorta(TIT.temas_de))}${TIT.temas_de !== D.generado ? ` (la app tiene los de las ${esc(horaCorta(D.generado))})` : ''}.` : 'Todavía no hay títulos publicados.'}${TIT && TIT.errores && TIT.errores.length ? ` ${plural(TIT.errores.length, 'error', 'errores')} del modelo en la última vuelta.` : ''}</span>
+  </div></div></div>
+  <div class="acciones"><button class="btn${sinEnviar ? ' prim' : ''}" data-enviar-marcas>${ICONO.check}Enviar marcas${sinEnviar ? ` (${sinEnviar})` : ''}</button>
+    <a class="btn" href="https://github.com/nicoceijas/informado-titulos/actions/workflows/titular.yml" target="_blank" rel="noopener">Corridas ↗</a></div>
+  ${caja('Pendientes', pend)}${caja('Generados hoy', delDia)}${caja('De días anteriores, todavía en uso', antes)}
+  <p class="aviso">Solo se ve en modo Nico. Las marcas quedan en este celular hasta que las enviás; se vuelve a pedir la marca cuando el título se rehace. Todos los títulos generados, con el rótulo al lado, quedan en <a class="link" href="https://github.com/nicoceijas/informado-titulos/tree/main/registro" target="_blank" rel="noopener">el registro ↗</a>.</p>`;
+}
+
 /* ---------- historias con las uniones del usuario ---------- */
 function prepararHistorias() {
   NOTA = {}; TEMA_DE_NOTA = {};
@@ -149,7 +249,7 @@ const num = h => `<span class="num" aria-label="Puesto ${h.puesto} de la semana"
 const ultimaFecha = h => (h.feed[0] && h.feed[0].eventos[0] && h.feed[0].eventos[0].fecha) || D.generado;
 function filaHistoria(h, {hora = false, conHoy = false, conNum = true, barras = true, bajada = null, boton = ''} = {}) {
   return `<div class="fila"><a href="#tema/${h.id}"><span class="sup">${conNum ? num(h) : ''}${hora ? `<span>${esc(horaCorta(ultimaFecha(h)))}</span>` : ''}${cap(h)}${h.mano ? '<span class="mano">Unido a mano</span>' : ''}</span>
-    <span class="rot">${esc(nombre(h))}</span><span class="baj">${esc(bajada ?? h.ultimo)}</span>${senales(h, conHoy)}${barras ? barritas(h) : ''}</a>
+    <span class="rot">${esc(nombre(h))}</span>${lineaAuto(h)}<span class="baj">${esc(bajada ?? h.ultimo)}</span>${senales(h, conHoy)}${barras ? barritas(h) : ''}</a>
     ${boton}<span class="acc-fila">${boton ? '' : flecha()}${banderaTitulo(h)}</span></div>`;
 }
 const cabecera = () => `<header class="cab"><h1>Informado</h1><span class="marco">Agrupador de noticias · ${activos()} diarios</span></header>`;
@@ -373,7 +473,7 @@ function vistaHistoria(id) {
   const titulo = ui.renombrando
     ? `<div class="renombrar"><input id="nuevo-nombre" type="text" value="${esc(nombre(h))}" aria-label="Nombre del tema"><button class="btn" data-guardar-nombre>Listo</button></div>
        <p class="meta" style="margin:0 0 6px">El nombre queda en este celular. Automático: «${esc(h.titulo)}»${nombre(h) !== h.titulo ? ' · <button class="como" data-nombre-auto style="padding:0">volver al automático</button>' : ''}</p>`
-    : `<div class="tt"><h1>${esc(nombre(h))}</h1><button class="lapiz" data-renombrar aria-label="Cambiar el nombre del tema">${ICONO.lapiz}</button><button class="compartir" data-compartir-tema="${h.id}" aria-label="Compartir este tema">${ICONO.compartir}</button><button class="flag" data-reportar-titulo="${h.id}" aria-label="Reportar un error en el nombre de este tema">${ICONO.bandera}</button></div>`;
+    : `<div class="tt"><h1>${esc(nombre(h))}</h1><button class="lapiz" data-renombrar aria-label="Cambiar el nombre del tema">${ICONO.lapiz}</button><button class="compartir" data-compartir-tema="${h.id}" aria-label="Compartir este tema">${ICONO.compartir}</button><button class="flag" data-reportar-titulo="${h.id}" aria-label="Reportar un error en el nombre de este tema">${ICONO.bandera}</button></div>${lineaAuto(h, 'p')}${marcasHTML(h)}`;
   const opciones = ui.uniendo ? HS.filter(x => x.id !== h.id).slice(0, 40) : [];
   const porDiario = {}; notas.forEach(n => { (porDiario[n.diario] = porDiario[n.diario] || []).push(n); });
   const faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !porDiario[k]);
@@ -433,7 +533,9 @@ function panelNicoHTML() {
   const inf = ESTADO_SERV && ESTADO_SERV.inflacion && ESTADO_SERV.inflacion.proxima_publicacion;
   return `<section id="panel-nico"><h3>Estado de Informado</h3>
   <div class="caja">${alarmas.length ? alarmas.map(a => fila('<b style="color:var(--colorado)">Alarma</b>', esc(a))).join('') : fila('<b>Sin alarmas</b>', '')}
-  ${vuelta}${serv}${inf ? fila(`<b>INDEC</b> · próxima inflación: ${esc(fechaCorta(inf.fecha))}`, '') : ''}</div>
+  ${vuelta}${serv}${inf ? fila(`<b>INDEC</b> · próxima inflación: ${esc(fechaCorta(inf.fecha))}`, '') : ''}
+  <a class="hn" href="#titulos" style="text-decoration:none;color:inherit"><div class="cuerpo"><span class="d"><b>Títulos del titulador</b> · ${TIT ? `${TIT.estadisticas.visibles_con_titulo} de ${TIT.estadisticas.visibles} con título${TIT.pendientes.length ? ` · ${TIT.pendientes.length} pendientes` : ''}` : 'todavía no hay títulos'}</span>
+    <span class="b">Compará cada título con el rótulo automático y marcalo «Bien» o «Mal».</span></div>${flecha()}</a></div>
   <p class="aviso">Solo se ve en modo Nico. Corridas: <a class="link" href="https://github.com/nicoceijas/informado/actions" target="_blank" rel="noopener">Informado ↗</a> · <a class="link" href="https://github.com/nicoceijas/informado-servicios/actions" target="_blank" rel="noopener">servicios ↗</a></p></section>`;
 }
 async function cargarCadena() {
@@ -497,7 +599,7 @@ async function compartirContenido(titulo, texto) {
 const TIPOS = {
   nota: ['No pertenece a este tema', 'Está en la sección equivocada', 'Es una nota de servicio (clima, dólar, horarios…)', 'Está repetida', 'Otro'],
   tema: ['El nombre está mal', 'Mezcla asuntos distintos', 'Debería unirse con otro tema', 'No es un tema (servicio o poca importancia)', 'Está en la sección equivocada', 'Otro'],
-  titulo: ['El nombre está mal', 'Toma una reacción y no el hecho', 'Está cortado o no se entiende', 'Otro'],
+  titulo: ['El nombre está mal', 'Toma una reacción y no el hecho', 'Dice algo que no pasó', 'Está cortado o no se entiende', 'Otro'],
   aviso: ['No afecta el tránsito ni el transporte', 'El día o el estado están mal', 'Está repetido', 'Otro'],
 };
 const esNico = () => leer('modo_nico', false) === true;
@@ -531,7 +633,7 @@ function abrirReporte(sobre, id) {
   const titulo = h ? nombre(h) : (g ? g.titulo : '');
   const sobreTxt = sobre === 'aviso' ? `${p.estado} · ${p.quien} · ${nombreDiario(n.diario)}: ${n.titulo}`
     : sobre === 'nota' ? `${nombreDiario(n.diario)}: ${n.titulo}`
-    : sobre === 'titulo' ? `«${titulo}»${titulo !== h.titulo ? ` · el automático es «${h.titulo}»` : ''}` : titulo;
+    : sobre === 'titulo' ? `«${titulo}»${esNico() && h.rotulo && h.rotulo !== titulo ? ` · rótulo automático: «${h.rotulo}»` : ''}` : titulo;
   const nico = esNico();
   abrirHoja(`<h3>${{nota: 'Error con esta nota', tema: 'Error con este tema', titulo: 'Error con el nombre del tema', aviso: 'Error con este aviso'}[sobre]}</h3>
     <p class="sobre">${esc(sobreTxt)}</p>
@@ -545,7 +647,9 @@ function armarDatos(tipo, comentario) {
   const {sobre, h, n, g, p} = reporte;
   return {id: nuevoId(), sobre, tipo, comentario,
     aviso_estado: p ? p.estado : null, aviso_quien: p ? p.quien : null, aviso_fecha: p ? p.fecha : null,
-    historia_id: h ? h.id : (g ? g.id : null), historia_titulo: h ? nombre(h) : (g ? g.titulo : null), rotulo_automatico: h ? h.titulo : null,
+    historia_id: h ? h.id : (g ? g.id : null), historia_titulo: h ? nombre(h) : (g ? g.titulo : null), rotulo_automatico: h ? (h.rotulo || h.titulo) : null,
+    // 4/12: el título que puso el titulador (null si se ve el rótulo) y el que propuso aunque lo haya descartado el control.
+    titulo_titulador: h && h.tit ? h.tit.titulo || null : null, titulo_propuesto: h && h.tit ? h.tit.propuesto || null : null,
     temas: h ? h.temas : (g ? g.temas || [] : []), puesto: h ? h.puesto : null,
     seccion: h ? h.seccion : (g ? g.seccion : null), seccion_nombre: h ? h.seccion_nombre : (g ? g.seccion_nombre : null),
     nota_id: n ? n.id : null, nota_titulo: n ? n.titulo : null, nota_url: n ? n.url : null, diario: n ? n.diario : null,
@@ -570,7 +674,9 @@ function abrirIssue(d) {
   const de = d.reportado_por || null;
   const lineaSobre = d.sobre === 'aviso' ? `Aviso de «Antes de salir»: ${d.aviso_estado} · ${d.aviso_quien}\nNota: ${nombreDiario(d.diario)} · ${d.nota_titulo}\n${d.nota_url}`
     : d.sobre === 'nota' ? `Nota: ${nombreDiario(d.diario)} · ${d.nota_titulo}\n${d.nota_url}`
-    : d.sobre === 'titulo' ? `Nombre automático: «${d.rotulo_automatico}»${d.historia_titulo !== d.rotulo_automatico ? ` (en el celular figuraba «${d.historia_titulo}»)` : ''}` : '';
+    : d.sobre === 'titulo' ? (d.titulo_titulador || d.titulo_propuesto
+      ? `Título del titulador: «${d.titulo_titulador || d.titulo_propuesto}»${d.titulo_titulador ? '' : ' (lo descartó el control)'}\nRótulo automático: «${d.rotulo_automatico}»${d.historia_titulo !== (d.titulo_titulador || d.rotulo_automatico) ? `\nEn el celular figuraba «${d.historia_titulo}»` : ''}`
+      : `Nombre automático: «${d.rotulo_automatico}»${d.historia_titulo !== d.rotulo_automatico ? ` (en el celular figuraba «${d.historia_titulo}»)` : ''}`) : '';
   const json = JSON.stringify(d, null, 1).replace(/`/g, '\\u0060');
   const cuerpo = [`**${d.tipo}**`, '', de ? `Reportado por: ${de} (lo revisó y lo subió Nico)` : '', lineaSobre,
     `Tema: ${d.historia_titulo || '—'}${d.puesto ? ` (Nº ${d.puesto}, ${d.seccion_nombre})` : ''}`, '',
@@ -638,7 +744,7 @@ function terminarEnvio() {
 /* --- cargar los reportes recibidos (celular de Nico) --- */
 const CAMPOS = ['id', 'sobre', 'tipo', 'comentario', 'historia_id', 'historia_titulo', 'rotulo_automatico', 'temas', 'puesto', 'seccion', 'seccion_nombre',
   'nota_id', 'nota_titulo', 'nota_url', 'diario', 'datos_generados', 'semana', 'enviado', 'reportado_por',
-  'aviso_estado', 'aviso_quien', 'aviso_fecha'];
+  'aviso_estado', 'aviso_quien', 'aviso_fecha', 'titulo_titulador', 'titulo_propuesto'];
 function leerPaquete(texto) {
   const i = texto.indexOf('{'), j = texto.lastIndexOf('}');
   if (i < 0 || j < i) throw new Error('No encontré reportes en ese texto.');
@@ -820,6 +926,8 @@ app.addEventListener('click', e => {
   if ('abrir' in ds) { const f = el.parentElement; const ab = f.classList.toggle('abierta'); el.setAttribute('aria-expanded', ab); return; }
   if ('ev' in ds) { el.parentElement.classList.toggle('abierta'); return; }
   if (ds.orden) { guardar('orden_semana', ds.orden); recargar(); return; }
+  if (ds.marcarTitulo) { marcarTitulo(ds.hid, ds.marcarTitulo); return; }
+  if ('enviarMarcas' in ds) { enviarMarcas(); return; }
   if (ds.filtro !== undefined) { ui[ds.cual === 'filtroHoy' ? 'filtroHoy' : 'filtro'] = ds.filtro || null; recargar(); return; }
   if (ds.v) { ui.vistaTema = ds.v; recargar(); return; }
   if (ds.compartirTema) { const h = H[ds.compartirTema] || DE_TEMA[ds.compartirTema]; if (h) compartirContenido('Informado · ' + nombre(h), textoTema(h)); return; }
@@ -888,7 +996,7 @@ function render() {
   // Diseño «Póster» en prueba (4/12, poster.js): si está prendido en este celular, dibuja él.
   if (window.Poster && Poster.activo() && Poster.render(vista, arg)) return;
   if (vista !== 'tema') { ui.renombrando = false; ui.uniendo = false; }
-  const nav = {hoy: 'hoy', antes: 'hoy', semana: 'semana', proximos: 'semana', tema: 'semana', buscar: 'semana', guardadas: 'guardadas', reportes: 'guardadas'}[vista] || 'hoy';
+  const nav = {hoy: 'hoy', antes: 'hoy', semana: 'semana', proximos: 'semana', tema: 'semana', buscar: 'semana', guardadas: 'guardadas', reportes: 'guardadas', titulos: 'guardadas'}[vista] || 'hoy';
   document.querySelectorAll('.barra a').forEach(a => { if (a.dataset.vista === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   // Direcciones viejas (Temas, Armá, modo lectura) llevan a la Semana.
   if (['temas', 'curar', 'leer'].includes(vista)) { location.replace('#semana'); return; }
@@ -898,6 +1006,7 @@ function render() {
   else if (vista === 'tema') vistaHistoria(arg);
   else if (vista === 'guardadas') vistaGuardadas();
   else if (vista === 'reportes') vistaReportes();
+  else if (vista === 'titulos') vistaTitulos();
   else if (vista === 'buscar') vistaBuscar(decodeURIComponent(arg || ''));
   else vistaHoy();
   actualizarPildora();
@@ -911,7 +1020,9 @@ async function iniciar() {
   try {
     const r = await fetch('datos/actual.json', {cache: 'no-cache'});
     D = await r.json();
-    await Promise.all([cargarServicios(false), cargarTiempo()]);
+    const [tit] = await Promise.all([pedir('datos/titulos.json'), cargarServicios(false), cargarTiempo()]);
+    TIT = tit && tit.titulos ? tit : null;
+    aplicarTitulos();
     prepararHistorias();
     render();
   } catch (e) {

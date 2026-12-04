@@ -295,3 +295,29 @@ def test_servicios_elige_el_mas_nuevo(tmp_path):
     assert elegir("indicadores.json", [a, b]) == b
     b.write_text("roto", encoding="utf-8")
     assert elegir("indicadores.json", [a, b, tmp_path / "no.json"]) == a
+
+
+def test_consumir_titulos(tmp_path, monkeypatch):
+    """Títulos del titulador (4/12): copia el bueno, rechaza el roto y nunca vuelve atrás."""
+    import json
+    from informado import consumir_titulos as ct
+    destino = tmp_path / "datos" / "titulos.json"
+    monkeypatch.setattr(ct, "DESTINO", destino)
+    pub = tmp_path / "pub"
+    pub.mkdir()
+
+    def correr(contenido):
+        (pub / "titulos.json").write_text(contenido if isinstance(contenido, str) else json.dumps(contenido))
+        monkeypatch.setattr("sys.argv", ["x", str(pub)])
+        import io, contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            ct.main()
+        return buf.getvalue().strip()
+
+    bueno = {"generado": "2026-12-04T22:00:00+00:00", "temas_de": "x", "estadisticas": {}, "pendientes": [], "titulos": {"a": {"titulo": "Pasó algo"}}}
+    assert correr("{roto").startswith("rechazado")
+    assert correr(bueno) == "nuevo" and destino.exists()
+    assert correr(bueno) == "igual"
+    assert correr({**bueno, "generado": "2026-12-04T21:00:00+00:00"}).startswith("rechazado")
+    assert correr({k: v for k, v in bueno.items() if k != "titulos"}).startswith("rechazado")

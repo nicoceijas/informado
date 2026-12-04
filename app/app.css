@@ -242,3 +242,10 @@ body.con-pildora .toast{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 .afuera summary .tx{display:grid}
 .afuera summary small{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* Títulos del titulador, solo en modo Nico (4/12) */
+.auto{display:block;color:var(--mute);font-size:13px;line-height:1.35;margin:2px 0 4px}
+.auto em{font-style:normal;color:var(--colorado)}
+p.auto{margin:-4px 0 8px}
+.marcas{display:flex;gap:8px;margin:6px 0 10px}
+.marcas .btn{min-height:38px;padding:6px 12px;font-size:13.5px}
+.resumen-tit .d{display:block;margin-bottom:2px}

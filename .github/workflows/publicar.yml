@@ -12,6 +12,8 @@ name: Publicar (temas de informado-procesamiento)
 # Desde el 4/12 (pedido de Nico) es el único que publica Pages. Además:
 #   - copia a la página, como respaldo, el tiempo, las alertas y los indicadores más nuevos que sirvan
 #     (los publica nicoceijas/informado-servicios; la app los lee de ahí directo);
+#   - copia los títulos que publica nicoceijas/informado-titulos (informado/consumir_titulos.py,
+#     4/12); si llegan títulos nuevos sin temas nuevos, también publica la app;
 #   - registra cada vuelta en datos/cadena.jsonl (informado/cadena.py);
 #   - calcula la alarma y abre o cierra el issue «Alarma: cadena de temas».
 on:
@@ -23,6 +25,7 @@ on:
     paths:
       - "app/**"
       - "informado/consumir.py"
+      - "informado/consumir_titulos.py"
       - "informado/cadena.py"
       - "informado/servicios.py"
       - ".github/workflows/publicar.yml"
@@ -50,6 +53,8 @@ jobs:
           ref: main
       - name: Traer el JSON publicado por informado-procesamiento
         run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-procesamiento /tmp/publicado
+      - name: Traer los títulos publicados por informado-titulos
+        run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-titulos /tmp/titulos || mkdir -p /tmp/titulos
       - name: Traer lo publicado por informado-servicios
         run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-servicios /tmp/servicios || mkdir -p /tmp/servicios
       - name: Revisar y guardar
@@ -60,6 +65,13 @@ jobs:
           case "$RESULTADO" in
             nuevo) echo "PUBLICAR=si" >> "$GITHUB_ENV" ;;
             rechazado*) echo "::warning::JSON de informado-procesamiento rechazado: $RESULTADO. La app sigue con el último bueno." ;;
+          esac
+          TITULOS=$(python3 -m informado.consumir_titulos /tmp/titulos)
+          echo "Títulos: $TITULOS"
+          echo "TITULOS=$TITULOS" >> "$GITHUB_ENV"
+          case "$TITULOS" in
+            nuevo) echo "PUBLICAR=si" >> "$GITHUB_ENV" ;;
+            rechazado*) echo "::warning::titulos.json de informado-titulos rechazado: $TITULOS. La app sigue con los últimos títulos buenos." ;;
           esac
           if [ "${{ github.event_name }}" = "push" ]; then echo "PUBLICAR=si" >> "$GITHUB_ENV"; fi
       - name: Registrar la vuelta en la cadena
@@ -74,7 +86,9 @@ jobs:
           git config user.name "informado-bot"
           git config user.email "informado-bot@users.noreply.github.com"
           git add datos/temas/ datos/cadena.jsonl 2>/dev/null || git add datos/temas/
-          if [ "$PUBLICAR" = si ]; then
+          if [ "$PUBLICAR" = si ] && [ "$RESULTADO" != nuevo ] && [ "$TITULOS" = nuevo ]; then
+            git commit -q -m "Títulos: $(python3 -c 'import json;print(json.load(open("datos/temas/titulos.json"))["generado"])') (de informado-titulos)" || echo "sin cambios"
+          elif [ "$PUBLICAR" = si ]; then
             git commit -q -m "Temas: recolección $(python3 -c 'import json;print(json.load(open("datos/temas/origen.json"))["recoleccion_fin"])') (de informado-procesamiento)" || echo "sin cambios"
           else
             git commit -q -m "Cadena: JSON de informado-procesamiento rechazado" || echo "sin cambios"
@@ -92,6 +106,7 @@ jobs:
           mkdir -p _sitio/datos
           cp app/* _sitio/
           cp datos/temas/actual.json datos/temas/notas_semana.json _sitio/datos/
+          [ -f datos/temas/titulos.json ] && cp datos/temas/titulos.json _sitio/datos/ || true
           # Respaldo de los servicios: el más nuevo que sirva entre informado-servicios y datos/ de acá.
           python3 -m informado.servicios /tmp/servicios _sitio/datos
           # Últimas 50 vueltas de la cadena, para el panel del modo Nico.
