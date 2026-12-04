@@ -38,3 +38,20 @@ El JSON del reporte trae `sobre`: `nota`, `tema`, `titulo` (error en el nombre a
 - De cada nota se guarda título, bajada breve, fecha, sección y enlace. Nunca el cuerpo de la nota, y nada que saltee muros de pago.
 - El estado, las decisiones y los pendientes están en `ESTADO.md`. Leelo al empezar y actualizalo al terminar.
 - **Desde el 4/12, los temas los arma `nicoceijas/informado-procesamiento`** (paquete `agrupador/`: temas, historias y avisos), en sus propias máquinas. Informado no ejecuta ese código: solo consume el JSON que procesamiento publica en su rama `publicado` (workflow «Publicar», `informado/consumir.py`). Los cambios al agrupador se hacen allá, no en este repositorio. La configuración (`config/`) sigue acá.
+
+## 3. Mapa de repositorios (4/12)
+
+Cada pieza corre en sus propias máquinas y le pasa a la siguiente un archivo con formato acordado (`docs/formato.md` de `informado-procesamiento`). Cada pieza se cambia en su repositorio.
+
+| Repositorio | Qué hace | Publica |
+|---|---|---|
+| `informado` | Recolector y clasificador (por ahora), «Publicar» (el **único** que publica Pages) y la app | `datos/notas/`, `datos/cadena.jsonl`, Pages |
+| `informado-procesamiento` | Agrupador: temas, historias y avisos | rama `publicado`: `actual.json`, `notas_semana.json`, `origen.json` |
+| `informado-servicios` | **Carril chico:** el tiempo y las alertas del SMN (cada 10 min), el dólar (cada 30 min, lunes a viernes de 10 a 15:30), el riesgo país (una vez por día desde las 6) y la inflación (según el calendario del INDEC, con la provisoria de los diarios) | rama `publicado`: `tiempo.json`, `alertas_smn.json`, `indicadores.json`, `estado.json` |
+| `informado-titulos` | Titulador (prueba, no conectado) | — |
+
+- **Cadena de temas:** «Recolectar» guarda las notas y avisa a procesamiento → «Procesar» publica el JSON y avisa a Informado → «Publicar» lo revisa, publica Pages y registra la vuelta en `datos/cadena.jsonl` (`informado/cadena.py`). Los avisos usan la clave `INFORMADO_AVISOS`; si fallan, cada lado revisa cada 30 minutos y queda una advertencia en la corrida.
+- **Servicios:** la app los lee directo de la rama `publicado` de `informado-servicios`, con la copia de la página como respaldo (siempre gana el más nuevo). Mientras se comprueba que servicios da lo mismo, «Recolectar» y `tiempo.yml` siguen midiendo acá como respaldo.
+- **Inflación provisoria (aprobada por Nico el 4/12):** el día del INDEC, desde las 16, se toma de los títulos y bajadas de las notas si al menos 3 diarios coinciden. Se muestra «Provisorio» hasta que llega el dato oficial. Cambiar esta regla es un cambio de criterio.
+- **Alarmas:** los issues «Alarma: cadena de temas» (acá) y «Alarma: servicios» (en `informado-servicios`), etiqueta `alarma`, los abre y los cierra el workflow solo. No son reportes: la tarea de errores no los toca.
+- **Calendario del INDEC:** `config/servicios.yaml` de `informado-servicios`. Actualizarlo con fechas ya publicadas por el INDEC es mantenimiento: se puede hacer sin consultar, informándolo.
