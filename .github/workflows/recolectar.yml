@@ -1,4 +1,4 @@
-name: Recolectar y publicar
+name: Recolectar
 
 on:
   schedule:
@@ -7,16 +7,16 @@ on:
   push:
     branches: [main]
     paths:
-      - "informado/**"
+      - "informado/recolectar.py"
+      - "informado/clasificar.py"
+      - "informado/texto.py"
       - "config/**"
-      - "app/**"
       - ".github/workflows/recolectar.yml"
   workflow_dispatch:
 
+# Desde el 4/12 no publica Pages: lo hace solo «Publicar» (pedido de Nico: una sola publicación).
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: datos
@@ -26,9 +26,6 @@ jobs:
   recolectar:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    environment:
-      name: github-pages
-      url: ${{ steps.publicar.outputs.page_url || steps.publicar2.outputs.page_url || steps.publicar3.outputs.page_url }}
     steps:
       # Siempre desde lo último de main (no desde el commit que disparó la corrida): así cada corrida
       # parte de los datos que guardó la anterior y no choca con ellos al guardar.
@@ -68,6 +65,9 @@ jobs:
       - name: Recolectar
         if: steps.ver.outputs.correr == 'true'
         run: python -m informado.recolectar
+      # Respaldo (4/12): el tiempo, las alertas y los indicadores los mide nicoceijas/informado-servicios a su
+      # ritmo, y la app los lee de ahí. Estos tres pasos quedan unos días como respaldo, hasta comprobar que
+      # servicios da lo mismo; después se sacan.
       - name: Indicadores (dólar, riesgo país, inflación)
         if: steps.ver.outputs.correr == 'true'
         continue-on-error: true   # si una fuente falla, queda el último valor y la corrida sigue
@@ -97,47 +97,18 @@ jobs:
           done
           if [ "$guardado" != si ]; then echo "::error::No se pudieron guardar los datos en el repositorio"; exit 1; fi
       # Los temas los arma nicoceijas/informado-procesamiento (decisión de Nico del 4/12): se le avisa
-      # que hay notas nuevas y, cuando publica el JSON, lanza «Publicar» acá. Mientras tanto, la app
-      # se publica con los indicadores, alertas y tiempo nuevos y los últimos temas buenos.
+      # que hay notas nuevas y, cuando publica el JSON, lanza «Publicar» acá, que publica la app.
       - name: Avisar a informado-procesamiento que hay notas nuevas
         if: steps.ver.outputs.correr == 'true'
         continue-on-error: true   # sin clave, procesamiento lo encuentra en su revisión cada 30 minutos
         env:
           GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
         run: |
-          if [ -z "$GH_TOKEN" ]; then echo "Todavía no está la clave INFORMADO_AVISOS: queda el respaldo cada 30 minutos."; exit 0; fi
-          gh workflow run procesar.yml --repo nicoceijas/informado-procesamiento --ref main && echo "Aviso enviado a informado-procesamiento."
-      - name: Armar sitio
-        if: steps.ver.outputs.correr == 'true'
-        run: |
-          mkdir -p _sitio/datos
-          cp app/* _sitio/
-          cp datos/temas/actual.json datos/temas/notas_semana.json _sitio/datos/
-          if [ -f datos/indicadores.json ]; then cp datos/indicadores.json _sitio/datos/; fi
-          if [ -f datos/alertas_smn.json ]; then cp datos/alertas_smn.json _sitio/datos/; fi
-          if [ -f datos/tiempo.json ]; then cp datos/tiempo.json _sitio/datos/; fi
-      - uses: actions/configure-pages@v5
-        if: steps.ver.outputs.correr == 'true'
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.ver.outputs.correr == 'true'
-        with:
-          path: _sitio
-      # Publicación con reintentos: a veces GitHub todavía no lista el paquete recién subido
-      # («No artifacts named github-pages were found»). Se prueba 3 veces, esperando 15 s y 45 s.
-      - id: publicar
-        if: steps.ver.outputs.correr == 'true'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-      - if: steps.ver.outputs.correr == 'true' && steps.publicar.outcome == 'failure'
-        run: sleep 15
-      - id: publicar2
-        if: steps.ver.outputs.correr == 'true' && steps.publicar.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-      - if: steps.ver.outputs.correr == 'true' && steps.publicar2.outcome == 'failure'
-        run: sleep 45
-      - id: publicar3
-        if: steps.ver.outputs.correr == 'true' && steps.publicar2.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+          # Si el aviso falla, la corrida sigue (procesamiento revisa cada 30 minutos), pero queda una advertencia
+          # visible (4/12): antes fallaba en silencio.
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Falta la clave INFORMADO_AVISOS: queda el respaldo cada 30 minutos."; exit 0; fi
+          for i in 1 2; do
+            gh workflow run procesar.yml --repo nicoceijas/informado-procesamiento --ref main && { echo "Aviso enviado a informado-procesamiento."; exit 0; }
+            sleep 20
+          done
+          echo "::warning::No se pudo avisar a informado-procesamiento (¿venció la clave INFORMADO_AVISOS?). Queda el respaldo cada 30 minutos."

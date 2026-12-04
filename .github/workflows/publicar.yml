@@ -8,6 +8,12 @@ name: Publicar (temas de informado-procesamiento)
 #
 # Lo lanza informado-procesamiento apenas publica (clave INFORMADO_AVISOS). De respaldo, mira cada
 # 30 minutos si hay algo nuevo. También publica cuando cambia la app.
+#
+# Desde el 4/12 (pedido de Nico) es el único que publica Pages. Además:
+#   - copia a la página, como respaldo, el tiempo, las alertas y los indicadores más nuevos que sirvan
+#     (los publica nicoceijas/informado-servicios; la app los lee de ahí directo);
+#   - registra cada vuelta en datos/cadena.jsonl (informado/cadena.py);
+#   - calcula la alarma y abre o cierra el issue «Alarma: cadena de temas».
 on:
   workflow_dispatch:
   schedule:
@@ -17,12 +23,15 @@ on:
     paths:
       - "app/**"
       - "informado/consumir.py"
+      - "informado/cadena.py"
+      - "informado/servicios.py"
       - ".github/workflows/publicar.yml"
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: datos
@@ -41,22 +50,35 @@ jobs:
           ref: main
       - name: Traer el JSON publicado por informado-procesamiento
         run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-procesamiento /tmp/publicado
+      - name: Traer lo publicado por informado-servicios
+        run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-servicios /tmp/servicios || mkdir -p /tmp/servicios
       - name: Revisar y guardar
         run: |
           RESULTADO=$(python3 -m informado.consumir /tmp/publicado)
           echo "$RESULTADO"
+          echo "RESULTADO=$RESULTADO" >> "$GITHUB_ENV"
           case "$RESULTADO" in
             nuevo) echo "PUBLICAR=si" >> "$GITHUB_ENV" ;;
             rechazado*) echo "::warning::JSON de informado-procesamiento rechazado: $RESULTADO. La app sigue con el último bueno." ;;
           esac
           if [ "${{ github.event_name }}" = "push" ]; then echo "PUBLICAR=si" >> "$GITHUB_ENV"; fi
+      - name: Registrar la vuelta en la cadena
+        run: |
+          case "$RESULTADO" in
+            nuevo|rechazado*) python3 -m informado.cadena registrar --resultado "$RESULTADO" --disparo "${{ github.event_name }}" ;;
+          esac
+          if [ -n "$(git status --porcelain datos/cadena.jsonl)" ]; then echo "GUARDAR=si" >> "$GITHUB_ENV"; fi
       - name: Guardar en el repositorio
-        if: env.PUBLICAR == 'si'
+        if: env.PUBLICAR == 'si' || env.GUARDAR == 'si'
         run: |
           git config user.name "informado-bot"
           git config user.email "informado-bot@users.noreply.github.com"
-          git add datos/temas/
-          git commit -q -m "Temas: recolección $(python3 -c 'import json;print(json.load(open("datos/temas/origen.json"))["recoleccion_fin"])') (de informado-procesamiento)" || echo "sin cambios"
+          git add datos/temas/ datos/cadena.jsonl 2>/dev/null || git add datos/temas/
+          if [ "$PUBLICAR" = si ]; then
+            git commit -q -m "Temas: recolección $(python3 -c 'import json;print(json.load(open("datos/temas/origen.json"))["recoleccion_fin"])') (de informado-procesamiento)" || echo "sin cambios"
+          else
+            git commit -q -m "Cadena: JSON de informado-procesamiento rechazado" || echo "sin cambios"
+          fi
           guardado=no
           for i in 1 2 3; do
             if git pull -q --rebase -X theirs && git push -q; then guardado=si; break; fi
@@ -70,9 +92,10 @@ jobs:
           mkdir -p _sitio/datos
           cp app/* _sitio/
           cp datos/temas/actual.json datos/temas/notas_semana.json _sitio/datos/
-          if [ -f datos/indicadores.json ]; then cp datos/indicadores.json _sitio/datos/; fi
-          if [ -f datos/alertas_smn.json ]; then cp datos/alertas_smn.json _sitio/datos/; fi
-          if [ -f datos/tiempo.json ]; then cp datos/tiempo.json _sitio/datos/; fi
+          # Respaldo de los servicios: el más nuevo que sirva entre informado-servicios y datos/ de acá.
+          python3 -m informado.servicios /tmp/servicios _sitio/datos
+          # Últimas 50 vueltas de la cadena, para el panel del modo Nico.
+          python3 -m informado.cadena sitio --salida _sitio/datos
       - uses: actions/configure-pages@v5
         if: env.PUBLICAR == 'si'
         with:
@@ -98,3 +121,21 @@ jobs:
       - id: publicar3
         if: env.PUBLICAR == 'si' && steps.publicar2.outcome == 'failure'
         uses: actions/deploy-pages@v4
+      - name: Registrar en la cadena si Pages publicó
+        if: always() && env.PUBLICAR == 'si'
+        run: |
+          OK=${{ steps.publicar.outcome == 'success' || steps.publicar2.outcome == 'success' || steps.publicar3.outcome == 'success' }}
+          python3 -m informado.cadena pages --estado "$([ "$OK" = true ] && echo ok || echo fallo)"
+          if [ -n "$(git status --porcelain datos/cadena.jsonl)" ]; then
+            git add datos/cadena.jsonl
+            git commit -q -m "Cadena: Pages $([ "$OK" = true ] && echo publicó || echo falló)"
+            for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+          fi
+      - name: Alarma
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m informado.cadena alarmas --servicios /tmp/servicios/estado.json --resultado "$RESULTADO" > /tmp/alarmas.json
+          cat /tmp/alarmas.json
+          python3 -m informado.alarma --titulo "Alarma: cadena de temas" --estado /tmp/alarmas.json

@@ -19,18 +19,35 @@ let IND = null;          // indicadores (dólar, riesgo país, inflación)
 let SMN = null;          // alertas oficiales del SMN para el AMBA
 let TIEMPO = null;       // temperatura de la Ciudad y el Gran Buenos Aires
 let zonaTiempo = 0;      // zona que se está mostrando (rotan)
-// El tiempo se mide cada 10 minutos y se guarda en la rama «tiempo» (2/12). La copia de la página (cada 2 h) es el respaldo.
+// Servicios (4/12, carril chico): el tiempo, las alertas del SMN y los indicadores los publica
+// nicoceijas/informado-servicios en su rama «publicado» y la app los lee de ahí. De respaldo, la rama
+// «tiempo» de este repositorio (mientras siga corriendo) y la copia de la página. Siempre gana el más nuevo.
+const SERV = 'https://raw.githubusercontent.com/nicoceijas/informado-servicios/publicado/';
 const TIEMPO_VIVO = 'https://raw.githubusercontent.com/' + REPO + '/tiempo/tiempo.json';
+let ESTADO_SERV = null;  // estado de los servicios: cuándo anduvo cada uno y sus alarmas (panel del modo Nico)
+const pedir = u => fetch(u.startsWith('http') ? u + '?t=' + Date.now() : u, {cache: 'no-store'}).then(x => x.ok ? x.json() : null).catch(() => null);
+const masNuevo = (clave, ...l) => l.filter(x => x && x[clave] && !isNaN(new Date(x[clave]))).sort((x, y) => new Date(y[clave]) - new Date(x[clave]))[0] || null;
 async function cargarTiempo() {
-  const pedir = u => fetch(u, {cache: 'no-store'}).then(x => x.ok ? x.json() : null).catch(() => null);
-  const [vivo, pagina] = await Promise.all([pedir(TIEMPO_VIVO + '?t=' + Date.now()), pedir('datos/tiempo.json')]);
-  const nuevo = [vivo, pagina, TIEMPO].filter(x => x && x.actualizado).sort((x, y) => new Date(y.actualizado) - new Date(x.actualizado))[0];
+  const [serv, vivo, pagina] = await Promise.all([pedir(SERV + 'tiempo.json'), pedir(TIEMPO_VIVO), pedir('datos/tiempo.json')]);
+  const nuevo = masNuevo('actualizado', serv, vivo, pagina, TIEMPO);
   if (nuevo) TIEMPO = nuevo;
   const el = document.getElementById('tiempo');
   if (el && !el.contains(document.activeElement)) { el.innerHTML = tiempoInterior(); mostrarZona(zonaTiempo); }
 }
-setInterval(cargarTiempo, 5 * 60000);
-document.addEventListener('visibilitychange', () => { if (!document.hidden && D) cargarTiempo(); });
+async function cargarServicios(repintar = true) {
+  const [ind, indPag, smn, smnPag, est, estPag] = await Promise.all([pedir(SERV + 'indicadores.json'), pedir('datos/indicadores.json'),
+    pedir(SERV + 'alertas_smn.json'), pedir('datos/alertas_smn.json'), pedir(SERV + 'estado.json'), pedir('datos/servicios_estado.json')]);
+  IND = masNuevo('generado', ind, indPag, IND);
+  SMN = masNuevo('actualizado', smn, smnPag, SMN);
+  ESTADO_SERV = masNuevo('actualizado', est, estPag, ESTADO_SERV);
+  if (!repintar) return;
+  const a = document.getElementById('alerta-smn'), n = document.getElementById('nums'), p = document.getElementById('panel-nico');
+  if (a) a.innerHTML = alertaSMN();
+  if (n) n.innerHTML = numsHTML();
+  if (p) p.outerHTML = panelNicoHTML();
+}
+setInterval(() => { cargarTiempo(); cargarServicios(); }, 5 * 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && D) { cargarTiempo(); cargarServicios(); } });
 const ui = {filtro: null, filtroHoy: null, vistaTema: 'historia', afuera: false, renombrando: false, uniendo: false};
 const app = document.getElementById('app');
 
@@ -232,14 +249,15 @@ function indicadores() {
   const {dolar: d, riesgo_pais: r, inflacion: i} = IND, out = [];
   if (d) out.push({n: 'Dólar BNA', v: pesos(d.venta), s: `venta · compra ${pesos(d.compra)}`, f: fuenteCorta(d.fuente), fecha: fechaCorta(d.fecha), u: d.url, viejo: d.actualizado === false});
   if (r) out.push({n: 'Riesgo país', v: Number(r.valor).toLocaleString('es-AR'), s: 'puntos básicos', f: fuenteCorta(r.fuente), fecha: fechaCorta(r.fecha), u: r.url, viejo: r.actualizado === false});
-  if (i) out.push({n: 'Inflación', v: String(i.valor).replace('.', ',') + '%', s: `mensual · ${i.mes_nombre || i.mes}`, f: fuenteCorta(i.fuente), fecha: i.mes_nombre || i.mes, u: i.url, viejo: i.actualizado === false});
+  // Inflación provisoria (4/12): el día del INDEC, tomada de los diarios hasta que llega el dato oficial.
+  if (i) out.push({n: 'Inflación', v: String(i.valor).replace('.', ',') + '%', s: `mensual · ${i.mes_nombre || i.mes}`, f: i.provisorio ? `Provisorio · ${(i.diarios || []).length} diarios` : fuenteCorta(i.fuente), fecha: i.mes_nombre || i.mes, u: i.url, viejo: i.actualizado === false});
   return out;
 }
 const numsHTML = () => { const l = indicadores(); return l.length ? `<div class="nums">${l.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>${esc(x.n)}</span><b>${esc(x.v)}</b><small class="${x.viejo ? 'viejo' : ''}">${esc(x.f)} ↗</small></a>`).join('')}</div>` : ''; };
 function cajaAntes() {
   const c = avisosCerca(), urg = c.filter(p => p.estado !== 'Sin paro'), p0 = urg[0] || c[0];
   return `<section class="cajaav"><div class="av-fila"><a href="#antes"><span class="tx"><b>Antes de salir</b><span>${p0 ? `<span class="tag${p0.estado === 'Sin paro' ? ' ok' : ''}">${esc(p0.estado)}</span>${esc(tituloAviso(p0))}` : 'No hay cortes ni problemas en el transporte anunciados para hoy y mañana.'}</span></span>
-    <span class="contador"><b>${c.length}</b>${c.length === 1 ? 'aviso' : 'avisos'}</span>${flecha()}</a>${p0 ? banderaAviso(p0, 'flag clara') : ''}</div>${numsHTML()}</section>`;
+    <span class="contador"><b>${c.length}</b>${c.length === 1 ? 'aviso' : 'avisos'}</span>${flecha()}</a>${p0 ? banderaAviso(p0, 'flag clara') : ''}</div><div id="nums" style="display:contents">${numsHTML()}</div></section>`;
 }
 function regla24() {
   const ahora = horaCorta(new Date().toISOString()), pct = (+ahora.slice(0, 2) * 60 + +ahora.slice(3, 5)) / 1440 * 100;
@@ -254,7 +272,7 @@ function vistaHoy() {
   const secs = Object.keys(D.secciones).filter(s => agenda.some(h => h.seccion === s));
   if (ui.filtroHoy && !secs.includes(ui.filtroHoy)) ui.filtroHoy = null;
   const l = agenda.filter(h => !ui.filtroHoy || h.seccion === ui.filtroHoy);
-  app.innerHTML = `${cabecera()}${alertaSMN()}${tiempoHTML()}${cajaAntes()}
+  app.innerHTML = `${cabecera()}<div id="alerta-smn" style="display:contents">${alertaSMN()}</div>${tiempoHTML()}${cajaAntes()}
   <section class="d24"><div class="top"><b>Hoy</b><span>${esc(fechaLarga(D.hoy.fecha))} · lo que está en la agenda de los diarios en estas 24 horas</span></div>${regla24()}
     <div class="pie24">Se actualiza cada 2 horas · última actualización: ${esc(horaCorta(D.generado))} (${esc(hace(D.generado))})</div></section>
   ${chipsHTML(secs, ui.filtroHoy, 'filtroHoy')}
@@ -395,6 +413,36 @@ function vistaGuardado(id) {
 }
 
 /* ---------- Guardadas ---------- */
+/* ---------- panel del modo Nico (4/12): estado de la cadena y de los servicios ---------- */
+let CADENA = null;   // últimas vueltas de la cadena de temas (datos/cadena.json, lo escribe «Publicar»)
+const NOMBRE_SERV = {tiempo: 'El tiempo', alertas: 'Alertas del SMN', dolar: 'Dólar', riesgo_pais: 'Riesgo país', inflacion: 'Inflación', inflacion_diarios: 'Inflación (diarios)'};
+function alarmasApp() {
+  const out = ((ESTADO_SERV && ESTADO_SERV.alarmas) || []).map(a => a.texto);
+  if (D && Date.now() - new Date(D.generado) > 150 * 60000) out.push(`Los temas son de las ${horaCorta(D.generado)} (${hace(D.generado)}).`);
+  if (!ESTADO_SERV) out.push('No se pudo leer el estado de los servicios.');
+  else if (Date.now() - new Date(ESTADO_SERV.actualizado) > 30 * 60000) out.push(`Los servicios no se actualizan desde las ${horaCorta(ESTADO_SERV.actualizado)}.`);
+  return out;
+}
+function panelNicoHTML() {
+  if (!esNico()) return '';
+  const u = (CADENA || []).filter(l => l.resultado === 'nuevo').slice(-1)[0], alarmas = alarmasApp(), v = u && u.visibilidad;
+  const fila = (titulo, texto) => `<div class="hn"><div class="cuerpo"><span class="d">${titulo}</span>${texto ? `<span class="b">${texto}</span>` : ''}</div></div>`;
+  const vuelta = u ? fila(`<b>Última vuelta</b> · recolección ${esc(horaCorta(u.recoleccion_fin))} → en la app ${esc(horaCorta(u.pages_hora || u.registrado))}${u.demora_min != null ? ` (${u.demora_min} min)` : ''}`,
+    `${u.procesamiento_disparo === 'respaldo' || u.publicar_disparo === 'schedule' ? 'Un aviso no llegó: actuó el respaldo de 30 minutos.' : 'Los avisos llegaron.'}${u.pages === 'fallo' ? ' Pages falló.' : ''}${v ? ` De ${v.notas_semana} notas de la semana, ${v.en_temas} están en temas, ${v.en_hoy} en Hoy y ${v.en_semana} en la Semana.` : ''}`) : '';
+  const serv = ESTADO_SERV ? Object.entries(ESTADO_SERV.servicios || {}).map(([k, s]) => fila(`<b>${esc(NOMBRE_SERV[k] || k)}</b> · ${s.ok ? `dato bueno ${esc(hace(s.ok))}` : 'sin dato bueno'}`, s.error ? esc(String(s.error).slice(0, 140)) : '')).join('') : '';
+  const inf = ESTADO_SERV && ESTADO_SERV.inflacion && ESTADO_SERV.inflacion.proxima_publicacion;
+  return `<section id="panel-nico"><h3>Estado de Informado</h3>
+  <div class="caja">${alarmas.length ? alarmas.map(a => fila('<b style="color:var(--colorado)">Alarma</b>', esc(a))).join('') : fila('<b>Sin alarmas</b>', '')}
+  ${vuelta}${serv}${inf ? fila(`<b>INDEC</b> · próxima inflación: ${esc(fechaCorta(inf.fecha))}`, '') : ''}</div>
+  <p class="aviso">Solo se ve en modo Nico. Corridas: <a class="link" href="https://github.com/nicoceijas/informado/actions" target="_blank" rel="noopener">Informado ↗</a> · <a class="link" href="https://github.com/nicoceijas/informado-servicios/actions" target="_blank" rel="noopener">servicios ↗</a></p></section>`;
+}
+async function cargarCadena() {
+  const c = await pedir('datos/cadena.json');
+  if (c) CADENA = c;
+  const el = document.getElementById('panel-nico');
+  if (el) el.outerHTML = panelNicoHTML();
+}
+
 function vistaGuardadas() {
   const g = guardadas(), fij = fijadas();
   const temas = Object.values(g.temas).sort((a, b) => b.guardado.localeCompare(a.guardado));
@@ -402,7 +450,7 @@ function vistaGuardadas() {
   const viejas = Object.values(g.notas).sort((a, b) => (b.guardada || '').localeCompare(a.guardada || ''));
   const fila = t => H[t.id] || DE_TEMA[t.id] ? filaHistoria(H[t.id] || DE_TEMA[t.id], {conHoy: true})
     : `<div class="fila"><a href="#tema/${t.id}"><span class="sup"><span class="sec" style="${estiloSec(t.seccion)}">${esc(t.seccion_nombre || '')}</span></span><span class="rot">${esc(t.titulo)}</span><span class="baj">Ya no está en la semana actual</span></a><span class="acc-fila">${flecha()}</span></div>`;
-  app.innerHTML = `${cabecera()}
+  app.innerHTML = `${cabecera()}${panelNicoHTML()}
   <h3 data-modo-nico>Guardadas · ${plural(temas.length, 'tema', 'temas')}</h3>
   ${temas.length ? `<div class="caja">${temas.map(fila).join('')}</div>` : '<p class="expl">Todavía no guardaste temas. Usá «Guardar» adentro de un tema.</p>'}
   <h3>Temas con notas fijadas · ${conPins.length}</h3>
@@ -411,6 +459,7 @@ function vistaGuardadas() {
       <a class="leer" href="${esc(n.url)}" target="_blank" rel="noopener">Leer en ${esc(nombreDiario(n.diario))} ↗</a></div><span class="acc-fila"><button class="pin on" data-quitar-guardada="${esc(n.id)}" aria-label="Quitar de guardadas">${ICONO.guardar}</button></span></div>`).join('')}</div>` : ''}
   ${reportesGuardadasHTML()}
   <p class="aviso">Todo se guarda en este celular. Las notas se leen siempre en el sitio del diario.</p>`;
+  if (esNico()) cargarCadena();
 }
 
 /* ---------- buscar un tema propio ---------- */
@@ -857,9 +906,7 @@ async function iniciar() {
   try {
     const r = await fetch('datos/actual.json', {cache: 'no-cache'});
     D = await r.json();
-    IND = await fetch('datos/indicadores.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
-    SMN = await fetch('datos/alertas_smn.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).catch(() => null);
-    await cargarTiempo();
+    await Promise.all([cargarServicios(false), cargarTiempo()]);
     prepararHistorias();
     render();
   } catch (e) {

@@ -246,3 +246,52 @@ def test_consumir_rechaza_json_roto(tmp_path):
     (tmp_path / "origen.json").write_text("{}", encoding="utf-8")
     with pytest.raises(ValueError):
         revisar(tmp_path)
+
+
+def test_cadena_visibilidad_y_alarmas(monkeypatch, tmp_path):
+    # 4/12: la cadena deja registro de sí misma y la alarma se calcula en el workflow.
+    import json
+    from datetime import datetime, timezone
+    from informado import cadena as c
+    (tmp_path / "temas").mkdir()
+    monkeypatch.setattr(c, "DATOS", tmp_path)
+    monkeypatch.setattr(c, "REGISTRO", tmp_path / "cadena.jsonl")
+    actual = {"temas": [{"id": "t1", "notas": [{"id": "n1", "diario": "clarin"}, {"id": "n2", "diario": "lanacion"}]},
+                        {"id": "t2", "notas": [{"id": "n3", "diario": "clarin"}]}],
+              "historias": [{"id": "t1", "temas": ["t1"], "hoy": 2, "puesto": 1}, {"id": "t2", "temas": ["t2"], "hoy": 0, "puesto": 2}],
+              "hoy": {"historias": ["t1"]}, "semana": {"propuestos": ["t1", "t2"]}}
+    semana = [{"i": "n1", "d": "clarin"}, {"i": "n2", "d": "lanacion"}, {"i": "n3", "d": "clarin"}, {"i": "n4", "d": "perfil"}]
+    v = c.visibilidad(actual, semana)
+    assert (v["notas_semana"], v["en_temas"], v["en_hoy"], v["en_semana"]) == (4, 3, 2, 3)
+    assert v["por_diario"]["clarin"] == {"semana": 2, "temas": 2, "hoy": 1, "propuesta": 2}
+    assert v["por_diario"]["perfil"]["temas"] == 0
+    ahora = datetime(2026, 12, 4, 18, 0, tzinfo=timezone.utc)
+    origen = {"recoleccion_fin": "2026-12-04T17:00:00+00:00", "procesado": "2026-12-04T17:01:00+00:00", "disparo": "aviso"}
+    (tmp_path / "temas/origen.json").write_text(json.dumps(origen), encoding="utf-8")
+    (tmp_path / "temas/actual.json").write_text(json.dumps(actual), encoding="utf-8")
+    (tmp_path / "temas/notas_semana.json").write_text(json.dumps(semana), encoding="utf-8")
+    (tmp_path / "ultima_recoleccion.json").write_text(json.dumps({"fin": origen["recoleccion_fin"], "fuentes": {
+        "clarin/rss:politica": {"nuevas": 3}, "clarin/home": {"enlaces": 9}, "perfil/rss:x": {"nuevas": 1}}, "totales": {"errores": []}}), encoding="utf-8")
+    linea = c.registrar("nuevo", "workflow_dispatch", ahora)
+    assert linea["notas_nuevas"] == {"clarin": 3, "perfil": 1} and linea["demora_min"] == 60 and linea["pages"] == "pendiente"
+    assert c.pages("ok", ahora) and c.lineas()[-1]["pages"] == "ok"
+    serv = tmp_path / "estado.json"
+    serv.write_text(json.dumps({"actualizado": "2026-12-04T17:55:00+00:00"}), encoding="utf-8")
+    assert c.alarmas(ahora, serv) == []
+    # Tres horas después, sin recolección ni temas nuevos y con servicios parado: alarma.
+    tarde = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
+    assert {a["clave"] for a in c.alarmas(tarde, serv)} == {"recoleccion", "temas", "servicios"}
+    assert "rechazado" in {a["clave"] for a in c.alarmas(ahora, serv, "rechazado: vienen sin temas")}
+    # El mismo rechazo no se registra dos veces seguidas.
+    assert c.registrar("rechazado: x", "schedule", ahora) and c.registrar("rechazado: x", "schedule", ahora) is None
+
+
+def test_servicios_elige_el_mas_nuevo(tmp_path):
+    import json
+    from informado.servicios import elegir
+    a, b = tmp_path / "a.json", tmp_path / "b.json"
+    a.write_text(json.dumps({"generado": "2026-12-04T15:00:00+00:00"}), encoding="utf-8")
+    b.write_text(json.dumps({"generado": "2026-12-04T17:00:00+00:00"}), encoding="utf-8")
+    assert elegir("indicadores.json", [a, b]) == b
+    b.write_text("roto", encoding="utf-8")
+    assert elegir("indicadores.json", [a, b, tmp_path / "no.json"]) == a
