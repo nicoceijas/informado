@@ -529,5 +529,14 @@
   }
 
   window.Poster = {activo, render, cambiar, error};
-  if (activo()) { fuentes(); asegurarRaiz(); base().innerHTML = '<div class="cargando-p anton">Informado</div>'; }
+  // Cada vez que carga Informado, arranca en la apertura «¿Cuánto tiempo tenés?» con el tiempo por defecto
+  // (pedido de Nico del 4/12). Excepción: un enlace compartido a un tema (#tema/ID) abierto desde otra app.
+  if (activo()) {
+    st.pos = 0; st.min = null;
+    sessionStorage.removeItem('poster_pos'); sessionStorage.removeItem('poster_min_sesion');
+    const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0] || {}).type;
+    const enlace = nav === 'navigate' && /^#tema\//.test(location.hash);
+    if (!enlace && location.hash !== '#hoy') history.replaceState(null, '', location.pathname + location.search + '#hoy');
+    fuentes(); asegurarRaiz(); base().innerHTML = '<div class="cargando-p anton">Informado</div>';
+  }
 })();
