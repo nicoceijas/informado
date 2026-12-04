@@ -1,0 +1,13 @@
+{
+ "procesado": "2026-12-04T13:53:01+00:00",
+ "recoleccion_inicio": "2026-12-04T13:27:49+00:00",
+ "recoleccion_fin": "2026-12-04T13:28:51+00:00",
+ "informado_commit": "d3b80b4263ba6ed3916e4a12ffe83b8e4d083e4f",
+ "procesamiento_commit": "4749e278b120140c3e7af5d3a32248c6cc28fd3c",
+ "estadisticas": {
+  "notas_semana": 5168,
+  "grupos": 3329,
+  "temas": 490,
+  "historias": 413
+ }
+}
