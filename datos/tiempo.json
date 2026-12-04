@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-04T05:58:26-03:00",
+ "actualizado": "2026-12-04T07:59:14-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 15.4,
+   "temp": 18.8,
    "estado": "Despejado",
-   "hora": "2026-12-04T05:00:00-03:00",
-   "fuente": "SMN",
-   "url": "https://www.smn.gob.ar",
+   "hora": "2026-12-04T07:45:00-03:00",
+   "fuente": "Open-Meteo",
+   "url": "https://open-meteo.com/",
    "min": 9.4,
    "max": 30.5,
    "fuente_minmax": "SMN",
@@ -18,21 +18,21 @@
      "estado": "Nublado",
      "min": 21.0,
      "max": 30.5,
-     "lluvia": 18
+     "lluvia": 8
     },
     {
      "fecha": "2026-12-06",
      "estado": "Chaparrones",
      "min": 21.2,
      "max": 30.2,
-     "lluvia": 28
+     "lluvia": 25
     },
     {
      "fecha": "2026-12-07",
      "estado": "Llovizna",
      "min": 21.3,
      "max": 33.0,
-     "lluvia": 10
+     "lluvia": 20
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,11 +41,11 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 10.0,
+   "temp": 17.1,
    "estado": "Despejado",
-   "hora": "2026-12-04T05:00:00-03:00",
-   "fuente": "SMN",
-   "url": "https://www.smn.gob.ar",
+   "hora": "2026-12-04T07:45:00-03:00",
+   "fuente": "Open-Meteo",
+   "url": "https://open-meteo.com/",
    "min": 11.6,
    "max": 30.7,
    "fuente_minmax": "SMN",
@@ -55,29 +55,26 @@
      "estado": "Nublado",
      "min": 17.1,
      "max": 31.2,
-     "lluvia": 10
+     "lluvia": 17
     },
     {
      "fecha": "2026-12-06",
      "estado": "Llovizna",
      "min": 20.7,
      "max": 30.3,
-     "lluvia": 37
+     "lluvia": 33
     },
     {
      "fecha": "2026-12-07",
      "estado": "Nublado",
      "min": 19.2,
      "max": 31.3,
-     "lluvia": 25
+     "lluvia": 31
     }
    ],
    "fuente_pronostico": "Open-Meteo",
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [
-  "Open-Meteo caba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Open-Meteo gba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
- ]
+ "errores": []
 }
