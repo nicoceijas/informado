@@ -1,6 +1,6 @@
 // Service worker: la app abre sin conexión con los últimos datos descargados.
-const CACHE = 'informado-v18';
-const BASE = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png'];
+const CACHE = 'informado-v19';
+const BASE = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png', 'poster.js', 'poster.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));

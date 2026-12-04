@@ -458,6 +458,8 @@ function vistaGuardadas() {
   ${viejas.length ? `<h3>Notas guardadas · ${viejas.length}</h3><div class="caja">${viejas.map(n => `<div class="hn"><div class="cuerpo"><span class="d"><b>${esc(nombreDiario(n.diario))}</b>${n.tema ? ` · ${esc(n.tema).slice(0, 40)}` : ''}</span><span class="t">${esc(n.titulo)}</span>
       <a class="leer" href="${esc(n.url)}" target="_blank" rel="noopener">Leer en ${esc(nombreDiario(n.diario))} ↗</a></div><span class="acc-fila"><button class="pin on" data-quitar-guardada="${esc(n.id)}" aria-label="Quitar de guardadas">${ICONO.guardar}</button></span></div>`).join('')}</div>` : ''}
   ${reportesGuardadasHTML()}
+  ${window.Poster ? `<section class="cierre"><b>Diseño en prueba: Póster</b><p>Historias para leer los temas de hoy en 3, 5, 10 o 20 minutos, con la letra y los colores de la maqueta «Póster · Tinta y papel». Lo que guardaste y tus reportes siguen igual. Se apaga desde sus Ajustes.</p>
+    <button class="btn" data-diseno="poster">Probar el diseño Póster</button></section>` : ''}
   <p class="aviso">Todo se guarda en este celular. Las notas se leen siempre en el sitio del diario.</p>`;
   if (esNico()) cargarCadena();
 }
@@ -858,6 +860,7 @@ app.addEventListener('click', e => {
   if (ds.descartar) { marcarRecibido(ds.descartar, 'descartado'); toast('Reporte descartado'); recargar(); actualizarPildora(); return; }
   if ('cargarTexto' in ds) { const t = (document.getElementById('texto-reportes') || {}).value || ''; try { cargarPaquete(t); } catch (err) { toast(err.message); } return; }
   if ('borrarRevisados' in ds) { guardar('reportes_recibidos', recibidos().filter(r => r.estado === 'nuevo')); render(); return; }
+  if (ds.diseno && window.Poster) { Poster.cambiar(ds.diseno); return; }
   if (ds.quitarGuardada) { const g = guardadas(); delete g.notas[ds.quitarGuardada]; guardar('guardadas', g); render(); return; }
 });
 app.addEventListener('toggle', e => {
@@ -882,6 +885,8 @@ app.addEventListener('keydown', e => {
 /* ---------- navegación ---------- */
 function render() {
   const [vista, arg] = (location.hash.slice(1) || 'hoy').split('/');
+  // Diseño «Póster» en prueba (4/12, poster.js): si está prendido en este celular, dibuja él.
+  if (window.Poster && Poster.activo() && Poster.render(vista, arg)) return;
   if (vista !== 'tema') { ui.renombrando = false; ui.uniendo = false; }
   const nav = {hoy: 'hoy', antes: 'hoy', semana: 'semana', proximos: 'semana', tema: 'semana', buscar: 'semana', guardadas: 'guardadas', reportes: 'guardadas'}[vista] || 'hoy';
   document.querySelectorAll('.barra a').forEach(a => { if (a.dataset.vista === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
@@ -911,6 +916,7 @@ async function iniciar() {
     render();
   } catch (e) {
     app.innerHTML = '<p class="vacio">No se pudieron cargar los datos. Revisá la conexión y volvé a abrir la app.</p>';
+    if (window.Poster) Poster.error();
   }
 }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
