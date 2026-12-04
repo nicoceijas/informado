@@ -52,6 +52,17 @@ jobs:
           print(f"correr={'true' if minutos > 90 else 'false'}")
           print(f"Última recolección hace {minutos:.0f} min", file=sys.stderr)
           PY
+      # Sombra del recolector (4/12): se avisa al empezar, así nicoceijas/informado-recolector captura en el
+      # mismo minuto y después compara nota por nota con lo que guarda esta corrida. Si falla, no frena nada.
+      - name: Avisar a la sombra del recolector
+        if: steps.ver.outputs.correr == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Falta la clave INFORMADO_AVISOS: la sombra del recolector no corre."; exit 0; fi
+          gh workflow run recolectar.yml --repo nicoceijas/informado-recolector --ref main && echo "Aviso enviado a la sombra del recolector." \
+            || echo "::warning::No se pudo avisar a la sombra del recolector (¿la clave cubre informado-recolector?)."
       - uses: actions/setup-python@v5
         if: steps.ver.outputs.correr == 'true'
         with:
