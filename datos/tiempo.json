@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T08:01:07-03:00",
+ "actualizado": "2026-12-05T10:01:44-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 23.6,
+   "temp": 26.2,
    "estado": "Parcialmente nublado",
-   "hora": "2026-12-05T08:00:00-03:00",
+   "hora": "2026-12-05T10:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 13.4,
@@ -15,23 +15,23 @@
    "pronostico": [
     {
      "fecha": "2026-12-06",
-     "estado": "Llovizna",
-     "min": 23.5,
-     "max": 30.0,
+     "estado": "Tormentas",
+     "min": 21.6,
+     "max": 30.9,
      "lluvia": 39
     },
     {
      "fecha": "2026-12-07",
      "estado": "Llovizna",
-     "min": 21.1,
-     "max": 31.6,
+     "min": 21.0,
+     "max": 32.5,
      "lluvia": 20
     },
     {
      "fecha": "2026-12-08",
-     "estado": "Nublado",
-     "min": 19.6,
-     "max": 25.0,
+     "estado": "Llovizna",
+     "min": 19.5,
+     "max": 25.1,
      "lluvia": 10
     }
    ],
@@ -41,9 +41,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 23.0,
+   "temp": 27.4,
    "estado": "Nublado",
-   "hora": "2026-12-05T08:00:00-03:00",
+   "hora": "2026-12-05T10:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 15.9,
@@ -53,22 +53,22 @@
     {
      "fecha": "2026-12-06",
      "estado": "Llovizna",
-     "min": 20.8,
-     "max": 30.8,
+     "min": 19.5,
+     "max": 31.3,
      "lluvia": 37
     },
     {
      "fecha": "2026-12-07",
-     "estado": "Nublado",
-     "min": 19.2,
-     "max": 32.7,
+     "estado": "Llovizna",
+     "min": 18.6,
+     "max": 31.8,
      "lluvia": 22
     },
     {
      "fecha": "2026-12-08",
-     "estado": "Nublado",
-     "min": 18.8,
-     "max": 27.9,
+     "estado": "Llovizna",
+     "min": 18.4,
+     "max": 27.4,
      "lluvia": 12
     }
    ],
