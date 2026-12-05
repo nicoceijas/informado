@@ -1,0 +1,80 @@
+{
+ "actualizado": "2026-12-05T18:01:24-03:00",
+ "zonas": [
+  {
+   "id": "caba",
+   "nombre": "Ciudad de Buenos Aires",
+   "temp": 30.3,
+   "estado": "Nublado",
+   "hora": "2026-12-05T18:00:00-03:00",
+   "fuente": "Open-Meteo",
+   "url": "https://open-meteo.com/",
+   "min": 13.4,
+   "max": 30.0,
+   "fuente_minmax": "SMN",
+   "pronostico": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "Chaparrones",
+     "min": 18.4,
+     "max": 29.1,
+     "lluvia": 41
+    },
+    {
+     "fecha": "2026-12-07",
+     "estado": "Llovizna",
+     "min": 20.1,
+     "max": 31.7,
+     "lluvia": 35
+    },
+    {
+     "fecha": "2026-12-08",
+     "estado": "Llovizna",
+     "min": 19.6,
+     "max": 24.7,
+     "lluvia": 20
+    }
+   ],
+   "fuente_pronostico": "Open-Meteo",
+   "url_pronostico": "https://open-meteo.com/"
+  },
+  {
+   "id": "gba",
+   "nombre": "Gran Buenos Aires",
+   "temp": 29.8,
+   "estado": "Nublado",
+   "hora": "2026-12-05T18:00:00-03:00",
+   "fuente": "Open-Meteo",
+   "url": "https://open-meteo.com/",
+   "min": 15.9,
+   "max": 30.2,
+   "fuente_minmax": "SMN",
+   "pronostico": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "Chaparrones",
+     "min": 17.0,
+     "max": 29.9,
+     "lluvia": 41
+    },
+    {
+     "fecha": "2026-12-07",
+     "estado": "Llovizna",
+     "min": 17.2,
+     "max": 30.5,
+     "lluvia": 35
+    },
+    {
+     "fecha": "2026-12-08",
+     "estado": "Llovizna",
+     "min": 18.0,
+     "max": 26.0,
+     "lluvia": 16
+    }
+   ],
+   "fuente_pronostico": "Open-Meteo",
+   "url_pronostico": "https://open-meteo.com/"
+  }
+ ],
+ "errores": []
+}
