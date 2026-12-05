@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T18:02:30-03:00",
+ "actualizado": "2026-12-05T20:02:32-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 30.3,
+   "temp": 28.3,
    "estado": "Nublado",
-   "hora": "2026-12-05T18:00:00-03:00",
+   "hora": "2026-12-05T20:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 13.4,
@@ -41,9 +41,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 29.8,
+   "temp": 26.1,
    "estado": "Nublado",
-   "hora": "2026-12-05T18:00:00-03:00",
+   "hora": "2026-12-05T20:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 15.9,
