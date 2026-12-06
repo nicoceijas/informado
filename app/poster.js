@@ -133,7 +133,22 @@
   }
   const guardado = id => !!guardadas().temas[id];
   function temaColor() { const m = document.querySelector('meta[name=theme-color]'); return m; }
-  function pintarBarraDelSistema(c) { const m = temaColor(); if (m) m.setAttribute('content', c); document.documentElement.style.setProperty('--p-fondo', c); }
+  function pintarBarraDelSistema(c) {
+    st.barra = c; document.documentElement.style.setProperty('--p-fondo', c);
+    const m = temaColor(); if (m && !document.documentElement.classList.contains('entrada')) m.setAttribute('content', c);
+  }
+  // Animación de entrada «Pulso» (6/12, index.html y poster.css): el telón sube cuando la portada ya está
+  // dibujada y la animación tuvo al menos 0,8 s; si los datos tardan, el logo queda quieto hasta que estén.
+  function levantarEntrada() {
+    const html = document.documentElement;
+    if (!html.classList.contains('entrada') || st.levantando) return;
+    st.levantando = true;
+    setTimeout(() => {
+      html.classList.add('sale');
+      const m = temaColor(); if (m && st.barra) m.setAttribute('content', st.barra);
+      setTimeout(() => { html.classList.remove('entrada', 'sale'); const e = document.getElementById('entrada'); if (e) e.remove(); }, 500);
+    }, Math.max(0, 800 - (performance.now() - (window.entradaDesde || 0))));
+  }
 
   /* ---------- historias ---------- */
   function slides() {
@@ -456,10 +471,12 @@
         capa().innerHTML = vista === 'tema' ? hojaTema(arg) : hojaAvisos();
         const b = capa().querySelector('.h-cab .p-ib'); if (b) b.focus({preventScroll: true});
       }
+      levantarEntrada();
       return true;
     } catch (err) {
       console.error('Póster:', err);
       document.documentElement.classList.remove('poster');
+      levantarEntrada();
       return false;
     }
   }
@@ -526,6 +543,7 @@
     if (!activo()) return;
     asegurarRaiz();
     base().innerHTML = `<div class="pant p-panel" style="${vars(PANEL)}">${'<div class="p-cab"><span class="izq"><span class="logo anton">Informado</span></span></div>'}<div class="p-scroll"><p class="vacio-p">No se pudieron cargar los datos. Revisá la conexión y volvé a abrir la app.</p></div></div>`;
+    levantarEntrada();
   }
 
   window.Poster = {activo, render, cambiar, error};
@@ -538,5 +556,8 @@
     const enlace = nav === 'navigate' && /^#tema\//.test(location.hash);
     if (!enlace && location.hash !== '#hoy') history.replaceState(null, '', location.pathname + location.search + '#hoy');
     fuentes(); asegurarRaiz(); base().innerHTML = '<div class="cargando-p anton">Informado</div>';
+    setTimeout(levantarEntrada, 8000); // por las dudas: nunca queda tapada más de 8 s
   }
+  // Si el diseño Póster no está prendido, la animación no se muestra (index.html solo la prende con el Póster).
+  else document.documentElement.classList.remove('entrada');
 })();
