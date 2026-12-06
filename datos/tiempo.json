@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-06T08:04:10-03:00",
+ "actualizado": "2026-12-06T10:04:24-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 22.2,
-   "estado": "Nublado",
-   "hora": "2026-12-06T08:00:00-03:00",
+   "temp": 24.4,
+   "estado": "Despejado",
+   "hora": "2026-12-06T10:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 16.9,
@@ -16,23 +16,23 @@
     {
      "fecha": "2026-12-07",
      "estado": "Llovizna",
-     "min": 21.8,
-     "max": 32.1,
-     "lluvia": 47
+     "min": 21.2,
+     "max": 33.6,
+     "lluvia": 27
     },
     {
      "fecha": "2026-12-08",
-     "estado": "Chaparrones",
-     "min": 19.1,
-     "max": 23.5,
-     "lluvia": 18
+     "estado": "Llovizna",
+     "min": 19.5,
+     "max": 24.5,
+     "lluvia": 35
     },
     {
      "fecha": "2026-12-09",
-     "estado": "Chaparrones",
-     "min": 19.2,
-     "max": 23.5,
-     "lluvia": 92
+     "estado": "Tormentas",
+     "min": 18.7,
+     "max": 24.0,
+     "lluvia": 87
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,9 +41,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 21.7,
-   "estado": "Nublado",
-   "hora": "2026-12-06T08:00:00-03:00",
+   "temp": 24.9,
+   "estado": "Mayormente despejado",
+   "hora": "2026-12-06T10:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 17.3,
@@ -52,24 +52,24 @@
    "pronostico": [
     {
      "fecha": "2026-12-07",
-     "estado": "Llovizna",
-     "min": 19.4,
-     "max": 33.6,
-     "lluvia": 47
+     "estado": "Nublado",
+     "min": 19.1,
+     "max": 32.9,
+     "lluvia": 45
     },
     {
      "fecha": "2026-12-08",
-     "estado": "Chaparrones",
-     "min": 19.0,
-     "max": 25.2,
-     "lluvia": 16
+     "estado": "Llovizna",
+     "min": 19.3,
+     "max": 27.8,
+     "lluvia": 36
     },
     {
      "fecha": "2026-12-09",
-     "estado": "Chaparrones",
-     "min": 18.3,
-     "max": 22.6,
-     "lluvia": 93
+     "estado": "Tormentas",
+     "min": 18.1,
+     "max": 24.0,
+     "lluvia": 91
     }
    ],
    "fuente_pronostico": "Open-Meteo",
