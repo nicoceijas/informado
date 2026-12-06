@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-05T22:02:52-03:00",
+ "actualizado": "2026-12-06T00:03:05-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 26.3,
+   "temp": 25.3,
    "estado": "Nublado",
-   "hora": "2026-12-05T22:00:00-03:00",
+   "hora": "2026-12-06T00:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 20.4,
-   "max": 30.5,
+   "min": 21.3,
+   "max": 29.1,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
-    {
-     "fecha": "2026-12-06",
-     "estado": "Llovizna",
-     "min": 21.3,
-     "max": 29.1,
-     "lluvia": 65
-    },
     {
      "fecha": "2026-12-07",
      "estado": "Llovizna",
      "min": 21.5,
      "max": 31.1,
-     "lluvia": 41
+     "lluvia": 47
     },
     {
      "fecha": "2026-12-08",
      "estado": "Llovizna",
      "min": 19.8,
      "max": 25.7,
-     "lluvia": 36
+     "lluvia": 18
+    },
+    {
+     "fecha": "2026-12-09",
+     "estado": "Chaparrones",
+     "min": 19.7,
+     "max": 24.0,
+     "lluvia": 92
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,35 +41,35 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 20.9,
-   "estado": "Llovizna",
-   "hora": "2026-12-05T22:00:00-03:00",
+   "temp": 20.4,
+   "estado": "Nublado",
+   "hora": "2026-12-06T00:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 16.6,
-   "max": 31.1,
+   "min": 19.5,
+   "max": 32.1,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
-    {
-     "fecha": "2026-12-06",
-     "estado": "Llovizna",
-     "min": 19.5,
-     "max": 32.1,
-     "lluvia": 69
-    },
     {
      "fecha": "2026-12-07",
      "estado": "Llovizna",
      "min": 18.3,
      "max": 32.7,
-     "lluvia": 45
+     "lluvia": 47
     },
     {
      "fecha": "2026-12-08",
      "estado": "Llovizna",
      "min": 18.5,
      "max": 28.0,
-     "lluvia": 35
+     "lluvia": 16
+    },
+    {
+     "fecha": "2026-12-09",
+     "estado": "Tormentas",
+     "min": 18.6,
+     "max": 24.7,
+     "lluvia": 93
     }
    ],
    "fuente_pronostico": "Open-Meteo",
