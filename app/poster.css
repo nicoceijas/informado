@@ -234,14 +234,13 @@ html.poster .toast{font-family:'Space Grotesk',system-ui,sans-serif;background:#
 @media (max-height:740px){#poster .hist .poco li:nth-child(n+4){display:none}}
 
 /* Animación de entrada «Pulso» (pedido de Nico del 6/12): se dibuja la línea del ícono, aparece «Informado»
- * y el fondo oscuro sube como una persiana cuando la portada ya está lista (poster.js, levantarEntrada). */
+ * y el fondo oscuro sube como una persiana cuando la portada ya está lista (poster.js, levantarEntrada).
+ * La portada queda quieta debajo: moverla (transform) achicaba su pantalla a altura 0 y asomaba una franja (7/12). */
 #entrada{display:none}
 html.entrada #entrada{display:flex;position:fixed;inset:0;z-index:40;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#18191C;transition:transform .3s cubic-bezier(.7,0,.3,1)}
 #entrada svg{width:168px;height:168px}
 #entrada path{fill:none;stroke:#fff;stroke-width:40;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:entrada-linea .5s ease-out forwards}
 #entrada span{font:400 40px/1 Anton,Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#F3EEE4;opacity:0;transform:translateY(12px);animation:entrada-marca .25s ease-out .35s forwards}
 html.entrada.sale #entrada{transform:translateY(-100%)}
-html.entrada.sale #poster .p-base{animation:entrada-port .35s ease-out .1s both}
 @keyframes entrada-linea{to{stroke-dashoffset:0}}
 @keyframes entrada-marca{to{opacity:1;transform:none}}
-@keyframes entrada-port{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
