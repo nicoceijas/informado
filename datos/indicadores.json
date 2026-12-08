@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T07:10:00+00:00",
+ "generado": "2026-12-08T09:10:12+00:00",
  "dolar": {
   "compra": 1595.0,
   "venta": 1645.0,
@@ -9,8 +9,8 @@
   "actualizado": true
  },
  "riesgo_pais": {
-  "valor": 923,
-  "fecha": "2026-12-04",
+  "valor": 951,
+  "fecha": "2026-12-07",
   "fuente": "JP Morgan (EMBI), vía ArgentinaDatos",
   "url": "https://argentinadatos.com/",
   "actualizado": true
