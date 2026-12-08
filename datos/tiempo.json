@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-08T02:10:20-03:00",
+ "actualizado": "2026-12-08T04:10:04-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 20.8,
+   "temp": 20.1,
    "estado": "Nublado",
-   "hora": "2026-12-08T02:00:00-03:00",
+   "hora": "2026-12-08T04:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 19.3,
-   "max": 27.4,
-   "fuente_minmax": "Open-Meteo",
+   "min": 16.8,
+   "max": 33.2,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-09",
      "estado": "Chaparrones",
-     "min": 19.3,
-     "max": 25.5,
+     "min": 19.8,
+     "max": 27.8,
      "lluvia": 84
     },
     {
      "fecha": "2026-12-10",
      "estado": "Llovizna",
-     "min": 18.3,
-     "max": 28.5,
+     "min": 18.4,
+     "max": 28.2,
      "lluvia": 53
     },
     {
      "fecha": "2026-12-11",
-     "estado": "Nublado",
-     "min": 21.0,
-     "max": 26.5,
+     "estado": "Llovizna",
+     "min": 21.4,
+     "max": 27.1,
      "lluvia": 18
     }
    ],
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 18.7,
+   "temp": 18.1,
    "estado": "Nublado",
-   "hora": "2026-12-08T02:00:00-03:00",
+   "hora": "2026-12-08T04:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 17.8,
-   "max": 28.8,
-   "fuente_minmax": "Open-Meteo",
+   "min": 16.8,
+   "max": 31.8,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-09",
      "estado": "Chaparrones",
-     "min": 19.1,
-     "max": 25.5,
+     "min": 19.0,
+     "max": 28.5,
      "lluvia": 84
     },
     {
      "fecha": "2026-12-10",
      "estado": "Llovizna",
-     "min": 17.7,
-     "max": 28.5,
+     "min": 17.5,
+     "max": 28.1,
      "lluvia": 67
     },
     {
      "fecha": "2026-12-11",
-     "estado": "Nublado",
-     "min": 19.3,
-     "max": 25.7,
+     "estado": "Llovizna",
+     "min": 19.5,
+     "max": 27.6,
      "lluvia": 28
     }
    ],
