@@ -27,6 +27,7 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ### 9/12/2026
 
+- **9/12 · Nico → Claude · C** — Se borra del proyecto de Claude `reglas-de-trabajo.md`: sus reglas vigentes ya están en `CLAUDE.md`, la única fuente de las reglas de trabajo. Había quedado pendiente de anotar. **Dónde:** proyecto «Informado» en Claude. **Respaldo:** `CLAUDE.md` como única fuente (entrada siguiente). **Deshacer:** no aplica; lo vigente está en `CLAUDE.md`.
 - **9/12 · Nico → Claude · C** — `CLAUDE.md` pasa a ser la única fuente de las reglas de trabajo: suma el índice de documentos (sección 0), los niveles de autonomía y la regla de «primera vez» (sección 4) y las alertas acordadas (sección 5, sin implementar), y cambia la regla de Chrome por «cualquier navegador». Se borra del proyecto de Claude el borrador `CLAUDE-nuevo.md`. **Dónde:** `informado`, `CLAUDE.md`. **Respaldo:** pedido de Nico (9/12): un solo documento de reglas. **Deshacer:** revertir el commit.
 - **9/12 · Nico → Claude · C** — En el proyecto de Claude: Nico aprueba `PRODUCTO.md` (la misión). Se crean `ESTADO.md` (borrador, estado de la app), `ARQUITECTURA.md` y `DISENO.md` (borradores con lo ya conversado), `HIPOTESIS.md` y `NUEVAS-FUNCIONES.md`. **Dónde:** proyecto «Informado» en Claude. **Deshacer:** no aplica.
 - **9/12 · Nico → Claude · C** — Se une el pull request #13 con esta bitácora. **Dónde:** `informado`, commit `a642d53`. **Deshacer:** borrar el archivo.
