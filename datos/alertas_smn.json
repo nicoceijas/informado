@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T13:14:14+00:00",
+ "actualizado": "2026-12-09T15:14:34+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": false,
  "amba": [],
  "zonas_vistas": [],
- "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ "error": "ParseError: mismatched tag: line 73, column 2"
 }
