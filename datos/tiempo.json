@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-09T18:16:27-03:00",
+ "actualizado": "2026-12-09T20:16:04-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 25.5,
-   "estado": "Tormentas",
-   "hora": "2026-12-09T18:15:00-03:00",
+   "temp": 21.8,
+   "estado": "Chaparrones",
+   "hora": "2026-12-09T20:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 16.6,
-   "max": 29.4,
-   "fuente_minmax": "SMN",
+   "min": 21.3,
+   "max": 28.1,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-10",
      "estado": "Llovizna",
      "min": 17.8,
      "max": 28.7,
-     "lluvia": 88
+     "lluvia": 100
     },
     {
      "fecha": "2026-12-11",
      "estado": "Llovizna",
      "min": 20.0,
      "max": 24.2,
-     "lluvia": 13
+     "lluvia": 18
     },
     {
      "fecha": "2026-12-12",
      "estado": "Nublado",
      "min": 20.7,
      "max": 27.2,
-     "lluvia": 4
+     "lluvia": 8
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,40 +41,43 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 27.7,
-   "estado": "Nublado",
-   "hora": "2026-12-09T18:15:00-03:00",
+   "temp": 21.1,
+   "estado": "Tormentas",
+   "hora": "2026-12-09T20:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.1,
-   "max": 29.4,
-   "fuente_minmax": "SMN",
+   "min": 19.6,
+   "max": 29.9,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-10",
      "estado": "Chaparrones",
      "min": 17.2,
      "max": 28.4,
-     "lluvia": 96
+     "lluvia": 100
     },
     {
      "fecha": "2026-12-11",
      "estado": "Llovizna",
      "min": 18.3,
      "max": 25.8,
-     "lluvia": 31
+     "lluvia": 40
     },
     {
      "fecha": "2026-12-12",
      "estado": "Nublado",
      "min": 19.1,
      "max": 27.6,
-     "lluvia": 3
+     "lluvia": 6
     }
    ],
    "fuente_pronostico": "Open-Meteo",
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [
+  "SMN tiepre: HTTPError: HTTP Error 503: Service Unavailable",
+  "SMN pron5d: HTTPError: HTTP Error 503: Service Unavailable"
+ ]
 }
