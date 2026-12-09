@@ -1,0 +1,31 @@
+# Informado · Bitácora de cambios
+
+Registro de cada corrección o modificación hecha en Informado, con fecha y unas pocas líneas. Va lo más nuevo arriba.
+
+- **Qué va acá:** qué se hizo, quién lo hizo, dónde y cómo se deshace.
+- **Qué no va acá:** por qué se decidió. Eso está en `DECISIONES.md`, y cada entrada lo enlaza cuando hay una decisión detrás.
+- **Quién la escribe:** Claude, en cada cambio que hace, también desde las tareas programadas. Si Nico cambia algo a mano, se lo cuenta a Claude, que lo anota.
+- **Lo anterior al 9/12/2026** está en `ESTADO.md`, sección «Decisiones tomadas».
+
+## Cómo leer cada entrada
+
+`Fecha · Quién · Nivel` — qué se hizo. **Dónde:** repositorio y commit. **Respaldo:** decisión o reporte que lo justifica. **Deshacer:** cómo volver atrás.
+
+**Quién**
+- **Claude solo:** Claude lo hizo por su cuenta, dentro de lo que le permite su nivel.
+- **Nico:** Nico lo hizo.
+- **Nico → Claude:** Nico lo decidió y Claude lo ejecutó.
+
+**Nivel de autonomía de Claude** (acordado con Nico el 9/12/2026; la regla completa va a quedar en `CLAUDE.md`)
+- **A · Lo hace solo y lo anota acá.** Reparar algo roto para volver a lo acordado. Mantenimiento con datos oficiales (por ejemplo, el calendario del INDEC). Arreglos chicos de listas por un reporte, si la simulación muestra que cambian 3 temas o menos y ninguno de los slides de hoy ni de los 12 de la semana.
+- **B · Lo hace, lo anota acá y avisa en la bandeja de la app.** Lo mismo que el nivel A cuando cambia algo visible, siempre que sea solo agregar o sacar palabras de listas y se deshaga con un solo paso.
+- **C · Lo propone y espera a Nico.** Todo lo demás: criterios, parámetros del agrupador, el titulador, la app, las fuentes, la infraestructura y cualquier cosa con costo.
+
+**Primera vez.** La primera vez que Claude vaya a hacer un tipo de corrección de nivel A o B, la propone como si fuera de nivel C y espera la revisión de Nico. Un tipo es un mismo cambio sobre una misma lista o pieza: por ejemplo, sumar una palabra a `NO_ROTULO`. Cuando Nico lo aprueba, la entrada lleva «primera vez · aprobada por Nico», y desde ahí las siguientes del mismo tipo siguen su nivel. Para saber si un tipo ya fue aprobado, se buscan esas entradas en esta bitácora.
+
+## Entradas
+
+### 9/12/2026
+
+- **9/12 · Nico → Claude · C** — Se crea esta bitácora. **Dónde:** `informado`, `BITACORA.md`. **Respaldo:** pedido de Nico en la reorganización del espacio de trabajo (9/12). **Deshacer:** borrar el archivo.
+- **7/12 al 9/12 · Nico → Claude · C** — Reorganización del espacio de trabajo: borrador de `PRODUCTO.md`, en el proyecto de Claude (todavía no en este repositorio). Se acordaron los niveles de autonomía, los umbrales de alerta y las reglas de las preguntas al usuario. No se tocó el código. **Dónde:** proyecto «Informado» en Claude. **Deshacer:** no aplica.
