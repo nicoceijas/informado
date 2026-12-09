@@ -1,9 +1,9 @@
 {
- "procesado": "2026-12-09T21:15:15+00:00",
- "recoleccion_inicio": "2026-12-09T21:12:35+00:00",
- "recoleccion_fin": "2026-12-09T21:13:40+00:00",
- "informado_commit": "8be2b83c48bd78323fa0e85d887b7972406d8cd6",
- "procesamiento_commit": "1ecbc15612474b9f02700b9b2ba2a5a11908732c",
+ "procesado": "2026-12-09T21:17:33+00:00",
+ "recoleccion_inicio": "2026-12-09T21:14:56+00:00",
+ "recoleccion_fin": "2026-12-09T21:15:57+00:00",
+ "informado_commit": "ba400d843074819bebc829b200e01fa6e8df5221",
+ "procesamiento_commit": "8fb2158c4f6b63a499cf2cd1c2ae47c0f56f5f40",
  "estadisticas": {
   "notas_semana": 4560,
   "grupos": 3079,
