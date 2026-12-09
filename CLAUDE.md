@@ -2,6 +2,23 @@
 
 Estas reglas las fijó Nico (dueño del proyecto, usuario `nicoceijas`). Valen para cualquier sesión de Claude, incluidas las tareas programadas. Escribile en castellano rioplatense.
 
+**Este archivo es la única fuente de las reglas de trabajo.** No hay otro documento de reglas vigente.
+
+## 0. Dónde está cada cosa (9/12/2026)
+
+Leé solo el documento que necesitás para la tarea. Desde el 7/12 se reorganizan los documentos: los nuevos están en el proyecto de Claude «Informado» (carpeta `claude/`) y pasan a este repositorio cuando estén aprobados.
+
+| Para… | Leé | Dónde |
+|---|---|---|
+| Reglas de trabajo | Este archivo | Este repositorio |
+| Qué es Informado, para quién y cuándo cumple | `PRODUCTO.md` (aprobado el 9/12) | Proyecto de Claude |
+| Cómo está hoy la app | `ESTADO.md` (borrador) | Proyecto de Claude. El `ESTADO.md` de este repositorio sigue vigente para las tareas programadas hasta la migración, y después pasa a `ESTADO-LEGACY.md` |
+| Qué se hizo y cuándo | `BITACORA.md` | Este repositorio |
+| Lo que se resuelve en el diseño | `DISENO.md` (borrador) | Proyecto de Claude |
+| Lo que se resuelve en la arquitectura | `ARQUITECTURA.md` (borrador) | Proyecto de Claude |
+| Ideas que el uso tiene que validar | `HIPOTESIS.md` | Proyecto de Claude |
+| Propuestas de funciones nuevas | `NUEVAS-FUNCIONES.md` | Proyecto de Claude |
+
 ## 1. Ningún cambio sin consulta (regla del 25/11/2026)
 
 **Antes de hacer cualquier cambio que Nico no pidió explícitamente, proponelo y esperá su aprobación.** Conversar sobre una idea no es aprobarla: si la charla está en «¿se podría…?», «¿qué pensás?» o «exploremos», se responde y se espera.
@@ -35,10 +52,11 @@ El JSON del reporte trae `sobre`: `nota`, `tema`, `titulo` (error en el nombre d
 
 ## 2. Contexto que no hay que volver a preguntar
 
-- Nico usa la app instalada en un Android **sin Chrome**, y no le interesa instalarlo. No propongas soluciones que dependan de Chrome.
+- **La app tiene que funcionar en cualquier navegador, en Android y en iPhone** (`PRODUCTO.md`, aprobado el 9/12). Nada puede depender de las funciones exclusivas de un navegador. Nico usa un Android **sin Chrome** y no le interesa instalarlo, pero es probable que la mayoría de los usuarios use Chrome: se prueba en los dos casos.
 - Solo `nicoceijas` puede enviar feedback de curaduría. Se ignoran los *issues* de otros autores.
-- De cada nota se guarda título, bajada breve, fecha, sección y enlace. Nunca el cuerpo de la nota, y nada que saltee muros de pago.
+- De cada nota se guarda título, bajada breve, fecha, sección y enlace. Nunca el cuerpo de la nota, y nada que saltee muros de pago. Desde el 8/12, las fuentes y qué se guarda son definiciones revisables (`ARQUITECTURA.md`), pero hasta que se cambien rige esto.
 - El estado, las decisiones y los pendientes están en `ESTADO.md`. Leelo al empezar y actualizalo al terminar.
+- **Cada cambio se anota en `BITACORA.md`** (9/12): fecha, quién, qué, dónde, respaldo y cómo se deshace.
 - **Desde el 4/12, los temas los arma `nicoceijas/informado-procesamiento`** (paquete `agrupador/`: temas, historias y avisos), en sus propias máquinas. Informado no ejecuta ese código: solo consume el JSON que procesamiento publica en su rama `publicado` (workflow «Publicar», `informado/consumir.py`). Los cambios al agrupador se hacen allá, no en este repositorio. La configuración (`config/`) sigue acá.
 
 ## 3. Mapa de repositorios (4/12)
@@ -59,3 +77,29 @@ Cada pieza corre en sus propias máquinas y le pasa a la siguiente un archivo co
 - **Inflación provisoria (aprobada por Nico el 4/12):** el día del INDEC, desde las 16, se toma de los títulos y bajadas de las notas si al menos 3 diarios coinciden. Se muestra «Provisorio» hasta que llega el dato oficial. Cambiar esta regla es un cambio de criterio.
 - **Alarmas:** los issues «Alarma: cadena de temas» (acá) y «Alarma: servicios» (en `informado-servicios`), etiqueta `alarma`, los abre y los cierra el workflow solo. No son reportes: la tarea de errores no los toca.
 - **Calendario del INDEC:** `config/servicios.yaml` de `informado-servicios`. Actualizarlo con fechas ya publicadas por el INDEC es mantenimiento: se puede hacer sin consultar, informándolo.
+
+## 4. Qué puede hacer Claude solo (acordado con Nico el 9/12/2026)
+
+Precisa la regla 1 y la excepción de errores reportados: un arreglo chico se hace solo si entra en el nivel A o en el B, y la primera vez de cada tipo se propone.
+
+- **A · Lo hace solo y lo anota en `BITACORA.md`.** Reparar algo roto para volver a lo acordado. Mantenimiento con datos oficiales (por ejemplo, el calendario del INDEC). Arreglos chicos de listas por un reporte, si la simulación muestra que cambian 3 temas o menos y ninguno de los slides de hoy ni de los 12 de la semana.
+- **B · Lo hace, lo anota en `BITACORA.md` y le avisa a Nico.** Lo mismo que el nivel A cuando cambia algo visible, siempre que sea solo agregar o sacar palabras de listas y se deshaga con un solo paso. El aviso va a la bandeja de la app; mientras la bandeja no exista, va en el resumen y la notificación de la tarea.
+- **C · Lo propone y espera a Nico.** Todo lo demás: criterios, parámetros del agrupador, el titulador, la app, las fuentes, los workflows, la infraestructura y cualquier cosa con costo.
+- **Primera vez.** La primera vez que Claude vaya a hacer un tipo de corrección de nivel A o B, la propone como de nivel C y espera la revisión de Nico. Un tipo es un mismo cambio sobre una misma lista o pieza (por ejemplo, sumar una palabra a `NO_ROTULO`). Cuando Nico lo aprueba, la entrada de la bitácora lleva «primera vez · aprobada por Nico», y desde ahí las siguientes del mismo tipo siguen su nivel. Para saber si un tipo ya fue aprobado, se buscan esas entradas en la bitácora.
+
+## 5. Alertas (acordado con Nico el 9/12/2026, sin implementar)
+
+Se activan cuando exista el servicio de feedback (`ARQUITECTURA.md`). Claude analiza el feedback y avisa solo cuando se cumple alguna de estas condiciones. Si no, silencio: Nico no lee reportes periódicos. Los umbrales son el punto de partida y se ajustan al terminar el período de base.
+
+| Alerta | Se dispara cuando… | Cómo le llega a Nico |
+|---|---|---|
+| **Roto** | Las alarmas que ya existen (sección 3), o el servicio de feedback no recibe nada en 24 horas habiendo gente que usa la app | Aviso al celular en el momento |
+| **Informado no cumple** | «¿Te sentiste al día?» o «¿Algo de esto te afecta?» tienen menos de 70 % de «sí» en 7 días, o caen 15 puntos frente al promedio de las 4 semanas anteriores, con al menos 20 respuestas. O más del 40 % de los recorridos se abandona antes del cierre | Aviso al celular |
+| **Titulador** | El control descarta más del 10 % de los títulos visibles en un día, o hay 2 marcas «Mal» o banderitas sobre títulos el mismo día | Aviso al celular |
+| **Señal concentrada** | 3 usuarios distintos marcan lo mismo en 48 horas (un título, una nota en un tema, un aviso) | Si es un arreglo de nivel A o B, Claude lo hace y lo anota. Si no, pasa a «Decisión» |
+| **Decisión** | Claude tiene una propuesta que cambia un criterio, con números | Bandeja, con un aviso agrupado por semana como máximo |
+| **Duda** | Las señales se contradicen o hay que elegir entre dos criterios | Bandeja. Aviso al celular solo si lleva más de 7 días trabando algo |
+
+- **Canales:** el aviso al celular sale de la tarea programada de Claude, y al tocarlo se abre esa sesión para conversarlo. La bandeja va en la app, en modo Nico, junto al panel de estado.
+- **Período de base:** durante las primeras dos o tres semanas solo funcionan las alertas de «Roto», mientras se mide cómo andan las cosas normalmente.
+- **Feedback de otros usuarios:** hoy solo cuenta el de `nicoceijas` (sección 2). Con el servicio de feedback, va a contar el de todos los usuarios.
