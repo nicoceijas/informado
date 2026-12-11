@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-11T08:20:38-03:00",
+ "actualizado": "2026-12-11T10:20:48-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 21.8,
+   "temp": 22.2,
    "estado": "Nublado",
-   "hora": "2026-12-11T08:15:00-03:00",
+   "hora": "2026-12-11T10:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 20.2,
-   "max": 24.3,
+   "min": 19.9,
+   "max": 24.0,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-12",
-     "estado": "Nublado",
-     "min": 21.4,
-     "max": 27.6,
+     "estado": "Llovizna",
+     "min": 20.6,
+     "max": 28.1,
      "lluvia": 12
     },
     {
      "fecha": "2026-12-13",
-     "estado": "Chaparrones",
-     "min": 20.5,
-     "max": 27.3,
+     "estado": "Tormentas",
+     "min": 20.4,
+     "max": 27.4,
      "lluvia": 51
     },
     {
      "fecha": "2026-12-14",
      "estado": "Tormentas",
-     "min": 18.8,
-     "max": 26.4,
+     "min": 19.4,
+     "max": 28.6,
      "lluvia": 46
     }
    ],
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 21.8,
+   "temp": 23.7,
    "estado": "Nublado",
-   "hora": "2026-12-11T08:15:00-03:00",
+   "hora": "2026-12-11T10:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 17.4,
-   "max": 26.3,
+   "min": 17.3,
+   "max": 26.4,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-12",
-     "estado": "Llovizna",
-     "min": 19.5,
-     "max": 28.1,
+     "estado": "Chaparrones",
+     "min": 19.2,
+     "max": 28.5,
      "lluvia": 11
     },
     {
      "fecha": "2026-12-13",
-     "estado": "Chaparrones",
-     "min": 19.1,
-     "max": 27.6,
+     "estado": "Llovizna",
+     "min": 19.6,
+     "max": 29.0,
      "lluvia": 53
     },
     {
      "fecha": "2026-12-14",
      "estado": "Chaparrones",
-     "min": 17.6,
-     "max": 27.8,
+     "min": 18.1,
+     "max": 28.4,
      "lluvia": 46
     }
    ],
