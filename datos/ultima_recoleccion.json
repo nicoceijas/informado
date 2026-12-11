@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-11T17:45:49+00:00",
+ "inicio": "2026-12-11T17:46:20+00:00",
  "fuentes": {
   "clarin/home": {
    "enlaces": 113
@@ -117,15 +117,15 @@
   },
   "pagina12/rss:ultimo": {
    "leidas": 25,
-   "nuevas": 7,
+   "nuevas": 10,
    "actualizadas": 1,
    "excluidas": 0,
    "viejas": 1
   },
   "pagina12/sitemap:sitemap": {
    "leidas": 100,
-   "nuevas": 1,
-   "actualizadas": 7,
+   "nuevas": 0,
+   "actualizadas": 8,
    "excluidas": 1,
    "viejas": 0
   },
@@ -155,7 +155,7 @@
   },
   "infobae/rss:sociedad": {
    "leidas": 100,
-   "nuevas": 4,
+   "nuevas": 3,
    "actualizadas": 1,
    "excluidas": 1,
    "viejas": 0
@@ -199,10 +199,10 @@
    "viejas": 0
   },
   "ambito/rss:finanzas": {
-   "leidas": 20,
+   "leidas": 97,
    "nuevas": 1,
    "actualizadas": 2,
-   "excluidas": 2,
+   "excluidas": 4,
    "viejas": 0
   },
   "ambito/sitemap:sitemap": {
@@ -217,8 +217,8 @@
   },
   "perfil/rss:ultimo": {
    "leidas": 50,
-   "nuevas": 18,
-   "actualizadas": 0,
+   "nuevas": 17,
+   "actualizadas": 1,
    "excluidas": 22,
    "viejas": 0
   },
@@ -232,7 +232,7 @@
   "perfil/sitemap:sitemap": {
    "leidas": 604,
    "nuevas": 1,
-   "actualizadas": 18,
+   "actualizadas": 17,
    "excluidas": 266,
    "viejas": 0
   },
@@ -247,9 +247,9 @@
    "viejas": 0
   },
   "cronista/rss:economia_politica": {
-   "leidas": 67,
+   "leidas": 66,
    "nuevas": 0,
-   "actualizadas": 6,
+   "actualizadas": 7,
    "excluidas": 0,
    "viejas": 0
   },
@@ -315,18 +315,18 @@
    "lanacion": 1646,
    "infobae": 1040,
    "clarin": 1212,
-   "pagina12": 1019,
+   "pagina12": 1022,
    "ole": 773,
    "cronista": 654,
    "popular": 290,
    "ambito": 602
   },
   "por_tema_7d": {
-   "internacionales": 986,
-   "otros": 3298,
+   "internacionales": 987,
+   "otros": 3299,
    "economia": 1333,
    "futbol": 1056,
-   "politica": 1189,
+   "politica": 1190,
    "ciudad": 234,
    "sindicales": 107
   },
@@ -334,5 +334,5 @@
  },
  "reclasificadas": 0,
  "descartadas": 0,
- "fin": "2026-12-11T17:46:44+00:00"
+ "fin": "2026-12-11T17:47:19+00:00"
 }
