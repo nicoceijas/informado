@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-11T04:20:02-03:00",
+ "actualizado": "2026-12-11T06:20:45-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 20.8,
-   "estado": "Mayormente despejado",
-   "hora": "2026-12-11T04:15:00-03:00",
+   "temp": 21.3,
+   "estado": "Parcialmente nublado",
+   "hora": "2026-12-11T06:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 20.2,
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 18.0,
+   "temp": 17.9,
    "estado": "Parcialmente nublado",
-   "hora": "2026-12-11T02:15:00-03:00",
+   "hora": "2026-12-11T06:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 16.6,
-   "max": 26.5,
+   "min": 17.4,
+   "max": 26.3,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-12",
-     "estado": "Nublado",
-     "min": 19.6,
-     "max": 28.0,
+     "estado": "Llovizna",
+     "min": 19.5,
+     "max": 28.1,
      "lluvia": 10
     },
     {
      "fecha": "2026-12-13",
-     "estado": "Nublado",
-     "min": 20.0,
-     "max": 28.0,
+     "estado": "Chaparrones",
+     "min": 19.1,
+     "max": 27.6,
      "lluvia": 33
     },
     {
      "fecha": "2026-12-14",
-     "estado": "Llovizna",
-     "min": 19.3,
-     "max": 29.7,
+     "estado": "Chaparrones",
+     "min": 17.6,
+     "max": 27.8,
      "lluvia": 43
     }
    ],
@@ -76,9 +76,5 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [
-  "SMN tiepre: HTTPError: HTTP Error 503: Service Unavailable",
-  "SMN pron5d: HTTPError: HTTP Error 503: Service Unavailable",
-  "Open-Meteo gba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
- ]
+ "errores": []
 }
