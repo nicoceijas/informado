@@ -10,26 +10,25 @@ Todos son de `nicoceijas` y son públicos (por eso Actions es gratis).
 
 | Repo | Contiene | Publica |
 |---|---|---|
-| `informado` | La app, «Publicar» (el único que publica Pages), `config/`, el recolector que manda hoy (todavía clasifica, pero su sección ya no se usa), los respaldos de servicios, `CLAUDE.md`, `ESTADO.md` y `BITACORA.md` | `datos/notas/AAAA-MM-DD.json`, `datos/cadena.jsonl` y Pages |
+| `informado` | La app, «Publicar» (el único que publica Pages), `config/` (la usan el recolector y el clasificador), el reloj de la recolección, los respaldos de servicios, `CLAUDE.md`, `ESTADO.md` y `BITACORA.md` | `datos/cadena.jsonl`, una copia de `datos/ultima_recoleccion.json` del recolector y Pages. `datos/notas/` quedó congelado el 11/12 |
 | `informado-procesamiento` | Clasificador (`clasificador/`) y agrupador (`agrupador/`), los dos en producción | Rama `publicado`: `actual.json`, `notas_semana.json`, `origen.json`, `ids_anterior.json` y `secciones.json`. Rama `clasificado`: la comparación con el clasificador del recolector |
-| `informado-recolector` | Recolector en sombra | `datos/notas/` propias y `verificacion/recolector.json` |
+| `informado-recolector` | Recolector, en producción desde el 11/12 (paso 3). Usa `config/` de Informado | `datos/notas/AAAA-MM-DD.json` y `datos/ultima_recoleccion.json`. `verificacion/recolector.json` es la última comparación de la sombra |
 | `informado-titulos` | Titulador (`titulador/`) y su evaluación (`evaluacion/`) | Rama `publicado`: `titulos.json`. En `main`: `registro/AAAA-MM-DD.jsonl` y `evaluacion/resultados/` |
 | `informado-servicios` | Tiempo, alertas del SMN, dólar, riesgo país e inflación (`servicios/`), y el calendario del INDEC (`config/servicios.yaml`) | Rama `publicado`: `tiempo.json`, `alertas_smn.json`, `indicadores.json` y `estado.json` |
 
-Las ramas `publicado` y `clasificado` se pisan con `push -f`, así que no crecen. Lo que crece es `main` de `informado`, porque ahí se guardan las notas.
+Las ramas `publicado` y `clasificado` se pisan con `push -f`, así que no crecen. Lo que crece es `main` de `informado-recolector`, porque ahí se guardan las notas.
 
 ## Cadena de temas (carril grande)
 
 | Workflow (repo) | Lo lanza | Lee | Escribe o publica | Avisa a | Si falla |
 |---|---|---|---|---|---|
-| «Reloj (cada 2 horas)» `reloj.yml` (`informado`) | Se relanza solo, con el entorno `reloj`, que espera 120 min. Reloj de respaldo: cada 6 h (`37 */6`) | — | — | «Recolectar» | Si no se relanza, actúan los relojes de respaldo de «Recolectar» |
-| «Recolectar» `recolectar.yml` (`informado`) | El reloj. Respaldo: `17 */2` y `47 */2`. También un push en el código del recolector o en `config/` | Los feeds, `config/fuentes.yaml` y `config/temas.yaml` | `datos/notas/` (la sección va en el campo `tema`). Corre las pruebas (`tests/`) | «Recolectar (sombra)» al empezar y «Procesar» al terminar | No guarda, y procesamiento sigue con lo anterior |
-| «Recolectar (sombra)» (`informado-recolector`) | El aviso de «Recolectar» | Los feeds | Sus propias notas y la comparación nota por nota | — | No afecta a la app |
-| «Procesar y publicar el JSON» `procesar.yml` (`informado-procesamiento`) | El aviso. Respaldo: `11,41` | `datos/notas/` y `config/` de `informado` | Corre el clasificador (`secciones.json`) y después el agrupador con esas secciones (`--secciones`). Publica en la rama `publicado` | «Publicar» y «Titular» | No publica, y la app sigue con lo último bueno |
-| «Clasificar (sombra)» `clasificar.yml` (`informado-procesamiento`) | El fin de «Procesar» | Las mismas notas | Rama `clasificado` y `verificacion/clasificador.json`: compara con la sección que guardó el recolector | — | No afecta a la app |
-| «Verificación» `sombra.yml` (`informado-procesamiento`) | `23 */2`, o un push en `agrupador/` | Lo publicado, `ids_anterior.json` y `secciones.json` | `verificacion/ultima.json`: vuelve a correr el agrupador y compara byte por byte | — | El archivo queda en «distinto» |
+| «Reloj (cada 2 horas)» `reloj.yml` (`informado`) | Se relanza solo, con el entorno `reloj`, que espera 120 min. Reloj de respaldo: cada 6 h (`37 */6`) | — | — | «Recolectar» de `informado-recolector`, con la clave | Si no se relanza o el aviso falla, actúan los relojes de respaldo de «Recolectar» |
+| «Recolectar» `recolectar.yml` (`informado-recolector`) | El reloj de Informado. Respaldo: `17 */2` y `47 */2`, solo si la última recolección tiene más de 90 min | Los feeds y `config/` de Informado | `datos/notas/` (la sección del recolector va en el campo `tema`, pero procesamiento usa la suya). Corre las pruebas (`tests/`) | «Procesar» | No guarda, y procesamiento sigue con lo anterior |
+| «Procesar y publicar el JSON» `procesar.yml` (`informado-procesamiento`) | El aviso. Respaldo: `11,41` | `datos/` de `informado-recolector` y `config/` de `informado` | Corre el clasificador (`secciones.json`) y después el agrupador con esas secciones (`--secciones`). Publica en la rama `publicado` | «Publicar» y «Titular» | No publica, y la app sigue con lo último bueno |
+| «Clasificar (sombra)» `clasificar.yml` (`informado-procesamiento`) | El fin de «Procesar» | Las notas del recolector | Rama `clasificado` y `verificacion/clasificador.json`: compara con la sección que guardó el recolector | — | No afecta a la app |
+| «Verificación» `sombra.yml` (`informado-procesamiento`) | `23 */2`, o un push en `agrupador/` | Lo publicado en Informado, las notas del recolector, `ids_anterior.json` y `secciones.json` (de la rama `publicado`, si es de la misma recolección) | `verificacion/ultima.json`: vuelve a correr el agrupador y compara byte por byte | — | El archivo queda en «distinto» |
 | «Titular (producción)» `titular.yml` (`informado-titulos`) | El aviso de «Procesar». Respaldo: `17,47` | `actual.json` | Rama `publicado` (`titulos.json`) y `registro/` | «Publicar» | No publica, y la app usa el rótulo automático |
-| «Publicar» `publicar.yml` (`informado`) | Los avisos. Respaldo: `26,56`. También un push en `app/` o en los consumidores | Las ramas `publicado` de procesamiento, titulador y servicios | Pages (`deploy-pages`) y una línea en `datos/cadena.jsonl` | — | Pages queda con lo último publicado |
+| «Publicar» `publicar.yml` (`informado`) | Los avisos. Respaldo: `26,56`. También un push en `app/` o en los consumidores | Las ramas `publicado` de procesamiento, titulador y servicios, y `ultima_recoleccion.json` del recolector | Pages (`deploy-pages`) y una línea en `datos/cadena.jsonl` | — | Pages queda con lo último publicado |
 
 - **Revisión de lo que llega:** `informado/consumir.py` revisa los temas y `informado/consumir_titulos.py`, los títulos. Si algo no sirve, queda lo último bueno.
 - **Ids estables entre corridas:** `agrupador/continuidad.py`, con `ids_anterior.json`.
@@ -40,7 +39,8 @@ Las ramas `publicado` y `clasificado` se pisan con `push -f`, así que no crecen
 | Workflow | Lo lanza | Qué hace |
 |---|---|---|
 | «Servicios (cada 10 minutos)» `servicios.yml` (`informado-servicios`) | Se relanza solo cada 10 min, con hasta 3 reintentos. Respaldo: `7 * * * *`, o un push | Tiempo y alertas del SMN cada 10 min. Dólar cada 30 min, de lunes a viernes de 10 a 15:30. Riesgo país una vez por día, desde las 6. Inflación el día del INDEC desde las 16, con la provisoria de los diarios si coinciden 3 |
-| «El tiempo (cada 10 minutos)» `tiempo.yml` (`informado`) | Se relanza solo. Respaldo: `3 * * * *` | **Es el respaldo** (rama `tiempo`). Se apaga cuando servicios dé lo mismo durante un día |
+| «El tiempo (cada 10 minutos)» `tiempo.yml` (`informado`) | Se relanza solo. Respaldo: `3 * * * *` | **Es el respaldo** (rama `tiempo`). Se apaga en el paso 1 |
+| «Respaldo de servicios» `recolectar.yml` (`informado`) | Por horario: `17 */2` y `47 */2` | **Es el respaldo** de indicadores y alertas del SMN, en `datos/`. Ya no recolecta notas (11/12). Se apaga en el paso 1 |
 
 La app lee servicios directo de la rama `publicado` y usa la copia de Pages como respaldo. Siempre gana el dato más nuevo.
 
@@ -68,7 +68,7 @@ La app lee servicios directo de la rama `publicado` y usa la copia de Pages como
 
 | Archivo | Qué tiene | Lo usa |
 |---|---|---|
-| `informado/config/fuentes.yaml` | Diarios, feeds, portadas, `excluir_titulos`, `excluir_secciones`, `servicio_sin_tema`, `clima_argentina` y `clima_exterior` | Recolector y agrupador |
+| `informado/config/fuentes.yaml` | Diarios, feeds, portadas, `excluir_titulos`, `excluir_secciones`, `servicio_sin_tema`, `clima_argentina` y `clima_exterior` | Recolector (el de `informado-recolector` la lee de acá hasta el paso 5) y agrupador |
 | `informado/config/temas.yaml` | Palabras de cada sección, `palabras_otros` y `secciones_otros` | Clasificador (el de procesamiento la lee de acá hasta el paso 5) |
 | `agrupador/agrupar.py` (procesamiento) | `PARAMS` (por ejemplo, `ventana_horas: 72`), `OTRA_CORTE`, `NO_AFECTA`, `AFECTA_TRANSITO` y `SERVICIOS` | Agrupador y avisos |
 | `agrupador/historias.py` (procesamiento) | `NO_ROTULO` | Rótulos |
@@ -83,7 +83,7 @@ La app lee servicios directo de la rama `publicado` y usa la copia de Pages como
 
 | Para | Comando | Dónde |
 |---|---|---|
-| Simular el procesamiento (clasificador y agrupador, como en producción) | `python procesar.py RUTA_DE_INFORMADO CARPETA_TEMPORAL --forzar` | En un clon de `informado-procesamiento`. Lee `datos/notas/` y `config/` de RUTA_DE_INFORMADO |
+| Simular el procesamiento (clasificador y agrupador, como en producción) | `python procesar.py RUTA_DE_INFORMADO CARPETA_TEMPORAL --datos RUTA_DEL_RECOLECTOR/datos --forzar` | En un clon de `informado-procesamiento`. Las notas salen del clon del recolector y `config/`, del de Informado |
 | Pruebas | `python -m pytest -q tests` | En cada repo |
 | Lanzar un workflow | `gh workflow run ARCHIVO.yml --repo nicoceijas/REPO --ref main` | Hace falta la clave |
 
@@ -94,7 +94,7 @@ Al simular, los ids pueden salir distintos de los publicados, así que se compar
 | Sombra | Archivo | Último resultado |
 |---|---|---|
 | Clasificador | `informado-procesamiento/verificacion/clasificador.json` | En producción desde el pull request #1 de procesamiento. La comparación sigue y dio idéntico |
-| Recolector | `informado-recolector/verificacion/recolector.json` | 24.706 notas contra 24.705, con un 0,9 % de diferencias en la posición en portada. Nico la dio por buena el 11/12 |
+| Recolector | `informado-recolector/verificacion/recolector.json` | Terminada: en producción desde el paso 3 (11/12). Última comparación: 24.706 notas contra 24.705, con un 0,9 % de diferencias en la posición en portada |
 | Servicios contra los respaldos | La revisión diaria | Idéntico en la primera comparación (4/12). Falta confirmar un día completo |
 
 ## Tareas programadas de Claude (según el 7/12; falta confirmarlo)

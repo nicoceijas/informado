@@ -1,4 +1,8 @@
-name: Recolectar
+name: Respaldo de servicios
+
+# 11/12 (paso 3 de la mudanza): las notas las recolecta nicoceijas/informado-recolector, y este workflow
+# ya no recolecta. Queda solo el respaldo de servicios (indicadores, alertas del SMN y tiempo), que se
+# apaga en el paso 1, cuando servicios dé lo mismo durante un día. Corre por horario.
 
 on:
   schedule:
@@ -35,34 +39,7 @@ jobs:
       # El ritmo de 2 horas lo marca reloj.yml. Los horarios de abajo son respaldo: miran la hora de
       # la última recolección y siguen solo si pasaron más de 90 minutos.
       - id: ver
-        env:
-          HORARIO: ${{ github.event.schedule }}
-        run: |
-          # Lanzada por el reloj, a mano o por un cambio: corre siempre. Por horario (respaldo): solo si
-          # la última recolección tiene más de 90 minutos, para no duplicar la del reloj.
-          if [ -z "$HORARIO" ]; then echo "correr=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, sys
-          from datetime import datetime, timezone
-          try:
-              inicio = datetime.fromisoformat(json.load(open("datos/ultima_recoleccion.json"))["inicio"])
-              minutos = (datetime.now(timezone.utc) - inicio).total_seconds() / 60
-          except Exception:
-              minutos = 9999
-          print(f"correr={'true' if minutos > 90 else 'false'}")
-          print(f"Última recolección hace {minutos:.0f} min", file=sys.stderr)
-          PY
-      # Sombra del recolector (4/12): se avisa al empezar, así nicoceijas/informado-recolector captura en el
-      # mismo minuto y después compara nota por nota con lo que guarda esta corrida. Si falla, no frena nada.
-      - name: Avisar a la sombra del recolector
-        if: steps.ver.outputs.correr == 'true'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
-        run: |
-          if [ -z "$GH_TOKEN" ]; then echo "::warning::Falta la clave INFORMADO_AVISOS: la sombra del recolector no corre."; exit 0; fi
-          gh workflow run recolectar.yml --repo nicoceijas/informado-recolector --ref main && echo "Aviso enviado a la sombra del recolector." \
-            || echo "::warning::No se pudo avisar a la sombra del recolector (¿la clave cubre informado-recolector?)."
+        run: echo "correr=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         if: steps.ver.outputs.correr == 'true'
         with:
@@ -73,9 +50,6 @@ jobs:
       - name: Pruebas
         if: steps.ver.outputs.correr == 'true'
         run: python -m pytest -q tests
-      - name: Recolectar
-        if: steps.ver.outputs.correr == 'true'
-        run: python -m informado.recolectar
       # Respaldo (4/12): el tiempo, las alertas y los indicadores los mide nicoceijas/informado-servicios a su
       # ritmo, y la app los lee de ahí. Estos tres pasos quedan unos días como respaldo, hasta comprobar que
       # servicios da lo mismo; después se sacan.
@@ -97,7 +71,7 @@ jobs:
           git config user.name "informado-bot"
           git config user.email "informado-bot@users.noreply.github.com"
           git add datos/
-          git commit -q -m "Datos: recolección $(date -u +%Y-%m-%dT%H:%MZ)" || echo "sin cambios"
+          git commit -q -m "Datos: respaldo de servicios $(date -u +%Y-%m-%dT%H:%MZ)" || echo "sin cambios"
           # Si alguien guardó mientras tanto, se rebasa; ante un choque, ganan los datos de esta corrida
           # (son los más nuevos). Si después de 3 intentos no se pudo guardar, la corrida falla a la vista.
           guardado=no
@@ -107,19 +81,3 @@ jobs:
             sleep 5
           done
           if [ "$guardado" != si ]; then echo "::error::No se pudieron guardar los datos en el repositorio"; exit 1; fi
-      # Los temas los arma nicoceijas/informado-procesamiento (decisión de Nico del 4/12): se le avisa
-      # que hay notas nuevas y, cuando publica el JSON, lanza «Publicar» acá, que publica la app.
-      - name: Avisar a informado-procesamiento que hay notas nuevas
-        if: steps.ver.outputs.correr == 'true'
-        continue-on-error: true   # sin clave, procesamiento lo encuentra en su revisión cada 30 minutos
-        env:
-          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
-        run: |
-          # Si el aviso falla, la corrida sigue (procesamiento revisa cada 30 minutos), pero queda una advertencia
-          # visible (4/12): antes fallaba en silencio.
-          if [ -z "$GH_TOKEN" ]; then echo "::warning::Falta la clave INFORMADO_AVISOS: queda el respaldo cada 30 minutos."; exit 0; fi
-          for i in 1 2; do
-            gh workflow run procesar.yml --repo nicoceijas/informado-procesamiento --ref main && { echo "Aviso enviado a informado-procesamiento."; exit 0; }
-            sleep 20
-          done
-          echo "::warning::No se pudo avisar a informado-procesamiento (¿venció la clave INFORMADO_AVISOS?). Queda el respaldo cada 30 minutos."
