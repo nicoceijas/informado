@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-11T02:19:56-03:00",
+ "actualizado": "2026-12-11T04:20:02-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 19.9,
-   "estado": "Parcialmente nublado",
-   "hora": "2026-12-11T02:15:00-03:00",
+   "temp": 20.8,
+   "estado": "Mayormente despejado",
+   "hora": "2026-12-11T04:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 19.7,
-   "max": 25.2,
+   "min": 20.2,
+   "max": 24.3,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-12",
      "estado": "Nublado",
-     "min": 21.0,
-     "max": 27.3,
+     "min": 21.4,
+     "max": 27.6,
      "lluvia": 14
     },
     {
      "fecha": "2026-12-13",
-     "estado": "Llovizna",
-     "min": 21.3,
-     "max": 27.9,
+     "estado": "Chaparrones",
+     "min": 20.5,
+     "max": 27.3,
      "lluvia": 31
     },
     {
      "fecha": "2026-12-14",
-     "estado": "Llovizna",
-     "min": 20.7,
-     "max": 30.4,
+     "estado": "Tormentas",
+     "min": 18.8,
+     "max": 26.4,
      "lluvia": 37
     }
    ],
@@ -76,5 +76,9 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [
+  "SMN tiepre: HTTPError: HTTP Error 503: Service Unavailable",
+  "SMN pron5d: HTTPError: HTTP Error 503: Service Unavailable",
+  "Open-Meteo gba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
