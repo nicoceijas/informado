@@ -31,10 +31,18 @@ jobs:
   disparar:
     runs-on: ubuntu-latest
     steps:
+      # 11/12 (paso 3 de la mudanza): la recolección la hace nicoceijas/informado-recolector. Este reloj lo
+      # lanza con la clave INFORMADO_AVISOS hasta que el reloj pase a Cloudflare. Si el aviso falla, el
+      # recolector corre igual con sus relojes de respaldo (17 y 47, cada 2 horas).
       - name: Lanzar la recolección
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run recolectar.yml --repo "$GITHUB_REPOSITORY" --ref main
+          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
+        run: |
+          for i in 1 2 3; do
+            gh workflow run recolectar.yml --repo nicoceijas/informado-recolector --ref main && { echo "Recolector lanzado."; exit 0; }
+            sleep 20
+          done
+          echo "::warning::No se pudo lanzar el recolector (¿venció la clave INFORMADO_AVISOS?). Queda su respaldo de cada 2 horas."
 
   esperar:
     needs: disparar

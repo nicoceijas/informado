@@ -57,6 +57,17 @@ jobs:
         run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-titulos /tmp/titulos || mkdir -p /tmp/titulos
       - name: Traer lo publicado por informado-servicios
         run: git clone -q --depth 1 --branch publicado https://github.com/nicoceijas/informado-servicios /tmp/servicios || mkdir -p /tmp/servicios
+      # 11/12 (paso 3 de la mudanza): la recolección la hace informado-recolector. Su
+      # ultima_recoleccion.json se copia a datos/ para la cadena y la alarma (informado/cadena.py).
+      - name: Traer la última recolección de informado-recolector
+        run: |
+          if git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nicoceijas/informado-recolector /tmp/recolector \
+             && git -C /tmp/recolector sparse-checkout set --no-cone datos/ultima_recoleccion.json \
+             && [ -s /tmp/recolector/datos/ultima_recoleccion.json ]; then
+            cp /tmp/recolector/datos/ultima_recoleccion.json datos/ultima_recoleccion.json
+          else
+            echo "::warning::No se pudo traer la última recolección de informado-recolector."
+          fi
       - name: Revisar y guardar
         run: |
           RESULTADO=$(python3 -m informado.consumir /tmp/publicado)
@@ -85,7 +96,7 @@ jobs:
         run: |
           git config user.name "informado-bot"
           git config user.email "informado-bot@users.noreply.github.com"
-          git add datos/temas/ datos/cadena.jsonl 2>/dev/null || git add datos/temas/
+          git add datos/temas/ datos/cadena.jsonl datos/ultima_recoleccion.json 2>/dev/null || git add datos/temas/
           if [ "$PUBLICAR" = si ] && [ "$RESULTADO" != nuevo ] && [ "$TITULOS" = nuevo ]; then
             git commit -q -m "Títulos: $(python3 -c 'import json;print(json.load(open("datos/temas/titulos.json"))["generado"])') (de informado-titulos)" || echo "sin cambios"
           elif [ "$PUBLICAR" = si ]; then
