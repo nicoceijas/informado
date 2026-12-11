@@ -15,7 +15,8 @@ Leé solo el documento que necesitás para la tarea. Desde el 7/12 se reorganiza
 | Cómo está hoy la app | `ESTADO.md` (borrador) | Proyecto de Claude. El `ESTADO.md` de este repositorio sigue vigente para las tareas programadas hasta la migración, y después pasa a `ESTADO-LEGACY.md` |
 | Qué se hizo y cuándo | `BITACORA.md` | Este repositorio |
 | Lo que se resuelve en el diseño | `DISENO.md` (borrador) | Proyecto de Claude |
-| Lo que se resuelve en la arquitectura | `ARQUITECTURA.md` (borrador) | Proyecto de Claude |
+| Adónde va el sistema y por qué (piezas, plataformas, etapas) | `ARQUITECTURA.md` (aprobado el 11/12) | Proyecto de Claude |
+| Lo que corre hoy: repositorios, workflows, relojes, claves y comandos | `MAPA.md` (aprobado el 11/12). Leelo solo si la tarea toca el sistema | Este repositorio |
 | Ideas que el uso tiene que validar | `HIPOTESIS.md` | Proyecto de Claude |
 | Propuestas de funciones nuevas | `NUEVAS-FUNCIONES.md` | Proyecto de Claude |
 
@@ -59,22 +60,11 @@ El JSON del reporte trae `sobre`: `nota`, `tema`, `titulo` (error en el nombre d
 - **Cada cambio se anota en `BITACORA.md`** (9/12): fecha, quién, qué, dónde, respaldo y cómo se deshace.
 - **Desde el 4/12, los temas los arma `nicoceijas/informado-procesamiento`** (paquete `agrupador/`: temas, historias y avisos), en sus propias máquinas. Informado no ejecuta ese código: solo consume el JSON que procesamiento publica en su rama `publicado` (workflow «Publicar», `informado/consumir.py`). Los cambios al agrupador se hacen allá, no en este repositorio. La configuración (`config/`) sigue acá.
 
-## 3. Mapa de repositorios (4/12)
+## 3. Reglas sobre las piezas (4/12, actualizado el 11/12)
 
-Cada pieza corre en sus propias máquinas y le pasa a la siguiente un archivo con formato acordado (`docs/formato.md` de `informado-procesamiento`). Cada pieza se cambia en su repositorio.
+El mapa técnico de lo que corre hoy (repositorios, workflows, relojes, claves y comandos) está en `MAPA.md`. Cada pieza se cambia en su repositorio.
 
-| Repositorio | Qué hace | Publica |
-|---|---|---|
-| `informado` | Recolector y clasificador (por ahora), «Publicar» (el **único** que publica Pages) y la app | `datos/notas/`, `datos/cadena.jsonl`, Pages |
-| `informado-procesamiento` | Agrupador: temas, historias y avisos. Clasificador (en sombra desde el 4/12: todavía manda el del recolector) | rama `publicado`: `actual.json`, `notas_semana.json`, `origen.json`; rama `clasificado`: `secciones.json` (sombra) |
-| `informado-servicios` | **Carril chico:** el tiempo y las alertas del SMN (cada 10 min), el dólar (cada 30 min, lunes a viernes de 10 a 15:30), el riesgo país (una vez por día desde las 6) y la inflación (según el calendario del INDEC, con la provisoria de los diarios) | rama `publicado`: `tiempo.json`, `alertas_smn.json`, `indicadores.json`, `estado.json` |
-| `informado-recolector` | Recolector (en sombra desde el 4/12: todavía manda el de Informado; lo lanza «Recolectar» al empezar y compara nota por nota) | `datos/notas/` propias, `verificacion/recolector.json` |
-| `informado-titulos` | **Titulador en producción (4/12):** pone título a las historias visibles; desde el 10/12 el modelo es Gemma 4 26B en Cloudflare Workers AI (antes, Qwen 3.5 4B en la máquina de GitHub, que sigue de respaldo). No rehace un título mientras no cambien sus notas. **Evaluación (10/12):** carpeta `evaluacion/` (150 historias congeladas con una ficha cada una) y workflow «Evaluar el titulador», a mano | rama `publicado`: `titulos.json`; `registro/AAAA-MM-DD.jsonl` y `evaluacion/resultados/` en `main` |
-
-- **Cadena de temas:** «Recolectar» guarda las notas y avisa a procesamiento → «Procesar» publica el JSON y avisa a Informado y al titulador → «Publicar» lo revisa, publica Pages y registra la vuelta en `datos/cadena.jsonl` (`informado/cadena.py`). Los ids de temas e historias se mantienen entre corridas (`agrupador/continuidad.py`, 4/12).
-- **Títulos (4/12, aprobado por Nico):** «Titular (producción)» de `informado-titulos` titula lo que cambió y avisa a «Publicar», que copia `titulos.json` (`informado/consumir_titulos.py`) y publica la app aunque no haya temas nuevos. La app muestra el título del titulador; si no hay o el control lo descartó, el rótulo automático. En modo Nico: «Auto: rótulo» debajo de cada título, «Bien» y «Mal», y la pantalla «Títulos» (`#titulos`, desde el panel de estado de Guardadas). Los demás usuarios solo tienen la banderita. Los avisos usan la clave `INFORMADO_AVISOS`; si fallan, cada lado revisa cada 30 minutos y queda una advertencia en la corrida.
 - **Ningún cambio del titulador entra a `main` sin evaluación (regla de Nico, 10/12/2026).** Las instrucciones, el modelo, el control, las pistas o cualquier otro cambio que afecte los títulos se evalúan antes con «Evaluar el titulador» de `informado-titulos` (carpeta `evaluacion/`). La prueba se hace con variantes de instrucciones en `evaluacion/variantes/` o lanzando el workflow desde una rama corta, nunca con una rama permanente. Solo entra si no empeora frente a la última medición de `main`. El pull request lleva los números de las dos mediciones. Objetivo (Nico, 10/12): al menos 90 % de títulos que cumplen su ficha, ningún dato inventado y menos de 5 % de descartes del control. Si un título correcto no cumple su ficha porque usa otras palabras, se corrige la ficha, nunca el resultado.
-- **Servicios:** la app los lee directo de la rama `publicado` de `informado-servicios`, con la copia de la página como respaldo (siempre gana el más nuevo). Mientras se comprueba que servicios da lo mismo, «Recolectar» y `tiempo.yml` siguen midiendo acá como respaldo.
 - **Inflación provisoria (aprobada por Nico el 4/12):** el día del INDEC, desde las 16, se toma de los títulos y bajadas de las notas si al menos 3 diarios coinciden. Se muestra «Provisorio» hasta que llega el dato oficial. Cambiar esta regla es un cambio de criterio.
 - **Alarmas:** los issues «Alarma: cadena de temas» (acá) y «Alarma: servicios» (en `informado-servicios`), etiqueta `alarma`, los abre y los cierra el workflow solo. No son reportes: la tarea de errores no los toca.
 - **Calendario del INDEC:** `config/servicios.yaml` de `informado-servicios`. Actualizarlo con fechas ya publicadas por el INDEC es mantenimiento: se puede hacer sin consultar, informándolo.
@@ -94,7 +84,7 @@ Se activan cuando exista el servicio de feedback (`ARQUITECTURA.md`). Claude ana
 
 | Alerta | Se dispara cuando… | Cómo le llega a Nico |
 |---|---|---|
-| **Roto** | Las alarmas que ya existen (sección 3), o el servicio de feedback no recibe nada en 24 horas habiendo gente que usa la app | Aviso al celular en el momento |
+| **Roto** | Las alarmas que ya existen (`MAPA.md`), o el servicio de feedback no recibe nada en 24 horas habiendo gente que usa la app, o un límite gratuito diario de Cloudflare llega al 80 % o se pasa (Nico, 11/12; lo calcula un Worker con reloj, `ARQUITECTURA.md`) | Aviso al celular en el momento |
 | **Informado no cumple** | «¿Te sentiste al día?» o «¿Algo de esto te afecta?» tienen menos de 70 % de «sí» en 7 días, o caen 15 puntos frente al promedio de las 4 semanas anteriores, con al menos 20 respuestas. O más del 40 % de los recorridos se abandona antes del cierre | Aviso al celular |
 | **Titulador** | El control descarta más del 10 % de los títulos visibles en un día, o hay 2 marcas «Mal» o banderitas sobre títulos el mismo día | Aviso al celular |
 | **Señal concentrada** | 3 usuarios distintos marcan lo mismo en 48 horas (un título, una nota en un tema, un aviso) | Si es un arreglo de nivel A o B, Claude lo hace y lo anota. Si no, pasa a «Decisión» |
