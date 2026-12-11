@@ -25,6 +25,11 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 11/12/2026
+
+- **11/12 · Nico → Claude · C** — **El titulador titula el hecho vigente.** Sus instrucciones dejan de pedir el hecho que originó el tema («lo que contaron las primeras notas») y piden el más nuevo que sigue vigente, como define `PRODUCTO.md`. Evaluación con las 150 historias en Cloudflare: 98 % de títulos que cumplen su ficha (147 de 150), frente a 95 % de las instrucciones anteriores; 0 inventados y 0 % de descartes en las dos. Empeora un caso (c116, pierde «Mercosur»). Es la primera aplicación de la regla de evaluar antes de cambiar. **Dónde:** `informado-titulos`, pull request #6 (`SISTEMA` en `titulador/redactar.py`). **Respaldo:** las dos mediciones en `evaluacion/resultados/` de `informado-titulos`. **Deshacer:** revertir el pull request #6.
+- **10-11/12 · Claude** — Primera medición del titulador de producción (Gemma 4 en Cloudflare, instrucciones de entonces): 94 %, corregido a 95 % al arreglar tres fichas que rechazaban sinónimos válidos. Google AI Studio quedó descartado por ahora como banco de pruebas: ahí Gemma 4 razona antes de responder y devuelve errores de sobrecarga. **Dónde:** `informado-titulos`, pull request #5. **Deshacer:** no aplica (no cambia producción).
+
 ### 10/12/2026
 
 - **10/12 · Nico → Claude · C** — **La evaluación del titulador pasa a `informado-titulos`** (carpeta `evaluacion/` y workflow «Evaluar el titulador», pull request #4), en lugar del repositorio `informado-evaluacion`: esta sesión no pudo subir al repositorio nuevo por un problema de permisos, y Nico decidió no esperar. `informado-evaluacion` queda vacío y se puede borrar. `CLAUDE.md` se corrige en el mismo sentido. **Dónde:** `informado-titulos` #4 y este pull request. **Respaldo:** pedido de Nico del 10/12. **Deshacer:** revertir los dos pull requests.
