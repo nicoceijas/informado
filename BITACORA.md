@@ -25,6 +25,10 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 13/12/2026
+
+- **13/12 · Nico → Claude** — **`PRODUCTO.md` y `ARQUITECTURA.md` pasan al repositorio**, copiados tal como están en el proyecto de Claude (aprobados el 9/12 y el 11/12). En la sección 0 de `CLAUDE.md`, los dos pasan a «Este repositorio». `DISENO.md` sigue en el proyecto como borrador 0. **Dónde:** `informado`, pull request de esta entrada. **Respaldo:** pedido de Nico del 13/12. **Deshacer:** revertir el pull request.
+
 ### 11/12/2026
 
 - **11/12 · Nico → Claude · C** — **Paso 3 de la mudanza: el recolector pasa a su repositorio.** El reloj de Informado lanza «Recolectar» de `informado-recolector` (con la clave `INFORMADO_AVISOS`), que guarda las notas allá y avisa a procesamiento. Procesamiento, la verificación y la inflación provisoria leen las notas del recolector. «Recolectar» de Informado ya no recolecta: queda como «Respaldo de servicios» hasta el paso 1. «Publicar» copia `ultima_recoleccion.json` del recolector para la cadena y la alarma. `datos/notas/` de Informado queda congelado. Simulado con la misma vuelta: los 12 temas de la semana son los mismos. Cambia el comando para simular (`--datos`). **Dónde:** `informado-recolector` #1, `informado-procesamiento` #2, `informado-servicios` #12 y el pull request de Informado de esta entrada. **Respaldo:** sombra aprobada por Nico el 11/12 y plan de etapas aprobado el 11/12. **Deshacer:** revertir los cuatro pull requests en orden inverso. Las notas recolectadas en el medio están en `informado-recolector`.
