@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-12T12:06:22-03:00",
+ "actualizado": "2026-12-13T03:28:52-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 27.1,
-   "estado": "Despejado",
-   "hora": "2026-12-12T12:00:00-03:00",
+   "temp": 24.1,
+   "estado": "Parcialmente nublado",
+   "hora": "2026-12-13T03:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.6,
-   "max": 31.1,
-   "fuente_minmax": "SMN",
+   "min": 21.7,
+   "max": 27.5,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
-     "fecha": "2026-12-13",
-     "estado": "Tormentas",
-     "min": 20.9,
-     "max": 29.7,
-     "lluvia": 31
-    },
-    {
      "fecha": "2026-12-14",
-     "estado": "Tormentas",
-     "min": 19.6,
-     "max": 26.5,
-     "lluvia": 84
+     "estado": "Chaparrones",
+     "min": 19.8,
+     "max": 28.1,
+     "lluvia": 64
     },
     {
      "fecha": "2026-12-15",
-     "estado": "Llovizna",
-     "min": 16.7,
-     "max": 27.4,
-     "lluvia": 23
+     "estado": "Mayormente despejado",
+     "min": 17.8,
+     "max": 28.2,
+     "lluvia": 8
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "Nublado",
+     "min": 16.8,
+     "max": 27.1,
+     "lluvia": 2
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,40 +41,43 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 27.9,
-   "estado": "Despejado",
-   "hora": "2026-12-12T12:00:00-03:00",
+   "temp": 23.0,
+   "estado": "Nublado",
+   "hora": "2026-12-13T03:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.8,
-   "max": 30.0,
-   "fuente_minmax": "SMN",
+   "min": 20.5,
+   "max": 28.2,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
-    {
-     "fecha": "2026-12-13",
-     "estado": "Tormentas",
-     "min": 20.7,
-     "max": 30.4,
-     "lluvia": 29
-    },
     {
      "fecha": "2026-12-14",
      "estado": "Tormentas",
-     "min": 18.3,
-     "max": 27.1,
-     "lluvia": 78
+     "min": 19.1,
+     "max": 27.9,
+     "lluvia": 69
     },
     {
      "fecha": "2026-12-15",
-     "estado": "Llovizna",
-     "min": 15.4,
-     "max": 27.0,
-     "lluvia": 22
+     "estado": "Parcialmente nublado",
+     "min": 15.8,
+     "max": 27.2,
+     "lluvia": 12
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "Nublado",
+     "min": 14.8,
+     "max": 29.2,
+     "lluvia": 2
     }
    ],
    "fuente_pronostico": "Open-Meteo",
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [],
+ "muestra": {
+  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  13/DIC/2026 00Hs.        19.4        68 |   6         0.0 \r\n  13/DIC/2026 03Hs.        20.2        47 |  12         0.0 \r\n  13/DIC/2026 06Hs.        17.0        45 |  11         1.1 \r\n  13/DIC/2026 09Hs.        18.7        41 |   8         5.0 \r\n  13/DIC/2026 12Hs.        24.0        47 |  11         0.2 \r\n  13/DIC/2026 15Hs.        28.6        98 |   8         0.0 \r\n  13/DIC/2026 18Hs.        21.7       106 |  15         0.6 \r\n  13/DIC/2026 21Hs.        20.2         2 |   8         4.0 \r\n  14/DIC/2026 00H"
+ }
 }
