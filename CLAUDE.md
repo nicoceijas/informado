@@ -11,11 +11,11 @@ Leé solo el documento que necesitás para la tarea. Desde el 7/12 se reorganiza
 | Para… | Leé | Dónde |
 |---|---|---|
 | Reglas de trabajo | Este archivo | Este repositorio |
-| Qué es Informado, para quién y cuándo cumple | `PRODUCTO.md` (aprobado el 9/12) | Proyecto de Claude |
+| Qué es Informado, para quién y cuándo cumple | `PRODUCTO.md` (aprobado el 9/12) | Este repositorio (desde el 13/12) |
 | Cómo está hoy la app | `ESTADO.md` (borrador) | Proyecto de Claude. El `ESTADO.md` de este repositorio sigue vigente para las tareas programadas hasta la migración, y después pasa a `ESTADO-LEGACY.md` |
 | Qué se hizo y cuándo | `BITACORA.md` | Este repositorio |
 | Lo que se resuelve en el diseño | `DISENO.md` (borrador) | Proyecto de Claude |
-| Adónde va el sistema y por qué (piezas, plataformas, etapas) | `ARQUITECTURA.md` (aprobado el 11/12) | Proyecto de Claude |
+| Adónde va el sistema y por qué (piezas, plataformas, etapas) | `ARQUITECTURA.md` (aprobado el 11/12) | Este repositorio (desde el 13/12) |
 | Lo que corre hoy: repositorios, workflows, relojes, claves y comandos | `MAPA.md` (aprobado el 11/12). Leelo solo si la tarea toca el sistema | Este repositorio |
 | Ideas que el uso tiene que validar | `HIPOTESIS.md` | Proyecto de Claude |
 | Propuestas de funciones nuevas | `NUEVAS-FUNCIONES.md` | Proyecto de Claude |
