@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-14T07:14:38-03:00",
+ "actualizado": "2026-12-14T11:20:09-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 20.4,
+   "temp": 28.2,
    "estado": "Despejado",
-   "hora": "2026-12-14T07:00:00-03:00",
+   "hora": "2026-12-14T11:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 17.1,
@@ -15,24 +15,24 @@
    "pronostico": [
     {
      "fecha": "2026-12-15",
-     "estado": "Llovizna",
-     "min": 17.9,
-     "max": 28.6,
-     "lluvia": 16
+     "estado": "Nublado",
+     "min": 18.2,
+     "max": 29.3,
+     "lluvia": 12
     },
     {
      "fecha": "2026-12-16",
      "estado": "Nublado",
      "min": 18.7,
-     "max": 28.8,
-     "lluvia": 2
+     "max": 28.1,
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-17",
-     "estado": "Nublado",
-     "min": 23.1,
-     "max": 33.0,
-     "lluvia": 13
+     "estado": "Llovizna",
+     "min": 22.6,
+     "max": 32.9,
+     "lluvia": 15
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,9 +41,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 19.7,
+   "temp": 27.5,
    "estado": "Mayormente despejado",
-   "hora": "2026-12-14T07:00:00-03:00",
+   "hora": "2026-12-14T11:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 18.7,
@@ -52,24 +52,24 @@
    "pronostico": [
     {
      "fecha": "2026-12-15",
-     "estado": "Chaparrones",
-     "min": 15.8,
-     "max": 26.9,
+     "estado": "Llovizna",
+     "min": 16.1,
+     "max": 27.4,
      "lluvia": 14
     },
     {
      "fecha": "2026-12-16",
      "estado": "Nublado",
-     "min": 16.5,
-     "max": 30.7,
+     "min": 16.6,
+     "max": 31.2,
      "lluvia": 0
     },
     {
      "fecha": "2026-12-17",
-     "estado": "Nublado",
-     "min": 20.4,
-     "max": 31.9,
-     "lluvia": 16
+     "estado": "Llovizna",
+     "min": 20.5,
+     "max": 33.6,
+     "lluvia": 27
     }
    ],
    "fuente_pronostico": "Open-Meteo",
