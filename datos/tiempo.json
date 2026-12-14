@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-13T20:53:01-03:00",
+ "actualizado": "2026-12-14T07:14:38-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 25.8,
-   "estado": "Nublado",
-   "hora": "2026-12-13T20:45:00-03:00",
+   "temp": 20.4,
+   "estado": "Despejado",
+   "hora": "2026-12-14T07:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 17.8,
-   "max": 26.6,
+   "min": 17.1,
+   "max": 27.9,
    "fuente_minmax": "SMN",
    "pronostico": [
     {
-     "fecha": "2026-12-14",
-     "estado": "Tormentas",
-     "min": 19.7,
-     "max": 25.7,
-     "lluvia": 71
-    },
-    {
      "fecha": "2026-12-15",
      "estado": "Llovizna",
-     "min": 16.7,
-     "max": 26.7,
-     "lluvia": 14
+     "min": 17.9,
+     "max": 28.6,
+     "lluvia": 16
     },
     {
      "fecha": "2026-12-16",
      "estado": "Nublado",
-     "min": 17.7,
-     "max": 26.4,
+     "min": 18.7,
+     "max": 28.8,
      "lluvia": 2
+    },
+    {
+     "fecha": "2026-12-17",
+     "estado": "Nublado",
+     "min": 23.1,
+     "max": 33.0,
+     "lluvia": 13
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,35 +41,35 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 24.6,
-   "estado": "Llovizna",
-   "hora": "2026-12-13T20:45:00-03:00",
+   "temp": 19.7,
+   "estado": "Mayormente despejado",
+   "hora": "2026-12-14T07:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.3,
-   "max": 27.1,
+   "min": 18.7,
+   "max": 28.7,
    "fuente_minmax": "SMN",
    "pronostico": [
     {
-     "fecha": "2026-12-14",
-     "estado": "Tormentas",
-     "min": 18.4,
-     "max": 25.7,
-     "lluvia": 63
-    },
-    {
      "fecha": "2026-12-15",
-     "estado": "Llovizna",
-     "min": 14.5,
-     "max": 26.3,
-     "lluvia": 18
+     "estado": "Chaparrones",
+     "min": 15.8,
+     "max": 26.9,
+     "lluvia": 14
     },
     {
      "fecha": "2026-12-16",
      "estado": "Nublado",
-     "min": 15.9,
-     "max": 28.2,
+     "min": 16.5,
+     "max": 30.7,
      "lluvia": 0
+    },
+    {
+     "fecha": "2026-12-17",
+     "estado": "Nublado",
+     "min": 20.4,
+     "max": 31.9,
+     "lluvia": 16
     }
    ],
    "fuente_pronostico": "Open-Meteo",
