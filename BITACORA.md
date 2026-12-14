@@ -25,6 +25,10 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 14/12/2026
+
+- **14/12 · Nico → Claude** — **`ARQUITECTURA.md` actualizado** con lo hecho entre el 11 y el 14/12: el recolector y el clasificador en producción (pasos 2 y 3), el arreglo del riesgo país, la evaluación de los temas (38 casos y notas congeladas), lo aprendido en las iteraciones del agrupador, el editor como decisión pendiente, el cupo medido de Workers AI y el riesgo de que «Hoy» pase de 19 a 90 temas, con el tope de títulos que hace falta. Es la misma versión que está en el proyecto de Claude. Del proyecto se borró la copia vieja de `MAPA.md`: la que vale es la de este repositorio. **Dónde:** `informado`, pull request de esta entrada. **Respaldo:** pedido de Nico del 14/12. **Deshacer:** revertir el pull request.
+
 ### 13/12/2026
 
 - **13/12 · Nico → Claude** — **`PRODUCTO.md` y `ARQUITECTURA.md` pasan al repositorio**, copiados tal como están en el proyecto de Claude (aprobados el 9/12 y el 11/12). En la sección 0 de `CLAUDE.md`, los dos pasan a «Este repositorio». `DISENO.md` sigue en el proyecto como borrador 0. **Dónde:** `informado`, pull request de esta entrada. **Respaldo:** pedido de Nico del 13/12. **Deshacer:** revertir el pull request.
