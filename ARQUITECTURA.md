@@ -1,6 +1,6 @@
 # Informado · Arquitectura
 
-**Aprobado por Nico el 11/12/2026.** Reúne lo conversado entre el 9 y el 11/12. Pasa al repositorio `informado` junto con los demás documentos nuevos.
+**Aprobado por Nico el 11/12/2026. Actualizado el 14/12** con lo que se hizo entre el 11 y el 14/12: los pasos 2 y 3 de la mudanza, el arreglo del riesgo país, la evaluación de los temas y las iteraciones del agrupador. Nico revisa los cambios. Pasa al repositorio `informado` junto con los demás documentos nuevos.
 
 Este documento describe **adónde va el sistema** y marca qué está hecho (✅) y qué falta (⏳). Para cada pieza dice qué hace, dónde corre y por qué. Hay otros documentos para lo demás:
 - **Detalle técnico de lo que corre hoy** (workflows, relojes, claves, comandos): `MAPA.md`.
@@ -13,7 +13,7 @@ Este documento describe **adónde va el sistema** y marca qué está hecho (✅)
 Informarse con datos de hace 2 horas no convive con el principio de Informado. No se busca la inmediatez de una red social, pero sí actualizar tan rápido como lo permitan la tecnología y la gratuidad (Nico, 9/12). **Con este criterio se resuelve el resto de la arquitectura.**
 
 - **Objetivo: una vuelta cada 10 minutos** (Nico, 10/12). Una nota nueva tendría que llegar a la app en unos 15 minutos.
-- **Hoy la vuelta es cada 2 horas, y casi todo ese tiempo es espera.** En 66 vueltas medidas el 9/12, la espera entre recolecciones fue de 120 minutos, la recolección de 1, el procesamiento de 1 y la publicación de medio minuto. Más del 95 % de la demora es espera, no trabajo.
+- **La vuelta sigue siendo cada 2 horas (14/12), y casi todo ese tiempo es espera.** En 66 vueltas medidas el 9/12, la espera entre recolecciones fue de 120 minutos, la recolección de 1, el procesamiento de 1 y la publicación de medio minuto. Más del 95 % de la demora es espera, no trabajo.
 - **Hay tres frenos:**
   1. **El reloj de GitHub no es confiable.** Las corridas programadas se atrasan o directamente no se hacen. El titulador, con un reloj de cada 30 minutos, corrió 6 veces en dos días y medio.
   2. **GitHub Pages manda todo con 10 minutos de caché fija**, y eso no se puede cambiar.
@@ -49,7 +49,7 @@ Cada límite gratuito se estima con números antes de usarlo.
 | Lecturas en D1 | 5 millones por día | Casi 5 millones, si el agrupador leyera 30 días de notas en cada vuelta | **El agrupador guarda una copia de trabajo en la caché de GitHub y a D1 le pide solo lo nuevo.** D1 es la fuente: si la caché se pierde, se rearma una vez |
 | Tamaño de una base de D1 | 500 MB (5 GB por cuenta, hasta 10 bases) | Entre 1 y 2,5 MB por día: una base se llena en algo más de 6 meses | Se confirma con datos reales. Cuando el recolector guarde todo (sección 4) hay que recalcularlo |
 | Tamaño de una fila de D1 | 2 MB | Los archivos más grandes de la app pesan 1,5 MB | Se guardan comprimidos |
-| Cupo de Workers AI | Unos 600 títulos por día | Más de 1.400 si se rehicieran los títulos con cada nota nueva | **Se rehacen solo cuando cambia el hecho vigente** (sección 7) |
+| Cupo de Workers AI | 10.000 neuronas por día, unos 600 títulos. Gemma 4 cuesta 0,10 dólares por millón de tokens de entrada y 0,30 por millón de salida | El titulador usó entre 127 y 214 títulos por día del 11 al 13/12, alrededor de un tercio del cupo. Serían más de 1.400 si se rehicieran los títulos con cada nota nueva. Si entra el editor del agrupador (sección 6), suma unas 7,5 neuronas por pregunta: una vuelta completa sin nada guardado gasta unas 5.200 | **Los títulos se rehacen solo cuando cambia el hecho vigente** (sección 7). ⏳ Falta medir el gasto diario del editor, con sus respuestas guardadas, antes de decidir si entra |
 
 **Alertas de límites (Nico, 11/12):** Nico recibe una alerta cuando se usa el 80 % de un límite diario y otra si se pasa. Si se pasa, el servicio deja de responder hasta el día siguiente, pero no cobra nada.
 
@@ -64,23 +64,24 @@ SMN, dólar, INDEC → servicios ───────────────�
 
 | Pieza | Qué hace | Repositorio | Estado |
 |---|---|---|---|
-| **Recolector** | Captura las notas de los diarios | `informado-recolector` | ⏳ En sombra desde el 4/12. Todavía manda el de `informado` |
-| **Clasificador** | Le asigna a cada nota una sección de Informado (en los datos va en el campo `tema`, aunque no es el tema) | `informado-procesamiento` | ⏳ En sombra desde el 4/12. Todavía manda el de `informado` |
+| **Recolector** | Captura las notas de los diarios. Borra las más viejas, así que guarda unas 3 semanas | `informado-recolector` | ✅ Desde el 11/12 (paso 3). Lo lanza el reloj de `informado` y usa la configuración de `informado` hasta el paso 5 |
+| **Clasificador** | Le asigna a cada nota una sección de Informado (en los datos va en el campo `tema`, aunque no es el tema) | `informado-procesamiento` | ✅ Desde el 11/12 (paso 2): «Procesar» lo corre antes del agrupador |
 | **Agrupador** | Arma los temas, las historias y los avisos de «Antes de salir» y «Lo que viene» | `informado-procesamiento` | ✅ Desde el 4/12 |
 | **Titulador** | Le pone título a cada historia visible | `informado-titulos` | ✅ Desde el 4/12 |
 | **Servicios** | El tiempo, las alertas del SMN, el dólar, el riesgo país y la inflación | `informado-servicios` | ✅ Desde el 4/12 |
-| **Informado** | Solo la app: lo que se muestra, el diseño y la experiencia de uso | `informado` | ✅ La app. ⏳ Todavía guarda el recolector y el clasificador |
+| **Informado** | Solo la app: lo que se muestra, el diseño y la experiencia de uso | `informado` | ✅ La app. Desde el 11/12 ya no recolecta. ⏳ Todavía tiene el reloj de la recolección, la configuración, los respaldos de servicios y el código viejo del recolector (pasos 1 y 5) |
 
 - **La app se queda en `informado`**, porque la dirección de Pages sale del nombre del repositorio. Las que se mudan son las otras piezas.
 - **Dos carriles.** Las noticias van por el carril grande. Los servicios, por el chico, cada uno a su ritmo: el tiempo y las alertas cada 10 minutos, el dólar cada 30 minutos en horario de mercado, el riesgo país una vez por día y la inflación el día que publica el INDEC. Los dos carriles comparten una regla: lo que se publica se revisa antes, nunca vuelve atrás y, si algo falla, queda lo último bueno.
 - **Trazabilidad.** Cada vuelta queda registrada: cuándo se recolectó, cuándo se procesó, cuánto tardó y qué parte de lo recolectado llega a verse. Las alarmas se abren y se cierran solas como *issues* de GitHub, y Nico ve el panel «Estado de Informado» en modo Nico.
+- **Mapa técnico.** El detalle de lo que corre hoy está en `MAPA.md`, en el repositorio `informado` desde el 11/12. `CLAUDE.md` quedó solo con las reglas.
 
 ## 4. Cómo viaja la información
 
 ### Hoy
 
-1. Un reloj de GitHub lanza «Recolectar» cada 2 horas. Recolecta, clasifica, guarda las notas en git y avisa a procesamiento.
-2. «Procesar» arma los temas, los publica y avisa a la app y al titulador.
+1. El reloj de `informado`, que es de GitHub, lanza «Recolectar» de `informado-recolector` cada 2 horas. Recolecta, guarda las notas en git y avisa a procesamiento.
+2. «Procesar» corre el clasificador y después el agrupador, publica los temas y avisa a la app y al titulador.
 3. El titulador titula lo que cambió y avisa a la app.
 4. «Publicar» revisa lo que llega y publica la app en Pages.
 
@@ -98,11 +99,11 @@ Las piezas se avisan con la clave `INFORMADO_AVISOS`. Si un aviso falla, cada pi
 
 | Paso | Qué cambia | Estado |
 |---|---|---|
-| 1. Apagar los respaldos de servicios | Se sacan `tiempo.yml` y los pasos de servicios de «Recolectar». La app deja de leer la rama `tiempo` | ⏳ La comparación dio idéntico |
-| 2. Clasificador a procesamiento | «Procesar» toma la sección de cada nota de su propio clasificador, y la configuración del clasificador pasa allá | ⏳ La sombra dio idéntica |
-| 3. Recolector a su repositorio | Se apaga el reloj de `informado` y se prende el del recolector. Procesamiento lee lo que guarda el recolector | ⏳ Nico dio por buena la sombra el 11/12: el 0,9 % de diferencias es de posición en portada, por los 8 segundos que la sombra arranca después |
+| 1. Apagar los respaldos de servicios | Se sacan `tiempo.yml` y el «Respaldo de servicios» de `informado`. La app deja de leer la rama `tiempo` | ⏳ Al compararlos, el 11/12, apareció un error: el riesgo país de servicios llegaba con un día de atraso. Se arregló ese día (`informado-servicios` #11). Falta confirmar un día completo sin diferencias |
+| 2. Clasificador a procesamiento | «Procesar» toma la sección de cada nota de su propio clasificador | ✅ 11/12. Los temas salieron idénticos byte a byte. La configuración del clasificador pasa en el paso 5 |
+| 3. Recolector a su repositorio | Procesamiento, la verificación y la inflación provisoria leen lo que guarda el recolector. `informado` deja de recolectar | ✅ 11/12. Los 12 temas de la semana salieron iguales. El reloj sigue en `informado` y lanza al recolector, hasta el paso 6 |
 | 4. Exclusiones al clasificador | El recolector guarda todo lo que traen los feeds y el clasificador marca como «descartada» cada nota que no va, con su motivo | ⏳ Necesita su propia sombra |
-| 5. Limpieza de `informado` | Se borra el código, la configuración y los workflows del recolector | ⏳ |
+| 5. Limpieza de `informado` | Se borran el código y los workflows del recolector, y la configuración pasa a procesamiento y al recolector | ⏳ |
 | 6. Reloj en Cloudflare, cada 30 minutos | El archivo sigue en git. Mientras tanto, git crece 4 veces más rápido | ⏳ |
 | 7. Archivo y entrega en Cloudflare, cada 10 minutos | Las notas van a D1, la app lee del Worker y git deja de crecer | ⏳ |
 
@@ -139,20 +140,38 @@ Estas definiciones no son estructurales: responden a lo que hacía falta para un
 - **Une de más.** Un tema de León XIV juntó cuatro asuntos del Papa, más dos notas del Nobel de la Paz que entraron por una nota sin bajada que nombraba a los dos (propuesta F del `ESTADO.md` del repositorio).
 - **Parte de menos.** La historia de Santucho pasó de 35 notas y se partió.
 
-**Qué se hace, en orden:**
-1. **Primero se cambia cómo se une, todavía con palabras:**
-   - Una nota entra a un grupo si se parece al grupo en conjunto, no a una sola de sus notas.
-   - Una nota sin bajada no puede unir dos grupos.
-   - Se saca el tope de 35 notas, si la medición lo confirma.
-2. **Si con eso no alcanza, se agrupa por significado:** cada nota se compara por su huella de significado (*embedding*) y no por sus palabras. **La huella se calcula en GitHub con un modelo chico**, que es gratis, no gasta el cupo de Workers AI y deja que las tareas de Claude simulen el agrupador. Las huellas no van a D1, porque pesan unos 4 KB por nota y llenarían una base en unos 3 meses: se guardan en la copia de trabajo del agrupador.
+**Un asunto es la historia con su desarrollo** (Nico, 11 y 13/12): la previa y el resultado (los árbitros de la final van con el partido), el hecho y sus repercusiones (la declaración de Redrado va con la reforma del BCRA) y los episodios de un mismo conflicto. No son la misma historia un mismo protagonista en hechos distintos ni el mismo hecho en otro país (la recesión de Francia y la argentina).
+
+**Cómo se arma un tema** ⏳ Está en iteración en la rama `iteracion-temas` de `informado-procesamiento`. El detalle de cada iteración está en `evaluacion/temas/ITERACIONES.md`.
+1. **Con palabras.** Una nota entra a un grupo si se parece al grupo en conjunto (unión por promedio), y ya no por parecerse a una sola nota en cadena. No hay tope de notas. La similitud se calcula también con el texto sin nombres propios, para que un protagonista no junte asuntos distintos. Una segunda pasada une los pedazos de un mismo asunto si comparten nombres **y** de qué hablan. Las notas que el clasificador manda a «otros» (columnas, notas de contexto) pueden sumarse a un tema, aunque no lo forman solas.
+2. **El editor, en los casos dudosos.** Un modelo de lenguaje, el mismo Gemma 4 del titulador, responde «¿estas notas son parte de la misma historia?» antes de unir dos grupos parecidos. También saca una nota internacional que haya quedado dentro de un grupo nacional. Cada respuesta se guarda, así una pregunta se hace una sola vez, y hay un tope de preguntas. **Es un cambio de tecnología y todavía no está decidido:** primero hay que medir cuánto cupo gasta por día (sección 2).
+
+**Lo que se probó y se descartó:**
+- **Ajustar parámetros:** no alcanza. Sacar el tope hace que la cadena junte de más.
+- **El significado con un modelo chico (*embeddings*):** empeora. Agrupa por tema general («economía», «el Papa»), no por historia.
+- **Que el editor reordene los grupos mezclados:** empeora. Corta por hecho, no por historia.
+- **Preguntarle al editor por «el mismo asunto»:** el modelo lo entiende como «el mismo hecho» y separa de más. Con «la misma historia» y los ejemplos de `PRODUCTO.md`, decide como Nico.
 
 **Se da de baja la propuesta 2** (umbral más bajo para nombres poco comunes, el caso Santucho), que se había aprobado el 27/11 y nunca se aplicó. «Poco común» no se puede medir: contra el castellano en general, «Milei» sale tan raro como «Santucho» (2,11 contra 2,03 en `wordfreq`, una lista anterior a Milei), y contra nuestras notas, un nombre se vuelve frecuente justo cuando es noticia. La reemplazan los dos pasos de arriba.
 
-**Se mide con el mismo conjunto de prueba que la vigencia:** cada tema suma una ficha de composición que dice qué notas van y cuáles no. **Objetivo: 95 % de notas bien ubicadas y ningún asunto de los 12 partido en dos.** Primeros casos: León XIV, Santucho, Redrado y las propuestas G (temas que juntan asuntos), J (el deck de Caballito partido en dos) y K (Francia en el tema de la recesión argentina).
+**Cómo se mide** ✅ desde el 11/12: `evaluacion/temas/` de `informado-procesamiento`. El evaluador corre el clasificador y el agrupador a la hora de cada caso, igual que en producción, y compara con las fichas.
+- **38 casos:** 11 errores conocidos (los asuntos del Papa, Santucho, Francia, Caballito, Redrado y otros), 26 controles elegidos al azar que hoy salen bien, para que lo que mejora un caso no rompa otro, y el caso de las jubilaciones. Las fichas las arma Claude. ⏳ Falta que Nico revise una muestra, y llegar a unos 100 casos.
+- **Las notas de la evaluación están congeladas** (del 20/11 al 12/12), porque el recolector borra las viejas.
+- **Objetivo (Nico, 11/12):** 95 % de notas bien ubicadas, ningún asunto partido, 95 % de vigencia bien y ningún vigente oculto.
+
+| Medición (38 casos) | Notas bien | Casos bien | Partidos | Vigencia | Ocultos |
+|---|---|---|---|---|---|
+| Lo que corre hoy | 70,6 % | 27 | 5 | 80 % | 2 |
+| Mejor solo con palabras (iteración 9) | 92,5 % | 33 | 4 | 100 % | 0 |
+| Mejor con el editor (iteración 13, 13/12) | 92,8 % | 35 | 3 | 100 % | 0 |
+
+Quedan Santucho, Central-Gimnasia y Redrado. A Redrado el editor no llegó a preguntarle, porque se agotó el tope de preguntas. Esto sigue en la iteración 14.
+
+**Antes de pasar a producción hay que resolver un riesgo** ⏳ que los casos no medían. Con los cambios, el agrupador arma casi el doble de temas: 820 contra 430 con los datos del 12/12. Eso es bueno, porque entran notas que antes quedaban afuera. Pero «Hoy» pasa de 19 a 90 temas, y como el titulador titula todo lo visible, los títulos por día se multiplicarían. Antes de pasar a producción hacen falta dos cosas: **un tope de lo que se titula** y **que la evaluación mida también estos números generales**.
 
 ### Cuándo un tema está vigente
 
-`PRODUCTO.md` pide que un tema valga por si sigue vigente, no por cuánto se habló de él. Es lo más difícil que se le pidió al agrupador. ⏳ Nada de esto está hecho para los temas. Desde el 11/12, el titulador ya titula el hecho vigente de cada tema.
+`PRODUCTO.md` pide que un tema valga por si sigue vigente, no por cuánto se habló de él. Es lo más difícil que se le pidió al agrupador. ⏳ En producción no hay nada de esto todavía. En la rama de iteración ya funciona la ventana de 24 horas, con 100 % de vigencia bien en la evaluación. Desde el 11/12, el titulador titula el hecho vigente de cada tema.
 
 **Semana de calendario o 7 días móviles:** la pregunta quedó cerrada (Nico, 11/12), porque la vista de la semana sale. Los temas se miden con la ventana de 24 horas que avanza, y la memoria es de 30 días.
 
@@ -178,6 +197,7 @@ Puede fallar de dos maneras, y las dos importan (Nico, 9/12): no llegar a tiempo
 - **Evaluación:** 150 historias congeladas con una ficha cada una. Ningún cambio del titulador entra a `main` sin una evaluación que no empeore (`CLAUDE.md`). Medición vigente: **98 %** de títulos que cumplen su ficha, ningún dato inventado y 0 % de descartes. Objetivo: 90 %, ninguno y menos de 5 %.
 - **El control revisa la forma, no el sentido**, y tiene tres agujeros: no revisa la primera palabra del título, compara pedazos de palabra y no palabras enteras («Ana» pasa si las notas dicen «mañana») y no distingue los nombres de las palabras comunes. ⏳ Taparlos es de nivel C, y se puede medir antes de pasarlo.
 - **Si no hay título del titulador, la app muestra el titular real** que elige el agrupador, no el rótulo automático (Nico, 9/12). ⏳ Es un cambio en la app.
+- **Tope de lo que se titula** ⏳ Con el agrupador nuevo, «Hoy» puede pasar de 19 a 90 temas (sección 6). El titulador debería titular solo lo que la app muestra. Falta definir cuánto es eso, y es una decisión de diseño (`DISENO.md`).
 
 ## 8. Búsqueda en todas las notas
 
@@ -219,10 +239,13 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 
 ## 11. Qué necesita Nico
 
-- **Hacer el merge del pull request #20** en `informado`. Suma `MAPA.md`, deja en la sección 3 de `CLAUDE.md` solo las reglas y lo anota en `BITACORA.md`.
-- **Aprobar cada paso de la mudanza** (sección 4) a medida que Claude lo proponga.
+- **Hacer los merges de los pasos que faltan de la mudanza** (sección 4) a medida que Claude los proponga. Los pull requests de los pasos 2 y 3, `MAPA.md` y la evaluación de los temas ya entraron (11 y 12/12).
+- **Decidir si el editor del agrupador pasa a producción** (sección 6), cuando estén los números del cupo diario.
+- **Revisar una muestra de las fichas de la evaluación de los temas** (`evaluacion/temas/casos.json`), y decir si la granularidad es la correcta. Por ejemplo: ¿la demanda contra el ICE en Nueva York y las huelgas de hambre en sus centros son la misma historia?
+- **Definir cuántos temas muestra «Hoy»** en la app, para ponerle un tope al titulador (sección 7).
 - **Habilitar `api.cloudflare.com`** en claude.ai, cuando exista el servicio de feedback.
 - **Renovar la clave `INFORMADO_AVISOS` antes del 9/3/2027.** No se renueva sola. Hay que cambiar en la revisión diaria, hoy pausada, la fecha del aviso: del 17/2 al 23/2.
 - **Borrar lo que ya no se usa:** el repositorio vacío `informado-evaluacion` y el secreto `GEMINI_API_KEY` de `informado-titulos`. Antes, Claude confirma que ningún workflow lo usa: el de prueba todavía lo nombra.
 - **Decidir si `informado-titulos` pasa a llamarse `informado-titulador`.**
 - **Hacer los merges a `main`.** El control de seguridad de las sesiones de Claude no se los deja hacer a Claude.
+- **Hecho el 13/12:** cargar en `informado-procesamiento` los secretos de Cloudflare, para los experimentos del editor.
