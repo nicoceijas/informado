@@ -1,6 +1,6 @@
 # Informado · Arquitectura
 
-**Aprobado por Nico el 11/12/2026. Actualizado el 14/12** con lo que se hizo entre el 11 y el 14/12: los pasos 2 y 3 de la mudanza, el arreglo del riesgo país, la evaluación de los temas y las iteraciones del agrupador. Nico revisa los cambios. Pasa al repositorio `informado` junto con los demás documentos nuevos.
+**Aprobado por Nico el 11/12/2026. Actualizado el 15/12** con lo que se hizo entre el 11 y el 15/12: los pasos 2 y 3 de la mudanza, el arreglo del riesgo país, la evaluación de los temas, las iteraciones del agrupador (hasta la 15) y lo que se midió del cupo de Workers AI, del editor y de los títulos con vueltas cada 10 minutos. Nico revisa los cambios.
 
 Este documento describe **adónde va el sistema** y marca qué está hecho (✅) y qué falta (⏳). Para cada pieza dice qué hace, dónde corre y por qué. Hay otros documentos para lo demás:
 - **Detalle técnico de lo que corre hoy** (workflows, relojes, claves, comandos): `MAPA.md`.
@@ -35,6 +35,8 @@ Informarse con datos de hace 2 horas no convive con el principio de Informado. N
 - **GitHub Actions es gratis mientras los repositorios sean públicos.** Con 144 vueltas por día, pasarlos a privados dejaría de serlo.
 - **Para que siga siendo gratis se usan solo D1, KV y Workers**, que al pasar el límite diario cortan en lugar de cobrar. R2 no se usa, porque pide un medio de pago y podría facturar.
 - **Cuenta de Cloudflare:** la creó Nico el 10/12.
+- **El cupo de Cloudflare no se multiplica con más cuentas:** sus condiciones prohíben usar el servicio para esquivar los límites de uso. Sí se pueden repartir tareas entre servicios distintos, cada uno con su cupo.
+- **Otros servicios de modelos gratis (relevados el 14/12):** **GitHub Models no es opción, porque GitHub lo retiró el 30/7/2026** (probado el 15/12: ya no responde). Groq da hoy 100 pedidos y 200.000 tokens por día y por modelo. Gemini (Google) tiene cupo gratis para sus modelos Flash, pero lo recortó mucho y pide una clave nueva. OpenRouter da 50 pedidos por día sin pagar. Cerebras ya no tiene cupo gratis. Todos cambian seguido, así que ninguna pieza puede depender de uno solo: si el modelo no responde, el agrupador sigue con las palabras.
 
 ### Límites gratis que se usan (verificados el 11/12)
 
@@ -49,7 +51,7 @@ Cada límite gratuito se estima con números antes de usarlo.
 | Lecturas en D1 | 5 millones por día | Casi 5 millones, si el agrupador leyera 30 días de notas en cada vuelta | **El agrupador guarda una copia de trabajo en la caché de GitHub y a D1 le pide solo lo nuevo.** D1 es la fuente: si la caché se pierde, se rearma una vez |
 | Tamaño de una base de D1 | 500 MB (5 GB por cuenta, hasta 10 bases) | Entre 1 y 2,5 MB por día: una base se llena en algo más de 6 meses | Se confirma con datos reales. Cuando el recolector guarde todo (sección 4) hay que recalcularlo |
 | Tamaño de una fila de D1 | 2 MB | Los archivos más grandes de la app pesan 1,5 MB | Se guardan comprimidos |
-| Cupo de Workers AI | 10.000 neuronas por día, unos 600 títulos. Gemma 4 cuesta 0,10 dólares por millón de tokens de entrada y 0,30 por millón de salida | El titulador usó entre 127 y 214 títulos por día del 11 al 13/12, alrededor de un tercio del cupo. Serían más de 1.400 si se rehicieran los títulos con cada nota nueva. Si entra el editor del agrupador (sección 6), suma unas 7,5 neuronas por pregunta: una vuelta completa sin nada guardado gasta unas 5.200 | **Los títulos se rehacen solo cuando cambia el hecho vigente** (sección 7). ⏳ Falta medir el gasto diario del editor, con sus respuestas guardadas, antes de decidir si entra |
+| Cupo de Workers AI | 10.000 neuronas por día (día UTC: se reinicia a las 21 de Argentina). **La cuenta desde el precio por token no sirve:** daba 7,5 neuronas por pregunta del editor, y el 14/12 se midieron unas 19 | El titulador hizo entre 127 y 214 títulos por día del 11 al 13/12. ⏳ Cuántas neuronas gasta un título hay que verlo en el panel de Cloudflare. Con vueltas cada 10 minutos y la regla de hoy serían 662 títulos por día. El editor, aun solo sobre lo visible, cada hora y en lotes, haría unas 1.700 decisiones por día: unas 13.500 neuronas, más que todo el cupo | **Se titulan solo las 12 primeras historias de Hoy y un título se rehace con un 30 % de notas nuevas:** 149 títulos por día (sección 7). **El editor no entra así:** hay que bajar su demanda unas 4 veces antes de usarlo (sección 6). El 14/12 un experimento agotó el cupo y el titulador no tituló de 10:57 a 21: cada experimento se calcula con 19 neuronas por pregunta y con lo que queda del día |
 
 **Alertas de límites (Nico, 11/12):** Nico recibe una alerta cuando se usa el 80 % de un límite diario y otra si se pasa. Si se pasa, el servicio deja de responder hasta el día siguiente, pero no cobra nada.
 
@@ -91,9 +93,12 @@ Las piezas se avisan con la clave `INFORMADO_AVISOS`. Si un aviso falla, cada pi
 
 1. **El reloj de Cloudflare** lanza «Recolectar» cada 10 minutos.
 2. **El recolector** escribe en D1 solo las notas nuevas y lo que cambió de las anteriores, y avisa.
-3. **El clasificador y el agrupador** toman de D1 solo lo nuevo, lo suman a su copia de trabajo y escriben en D1 lo que cambió: los temas, las historias, los avisos y a qué tema pertenece cada nota.
-4. **El titulador** rehace solo los títulos cuyo hecho vigente cambió.
-5. **Un Worker** entrega a la app lo más nuevo desde D1. Pages sigue publicando una copia de respaldo, y la app se queda siempre con el dato más nuevo.
+3. **El clasificador y el agrupador** toman de D1 solo lo nuevo, lo suman a su copia de trabajo y escriben en D1 lo que cambió: los temas, las historias, los avisos y a qué tema pertenece cada nota. El agrupador arma los temas por palabras en cada vuelta y aplica las decisiones guardadas del editor.
+4. **El editor** (propuesto, sección 6) corre aparte, cada algunas horas: revisa en lotes los casos dudosos de las historias que se ven y deja sus decisiones guardadas. No frena la vuelta de 10 minutos: una nota nueva aparece enseguida, y la corrección del editor llega en su próxima corrida.
+5. **El titulador** titula solo las historias que se ven y rehace un título cuando su historia cambió lo suficiente (sección 7).
+6. **Un Worker** entrega a la app lo más nuevo desde D1. Pages sigue publicando una copia de respaldo, y la app se queda siempre con el dato más nuevo.
+
+El recorrido está dibujado en el Whiteboard «Informado: recorrido de la información» (claude.ai, 14/12).
 
 ### Cómo se llega (Nico, 11/12)
 
@@ -144,7 +149,10 @@ Estas definiciones no son estructurales: responden a lo que hacía falta para un
 
 **Cómo se arma un tema** ⏳ Está en iteración en la rama `iteracion-temas` de `informado-procesamiento`. El detalle de cada iteración está en `evaluacion/temas/ITERACIONES.md`.
 1. **Con palabras.** Una nota entra a un grupo si se parece al grupo en conjunto (unión por promedio), y ya no por parecerse a una sola nota en cadena. No hay tope de notas. La similitud se calcula también con el texto sin nombres propios, para que un protagonista no junte asuntos distintos. Una segunda pasada une los pedazos de un mismo asunto si comparten nombres **y** de qué hablan. Las notas que el clasificador manda a «otros» (columnas, notas de contexto) pueden sumarse a un tema, aunque no lo forman solas.
-2. **El editor, en los casos dudosos.** Un modelo de lenguaje, el mismo Gemma 4 del titulador, responde «¿estas notas son parte de la misma historia?» antes de unir dos grupos parecidos. También saca una nota internacional que haya quedado dentro de un grupo nacional. Cada respuesta se guarda, así una pregunta se hace una sola vez, y hay un tope de preguntas. **Es un cambio de tecnología y todavía no está decidido:** primero hay que medir cuánto cupo gasta por día (sección 2).
+2. **El editor, en los casos dudosos.** Un modelo de lenguaje, el mismo Gemma 4 del titulador, responde «¿estas notas son parte de la misma historia?» antes de unir dos grupos parecidos. También saca una nota internacional que haya quedado dentro de un grupo nacional. Las instrucciones (versión 4) le avisan que un grupo puede traer una nota suelta que no corresponde y le muestran las notas más representativas de cada grupo. Cada respuesta se guarda, así una pregunta se hace una sola vez, y hay un tope de preguntas. **Es un cambio de tecnología y todavía no está decidido.** Lo que se midió del costo (14 y 15/12):
+   - En cada vuelta, sobre todos los temas: entre 4.000 y 6.000 preguntas por día, entre 7 y 11 veces el cupo.
+   - Solo sobre lo que se ve, cada hora y en lotes de 10 pares por pedido: unas 1.700 decisiones y 192 pedidos por día, unas 13.500 neuronas. Tampoco entra.
+   - ⏳ Para que entre hay que bajar la demanda unas 4 veces: correrlo cada 3 o 4 horas, guardar las respuestas por la nota más vieja de cada grupo («ancla») y consultar menos vecinos. Se mide con el control general, que no gasta cupo. También falta medir en los casos si Gemma decide igual de bien en lotes.
 
 **Lo que se probó y se descartó:**
 - **Ajustar parámetros:** no alcanza. Sacar el tope hace que la cadena junte de más.
@@ -163,11 +171,14 @@ Estas definiciones no son estructurales: responden a lo que hacía falta para un
 |---|---|---|---|---|---|
 | Lo que corre hoy | 70,6 % | 27 | 5 | 80 % | 2 |
 | Mejor solo con palabras (iteración 9) | 92,5 % | 33 | 4 | 100 % | 0 |
-| Mejor con el editor (iteración 13, 13/12) | 92,8 % | 35 | 3 | 100 % | 0 |
+| Editor v3 con todas las respuestas (14a, 14/12) | 92,8 % | 34 | 4 | 100 % | 0 |
+| **Editor v4 con todas las respuestas (14b, 15/12)** | **94,7 %** | 34 | 4 | 100 % | 0 |
 
-Quedan Santucho, Central-Gimnasia y Redrado. A Redrado el editor no llegó a preguntarle, porque se agotó el tope de preguntas. Esto sigue en la iteración 14.
+La iteración 13 había dado 35 casos bien, pero en parte por suerte: el editor no había llegado a preguntar por el ICE. Quedan Santucho (3 pedazos), Central-Gimnasia (2), Redrado (3) y el ICE (2). El ICE depende de una ficha que Nico tiene que confirmar (sección 11). **La causa principal de lo que falta:** las palabras arman grupos mezclados («dura crítica», «conducción», «dictadura»), y el modelo rechaza la unión por la nota ajena.
 
-**Antes de pasar a producción hay que resolver un riesgo** ⏳ que los casos no medían. Con los cambios, el agrupador arma casi el doble de temas: 820 contra 430 con los datos del 12/12. Eso es bueno, porque entran notas que antes quedaban afuera. Pero «Hoy» pasa de 19 a 90 temas, y como el titulador titula todo lo visible, los títulos por día se multiplicarían. Antes de pasar a producción hacen falta dos cosas: **un tope de lo que se titula** y **que la evaluación mida también estos números generales**.
+**Control general** ✅ desde el 14/12 (`evaluacion/temas/control_general.py`). Repite un día entero de producción con las notas congeladas, sin gastar cupo, y mide cuántos temas y títulos salen y cuántas preguntas haría el editor. Ningún cambio del agrupador entra sin esta medición, además de los casos.
+
+**El riesgo que los casos no medían, medido** (11/12). El agrupador nuevo arma casi el doble de temas (798 contra 423). Eso es bueno, porque entran notas que antes quedaban afuera. Pero «Hoy» pasa de unas 49 historias a unas 156, y como el titulador titula todo lo visible, haría 1.167 títulos por día contra 258 de `main`. Con el tope y la regla de la sección 7 bajan a 149. **El agrupador nuevo no pasa a producción sin ese cambio del titulador.**
 
 ### Cuándo un tema está vigente
 
@@ -193,11 +204,20 @@ Puede fallar de dos maneras, y las dos importan (Nico, 9/12): no llegar a tiempo
 - **La redacción** se hace en Cloudflare Workers AI con Gemma 4 26B, en unos 5 segundos por título. Si hace falta, Qwen 3.5 4B corre de respaldo en la máquina de GitHub. ✅ Desde el 10/12.
 - **Corre en cada vuelta:** lo lanza el aviso de procesamiento. ✅ Desde el 10/12.
 - **Titula el hecho vigente**, no el que originó el tema. ✅ Desde el 11/12.
-- **Rehace un título solo cuando cambia el hecho vigente** (Nico, 11/12). Lo decide el control de cada vuelta. ⏳ Hoy lo rehace con cada nota nueva de la historia. Es un cambio del titulador y pasa por la evaluación.
+- **Rehace un título solo cuando cambia el hecho vigente** (Nico, 11/12). ⏳ Hoy lo rehace con cada nota nueva de la historia. Medido el 15/12 con vueltas cada 10 minutos (12 historias de Hoy, el agrupador nuevo, un día entero):
+
+  | Cuándo se rehace un título | Títulos por día |
+  |---|---|
+  | Con cualquier cambio de notas (la regla de hoy) | 662 |
+  | Si cambia la nota representativa del tema | 284 |
+  | Con 5 notas nuevas | 173 |
+  | **Con un 30 % de notas nuevas** | **149** |
+
+  Se propone el 30 %: se adapta al tamaño de la historia (Nico, 14/12: «5 notas en un tema es mucho») y da menos títulos que hoy, aun con vueltas cada 10 minutos. Es un cambio del titulador y pasa por su evaluación.
 - **Evaluación:** 150 historias congeladas con una ficha cada una. Ningún cambio del titulador entra a `main` sin una evaluación que no empeore (`CLAUDE.md`). Medición vigente: **98 %** de títulos que cumplen su ficha, ningún dato inventado y 0 % de descartes. Objetivo: 90 %, ninguno y menos de 5 %.
 - **El control revisa la forma, no el sentido**, y tiene tres agujeros: no revisa la primera palabra del título, compara pedazos de palabra y no palabras enteras («Ana» pasa si las notas dicen «mañana») y no distingue los nombres de las palabras comunes. ⏳ Taparlos es de nivel C, y se puede medir antes de pasarlo.
 - **Si no hay título del titulador, la app muestra el titular real** que elige el agrupador, no el rótulo automático (Nico, 9/12). ⏳ Es un cambio en la app.
-- **Tope de lo que se titula** ⏳ Con el agrupador nuevo, «Hoy» puede pasar de 19 a 90 temas (sección 6). El titulador debería titular solo lo que la app muestra. Falta definir cuánto es eso, y es una decisión de diseño (`DISENO.md`).
+- **Tope de lo que se titula** ⏳ Con el agrupador nuevo, «Hoy» puede pasar de unas 49 historias a unas 156 (sección 6). Se propone que el titulador titule solo las 12 primeras historias de Hoy, que es lo máximo que muestra la app (20 minutos equivalen a 12 temas), además de las de la semana. Cuánto muestra «Hoy» es una decisión de diseño (`DISENO.md`).
 
 ## 8. Búsqueda en todas las notas
 
@@ -240,7 +260,9 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 ## 11. Qué necesita Nico
 
 - **Hacer los merges de los pasos que faltan de la mudanza** (sección 4) a medida que Claude los proponga. Los pull requests de los pasos 2 y 3, `MAPA.md` y la evaluación de los temas ya entraron (11 y 12/12).
-- **Decidir si el editor del agrupador pasa a producción** (sección 6), cuando estén los números del cupo diario.
+- **Decidir si el editor del agrupador pasa a producción** (sección 6). Ya están los números: tal como está, no entra en el cupo gratis. Hay que elegir entre bajar su demanda (correrlo cada 3 o 4 horas) o sumar otro servicio gratis para él.
+- **Aprobar el tope de lo que se titula y la regla del 30 %** (sección 7), para medirlos con la evaluación del titulador.
+- **Mirar en el panel de Cloudflare cuántas neuronas gastó el titulador** en un día normal, para saber cuántos títulos entran en el cupo.
 - **Revisar una muestra de las fichas de la evaluación de los temas** (`evaluacion/temas/casos.json`), y decir si la granularidad es la correcta. Por ejemplo: ¿la demanda contra el ICE en Nueva York y las huelgas de hambre en sus centros son la misma historia?
 - **Definir cuántos temas muestra «Hoy»** en la app, para ponerle un tope al titulador (sección 7).
 - **Habilitar `api.cloudflare.com`** en claude.ai, cuando exista el servicio de feedback.

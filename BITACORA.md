@@ -25,6 +25,11 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 15/12/2026
+
+- **15/12 · Nico → Claude** — **`ARQUITECTURA.md` actualizado con las mediciones del 14 y el 15/12:** el costo real del editor en Workers AI (unas 19 neuronas por pregunta, no 7,5), GitHub Models descartado porque GitHub lo retiró el 30/7/2026, el editor como pieza aparte que corre cada algunas horas, la mejor medición de los temas (94,7 % de notas bien con el editor v4) y la propuesta para el titulador (12 historias de Hoy y rehacer con un 30 % de notas nuevas: 149 títulos por día con vueltas de 10 minutos). La misma versión quedó en el proyecto de Claude. **Dónde:** `informado`, pull request #25; las mediciones, en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`, quinta serie). **Respaldo:** pedido de Nico del 14/12. **Deshacer:** revertir el pull request.
+- **15/12 · Nico → Claude · C** — **Iteración 15 del agrupador, en la rama `iteracion-temas` (no toca producción):** el editor puede hablar con otro servicio y mandar las preguntas en lotes (`editor_lote`, `EDITOR_PROVEEDOR`), y el control general mide vueltas cada 10 minutos, reglas para rehacer títulos y el editor solo sobre lo visible. Se gastaron 65 preguntas de Gemma (unas 1.250 neuronas) para completar la 14b. **Dónde:** `informado-procesamiento`, rama `iteracion-temas`, commits ae47278 a 7b6fe7d. **Respaldo:** pedido de Nico del 14/12. **Deshacer:** no hace falta; la rama no está en `main`.
+
 ### 14/12/2026
 
 - **14/12 · Nico → Claude** — **`ARQUITECTURA.md` actualizado** con lo hecho entre el 11 y el 14/12: el recolector y el clasificador en producción (pasos 2 y 3), el arreglo del riesgo país, la evaluación de los temas (38 casos y notas congeladas), lo aprendido en las iteraciones del agrupador, el editor como decisión pendiente, el cupo medido de Workers AI y el riesgo de que «Hoy» pase de 19 a 90 temas, con el tope de títulos que hace falta. Es la misma versión que está en el proyecto de Claude. Del proyecto se borró la copia vieja de `MAPA.md`: la que vale es la de este repositorio. **Dónde:** `informado`, pull request de esta entrada. **Respaldo:** pedido de Nico del 14/12. **Deshacer:** revertir el pull request.
