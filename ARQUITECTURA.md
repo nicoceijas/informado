@@ -263,7 +263,7 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 - **Hacer los merges de los pasos que faltan de la mudanza** (sección 4) a medida que Claude los proponga. Los pull requests de los pasos 2 y 3, `MAPA.md` y la evaluación de los temas ya entraron (11 y 12/12).
 - **Decidir si el editor del agrupador pasa a producción** (sección 6). Ya están los números: tal como está, no entra en el cupo gratis. Hay que elegir entre bajar su demanda (correrlo cada 3 o 4 horas) o sumar otro servicio gratis para él.
 - **Aprobar el tope de lo que se titula** (las 12 primeras historias de Hoy, sección 7) y **revisar una muestra de las fichas de títulos vencidos** cuando estén, para elegir la regla que rehace los títulos.
-- **Mirar en el panel de Cloudflare cuántas neuronas gastó el titulador** en un día normal, para saber cuántos títulos entran en el cupo.
+- **Mirar en el panel de Cloudflare qué gastó el cupo del 14/12:** los experimentos y los títulos explican unas 4.900 de las 10.000 neuronas.
 - **Revisar una muestra de las fichas de la evaluación de los temas** (`evaluacion/temas/casos.json`), y decir si la granularidad es la correcta. Por ejemplo: ¿la demanda contra el ICE en Nueva York y las huelgas de hambre en sus centros son la misma historia?
 - **Definir cuántos temas muestra «Hoy»** en la app, para ponerle un tope al titulador (sección 7).
 - **Habilitar `api.cloudflare.com`** en claude.ai, cuando exista el servicio de feedback.
