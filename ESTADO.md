@@ -82,6 +82,7 @@
 
 ## Pendientes técnicos
 
+- [ ] **Agrupador de temas, iteración 14 (14/12, rama `iteracion-temas` de `informado-procesamiento`)**: no llegó al objetivo (mejor: 93,2 % de notas bien, 35 de 38 casos, 3 partidos; Redrado sin medir). El editor tal como está haría entre 4.000 y 6.000 preguntas por día, entre 7 y 11 veces el cupo gratis de Workers AI. Hay que decidir con Nico el costo y el tope de lo que se titula. Detalle en `evaluacion/temas/ITERACIONES.md`, cuarta serie.
 - [ ] **Apagar los respaldos de servicios** (aprobado por Nico el 4/12 como parte de la mudanza): cuando `informado-servicios` dé lo mismo que lo que se mide acá durante al menos un día, sacar `tiempo.yml` y los pasos de indicadores, alertas y tiempo de `recolectar.yml`, y que la app deje de leer la rama `tiempo`. Primera comparación (4/12, 17:09 UTC): dólar, riesgo país, inflación, alertas y tiempo idénticos.
 - [ ] **Clasificador, cambio:** cuando la sombra lleve al menos un día idéntica, «Procesar» toma la sección de `secciones.json` y la configuración del clasificador pasa a `informado-procesamiento` (`config/clasificador.yaml`, con las exclusiones y `tema_por_defecto`). Después, el recolector deja de clasificar y de excluir (va con la mudanza del recolector).
 - [ ] **Calendario del INDEC:** cargar las fechas del segundo semestre de 2027 cuando el INDEC publique `calendario_2sem2027.pdf` (las del primer semestre ya están).
