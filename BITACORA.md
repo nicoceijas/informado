@@ -25,6 +25,10 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 17/12/2026
+
+- **17/12 · Nico → Claude · C (pedido de Nico)** — **Juez del agrupador en Groq.** Gemma 4 gratis en la API de Gemini no sirvió: contestaba casi siempre «503, mucha demanda» (diagnóstico en `evaluacion/temas/resultados/`). Groq (cuenta y clave `GROQ_API_KEY` creadas por Nico): en una prueba de acuerdo sobre 300 pares, Qwen 3.8 27B coincidió con Gemma en el 83,3 % y acertó 31 de 32 pares juzgables con los casos. Con Qwen como juez (variante 24a): 98,5 % de notas bien, 39 de 39 casos, ningún asunto partido, vigencia 100 % y ningún vigente oculto: cumple los cuatro objetivos. **Dónde:** `informado-procesamiento`, rama `iteracion-temas` (novena serie de `ITERACIONES.md`) y pull request #5 (`produccion-groq`), sin mergear. **Respaldo:** pedido de Nico del 17/12. **Deshacer:** revertir el #5 o poner `EDITOR_PROVEEDOR: cloudflare` en `procesar.yml`.
+
 ### 16/12/2026
 
 - **16/12 · Nico → Claude · C (pedido de Nico, con permiso para pasarlo a prueba)** — **Agrupador 21b y regla de títulos por hecho nuevo, listos para probar en la app.** En la rama `iteracion-temas` de `informado-procesamiento` (octava serie de `ITERACIONES.md`): partidos por ficha, juez nota por nota en lotes, notas fuera de lugar y nombres exclusivos. Sobre 39 casos: 97,8 % de notas bien, 38 casos bien, 1 asunto partido (Redrado), vigencia 100 % y ningún vigente oculto (producción: 70,6 %, 5 partidos). Títulos: rehacer solo con un hecho nuevo de 2 diarios y titular 12 historias de Hoy; 131 títulos por día y 4 % vencidos (producción: 647 y 0 %). Gasto del día en pruebas: unas 6.500 neuronas. **Dónde:** pull requests `informado-procesamiento` #4 (rama `produccion-temas`) e `informado-titulos` #8 (rama `regla-hecho-nuevo`), sin mergear. **Respaldo:** pedido de Nico del 16/12 (iterar hasta los umbrales y pasarlo a prueba). **Deshacer:** revertir los merges; sin la clave de Cloudflare el agrupador vuelve a ser solo de palabras.
