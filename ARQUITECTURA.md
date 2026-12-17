@@ -36,6 +36,7 @@ Informarse con datos de hace 2 horas no convive con el principio de Informado. N
 - **Para que siga siendo gratis se usan solo D1, KV y Workers**, que al pasar el límite diario cortan en lugar de cobrar. R2 no se usa, porque pide un medio de pago y podría facturar.
 - **Cuenta de Cloudflare:** la creó Nico el 10/12.
 - **El cupo de Cloudflare no se multiplica con más cuentas:** sus condiciones prohíben usar el servicio para esquivar los límites de uso. Sí se pueden repartir tareas entre servicios distintos, cada uno con su cupo.
+
 ### Servicios de modelos (verificados el 17/12)
 
 **Criterio: todo en $0** (Nico, 17/12: «sostener el esquema de no pago»). Cada tarea usa el cupo gratis de un servicio, y ninguna pieza depende de uno solo: si el modelo no responde, la pieza sigue sin él.
@@ -266,7 +267,7 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 - **Probar los temas y los títulos nuevos en la app** (desde el 17/12). Nico valida usando la app, no leyendo muestras.
 - **Decidir cómo se llega a vueltas cada 10 minutos** (sección 1). Con el juez y el titulador de hoy no entran en el cupo gratis: o se pregunta menos (solo por lo que cambió), o se reparten tareas entre más servicios gratis, o se paga el plan de Cloudflare. Pagar es decisión de Nico.
 - **Definir la jerarquía de los temas** (prioridad 3; criterio del 15/12: lo internacional pesa menos salvo que involucre a un argentino o importe para la Argentina).
-- **Hacer los merges de los pasos que faltan de la mudanza** (sección 4) a medida que Claude los proponga, salvo que la herramienta deje a Claude mergearlos (permiso de Nico del 16/12 para cambios medidos y documentación).
+- **Hacer los merges a `main`.** Nico dio permiso el 16 y el 17/12 para que Claude mergee los cambios medidos y la documentación, pero el control de las sesiones de Claude lo sigue bloqueando (17/12, `informado` #30).
 - **Definir cuántos temas muestra «Hoy»** en la app (sección 7).
 - **Habilitar `api.cloudflare.com`** en claude.ai, cuando exista el servicio de feedback.
 - **Renovar la clave `INFORMADO_AVISOS` antes del 9/3/2027.** No se renueva sola. Hay que cambiar en la revisión diaria, hoy pausada, la fecha del aviso: del 17/2 al 23/2.
