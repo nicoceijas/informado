@@ -25,6 +25,11 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 18/12/2026
+
+- **18/12 · Nico → Claude · C (decisión de Nico del 17/12)** — **La frecuencia sigue a la cantidad de noticias de cada hora.** Nico aprobó reemplazar el objetivo de una vuelta cada 10 minutos por franjas: de 0:45 a 6, cada 2 horas; de 6 a 9, cada 30 minutos; de 9 a 20, cada 20 minutos los días hábiles y cada 30 el fin de semana; de 20 a 0:45, cada 30 minutos. Primero va esta tabla fija; adelantar la vuelta cuando pasa algo queda para una segunda etapa (propuesta 8 de `claude/NUEVAS-FUNCIONES.md`). Medición con el control general (sin cupo, notas congeladas): un jueves, 52 vueltas, 136 títulos y 305 pedidos del juez, ~7.600 neuronas por día; un sábado, ~6.400. Entra en el cupo gratis con poco margen. **Sin implementar:** cambiar el reloj espera la aprobación de Nico. **Dónde:** `ARQUITECTURA.md`, sección 1. **Respaldo:** conversación con Nico del 17/12. **Deshacer:** revertir el pull request de esta entrada.
+- **18/12 · Nico → Claude · C (pedido de Nico)** — **El control general mide vueltas por franja horaria.** `evaluacion/temas/control_general.py` acepta `--franjas` (minutos entre vueltas según la hora y el día), `--contar-desde` (vueltas de calentamiento que no cuentan, para medir con la memoria del juez vacía y no con la de las pruebas) y la regla de títulos de producción con la hora simulada (`--rehacer-regla hecho`; antes contaba con la regla vieja). Cada variante de `control_general.json` puede llevar su propio `desde` y `hasta`. **Dónde:** `informado-procesamiento`, rama `iteracion-temas` (commit `ce6054a`); no cambia nada de producción. **Respaldo:** pedido de Nico del 17/12. **Deshacer:** revertir ese commit.
+
 ### 17/12/2026
 
 - **17/12 · Nico → Claude · C (pedido de Nico)** — **`ARQUITECTURA.md`: la sección 11 ya no dice que el merge está bloqueado.** Ahora dice que los merges los hace Nico y que el #30 quedó mergeado el 17/12. El mismo cambio quedó en `claude/ARQUITECTURA.md` del proyecto, y `claude/DISENO.md` se revisó contra el estado actual (tema 5 reformulado y temas 10 a 15 nuevos). **Dónde:** `informado`, pull request de esta entrada. **Respaldo:** pedido de Nico del 17/12. **Deshacer:** revertir el pull request.

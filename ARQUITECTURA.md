@@ -1,6 +1,6 @@
 # Informado · Arquitectura
 
-**Aprobado por Nico el 11/12/2026. Actualizado el 17/12** con lo que entró a producción entre el 15 y el 17/12: el juez LLM del agrupador (Qwen en Groq, con Gemma en Cloudflare de respaldo), las fichas del hecho, la memoria del juez en la rama `publicado`, la regla de títulos por hecho nuevo con el tope de 12 historias de Hoy, y los servicios de modelos con sus cupos. El detalle de las pruebas está en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`). Nico revisa los cambios.
+**Aprobado por Nico el 11/12/2026. Actualizado el 18/12** con la frecuencia por franjas horarias (sección 1) y, el 17/12, con lo que entró a producción entre el 15 y el 17/12: el juez LLM del agrupador (Qwen en Groq, con Gemma en Cloudflare de respaldo), las fichas del hecho, la memoria del juez en la rama `publicado`, la regla de títulos por hecho nuevo con el tope de 12 historias de Hoy, y los servicios de modelos con sus cupos. El detalle de las pruebas está en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`). Nico revisa los cambios.
 
 Este documento describe **adónde va el sistema** y marca qué está hecho (✅) y qué falta (⏳). Para cada pieza dice qué hace, dónde corre y por qué. Hay otros documentos para lo demás:
 - **Detalle técnico de lo que corre hoy** (workflows, relojes, claves, comandos): `MAPA.md`.
@@ -12,7 +12,28 @@ Este documento describe **adónde va el sistema** y marca qué está hecho (✅)
 
 Informarse con datos de hace 2 horas no convive con el principio de Informado. No se busca la inmediatez de una red social, pero sí actualizar tan rápido como lo permitan la tecnología y la gratuidad (Nico, 9/12). **Con este criterio se resuelve el resto de la arquitectura.**
 
-- **Objetivo: una vuelta cada 10 minutos** (Nico, 10/12). Una nota nueva tendría que llegar a la app en unos 15 minutos.
+- **Objetivo: la frecuencia sigue a la cantidad de noticias de cada hora** (Nico, 17/12). Reemplaza al objetivo de una vuelta cada 10 minutos (10/12): de noche se publica muy poco, y de día alcanza con un punto intermedio entre 10 y 30 minutos.
+
+  | Franja (hora argentina) | Día hábil | Fin de semana |
+  |---|---|---|
+  | 0:45 a 6 | cada 2 horas | cada 2 horas |
+  | 6 a 9 | cada 30 minutos | cada 30 minutos |
+  | 9 a 20 | **cada 20 minutos** | cada 30 minutos |
+  | 20 a 0:45 | cada 30 minutos | cada 30 minutos |
+
+  - **Por qué esas franjas** (notas con sección del 28/11 al 16/12): de 1 a 6 salen entre 9 y 17 notas por hora, un 8 % del día; de 9 a 20, en días hábiles, unas 48 por hora, dos tercios del día; el fin de semana el día rinde la mitad. Cerca de la medianoche hay un pico por las ediciones impresas del día siguiente (Página/12 y La Nación), y por eso la franja nocturna arranca a las 0:45.
+  - **Por qué no 10 minutos:** hoy una vuelta de «Procesar» tarda entre 10 y 15 minutos (fichas y juez), así que vueltas cada 10 minutos se pisarían.
+  - **Lo que cuesta** (control general, 18/12, notas congeladas, sin gastar cupo): las fichas cuestan lo mismo con cualquier frecuencia (dependen de las notas), y los títulos casi lo mismo (dependen de los hechos nuevos). Lo que crece con las vueltas son los pedidos del juez.
+
+    | Esquema (jueves 11/12) | Vueltas | Títulos | Pedidos del juez | Neuronas por día (estimadas) |
+    |---|---|---|---|---|
+    | Cada 2 horas (hoy) | 12 | 76 | 130 | ~3.900 |
+    | Cada 30 minutos | 48 | 135 | 275 | ~7.100 |
+    | **Franjas** | **52** | **136** | **305** | **~7.600** |
+    | Cada 20 minutos | 72 | 141 | 350 | ~8.200 |
+
+    El sábado 6/12, con franjas: 41 vueltas, 114 títulos, 250 pedidos, ~6.400 neuronas. La cuenta: fichas ~2.000, títulos a 10,6 neuronas, y del juez Groq contesta unos 1.300 casos por día (lo limitan sus 100 pedidos y 200.000 tokens diarios); el resto va a Cloudflare a 1,6 neuronas por caso. Con franjas son unos 3.900 casos por día. El control no le pide respuestas al juez, así que los grupos quedan como los arman las palabras: es una estimación. **Entra en el cupo gratis, con poco margen:** queda por encima del 80 % de la alerta en un día hábil. ⏳ Sin implementar.
+  - **Segunda etapa:** adelantar la vuelta cuando pasa algo (propuesta 8 de `NUEVAS-FUNCIONES.md`, en el proyecto de Claude).
 - **La vuelta sigue siendo cada 2 horas (14/12), y casi todo ese tiempo es espera.** En 66 vueltas medidas el 9/12, la espera entre recolecciones fue de 120 minutos, la recolección de 1, el procesamiento de 1 y la publicación de medio minuto. Más del 95 % de la demora es espera, no trabajo.
 - **Hay tres frenos:**
   1. **El reloj de GitHub no es confiable.** Las corridas programadas se atrasan o directamente no se hacen. El titulador, con un reloj de cada 30 minutos, corrió 6 veces en dos días y medio.
@@ -265,7 +286,7 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 ## 11. Qué necesita Nico
 
 - **Probar los temas y los títulos nuevos en la app** (desde el 17/12). Nico valida usando la app, no leyendo muestras.
-- **Decidir cómo se llega a vueltas cada 10 minutos** (sección 1). Con el juez y el titulador de hoy no entran en el cupo gratis: o se pregunta menos (solo por lo que cambió), o se reparten tareas entre más servicios gratis, o se paga el plan de Cloudflare. Pagar es decisión de Nico.
+- **Aprobar que se implementen las vueltas por franja horaria** (sección 1; criterio aprobado el 17/12, medido el 18/12). Entran en el cupo gratis con poco margen.
 - **Definir la jerarquía de los temas** (prioridad 3; criterio del 15/12: lo internacional pesa menos salvo que involucre a un argentino o importe para la Argentina).
 - **Hacer los merges a `main`.** Nico dio permiso el 16 y el 17/12 para que Claude mergee los cambios medidos y la documentación, pero el control de las sesiones de Claude lo bloquea, así que los hace Nico. La documentación del 17/12 entró con `informado` #30, que Nico mergeó ese día.
 - **Definir cuántos temas muestra «Hoy»** en la app (sección 7).
