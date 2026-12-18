@@ -286,7 +286,7 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 ## 11. Qué necesita Nico
 
 - **Probar los temas y los títulos nuevos en la app** (desde el 17/12). Nico valida usando la app, no leyendo muestras.
-- **Decidir cómo se llega a vueltas cada 10 minutos** (sección 1). Con el juez y el titulador de hoy no entran en el cupo gratis: o se pregunta menos (solo por lo que cambió), o se reparten tareas entre más servicios gratis, o se paga el plan de Cloudflare. Pagar es decisión de Nico.
+- **Aprobar que se implementen las vueltas por franja horaria** (sección 1; criterio aprobado el 17/12, medido el 18/12). Entran en el cupo gratis con poco margen.
 - **Definir la jerarquía de los temas** (prioridad 3; criterio del 15/12: lo internacional pesa menos salvo que involucre a un argentino o importe para la Argentina).
 - **Hacer los merges a `main`.** Nico dio permiso el 16 y el 17/12 para que Claude mergee los cambios medidos y la documentación, pero el control de las sesiones de Claude lo bloquea, así que los hace Nico. La documentación del 17/12 entró con `informado` #30, que Nico mergeó ese día.
 - **Definir cuántos temas muestra «Hoy»** en la app (sección 7).
