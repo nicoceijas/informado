@@ -1,6 +1,6 @@
 # Estado del proyecto Informado
 
-Última actualización: 07/12/2026
+Última actualización: 17/12/2026 (secciones «Dónde estamos» y «Pendientes técnicos»; lo demás sigue al 7/12)
 
 ## Reglas de trabajo
 
@@ -8,6 +8,7 @@
 
 ## Dónde estamos
 
+- **17/12 · Temas y títulos nuevos en producción.** El agrupador usa palabras, fichas del hecho y un juez LLM (Qwen 3.8 27B en Groq, con Gemma 4 en Cloudflare de respaldo): 98,5 % de notas bien en 39 casos, ningún asunto partido, vigencia 100 %. El titulador titula las 12 primeras historias de Hoy y las de la Semana, y rehace un título solo con un hecho nuevo. La app estuvo en pausa del 16/12 a las 11:05 al 17/12 a las 20:19 (hora argentina) para usar el cupo en las pruebas. «Verificación» sigue apagada hasta rediseñarla. Detalle en `ARQUITECTURA.md` y `MAPA.md`; los pendientes, en «Pendientes técnicos».
 - **Fase actual:** 3 · Prueba de uso (2 semanas, del 24/11 al 8/12)
 - **Estructura (4/12):** cuatro repositorios, cada pieza en sus propias máquinas: `informado` (recolector y clasificador por ahora, «Publicar» y la app), `informado-procesamiento` (agrupador), `informado-servicios` (tiempo, alertas del SMN e indicadores, carril chico) e `informado-titulos` (titulador, en producción desde el 4/12). Mapa y reglas en `CLAUDE.md`, sección 3.
 - **Fase 2 terminada (24/11):** agrupador (177 temas con 2+ diarios por semana, 4 s por corrida), señal de jerarquía por posición en la home, app instalable. Todo corre cada 2 h.
@@ -82,7 +83,13 @@
 
 ## Pendientes técnicos
 
-- [ ] **Agrupador de temas, iteración 14 (14/12, rama `iteracion-temas` de `informado-procesamiento`)**: no llegó al objetivo (mejor: 93,2 % de notas bien, 35 de 38 casos, 3 partidos; Redrado sin medir). El editor tal como está haría entre 4.000 y 6.000 preguntas por día, entre 7 y 11 veces el cupo gratis de Workers AI. Hay que decidir con Nico el costo y el tope de lo que se titula. Detalle en `evaluacion/temas/ITERACIONES.md`, cuarta serie.
+- [x] **Agrupador de temas con juez y regla de títulos por hecho nuevo** (17/12): en producción (`informado-procesamiento` #4 y #5, `informado-titulos` #8). Detalle en `ARQUITECTURA.md`, secciones 6 y 7.
+- [ ] **Vueltas cada 10 minutos sin pagar:** con el juez y el titulador de hoy no entran en el cupo gratis. Decisión de Nico si hay que pagar.
+- [ ] **Rediseñar «Verificación»** (`sombra.yml`, apagada): compara byte por byte y con el juez da distinto.
+- [ ] **Memoria del juez a largo plazo:** hoy en `estado/` de la rama `publicado`; va a Cloudflare con el archivo de notas.
+- [ ] **Confirmar la regla de títulos con otro día** (se ajustó con la misma muestra con que se midió).
+- [ ] **Alertas de cupo** que incluyan a Groq, además de Cloudflare.
+- [ ] **Que el agrupador muestre qué hizo el juez** en cada vuelta (pedidos, respuestas de Groq, lotes al respaldo y errores): hoy los guarda en `estado/editor_cache.json`, pero sus errores solo se ven si el agrupador falla.
 - [ ] **Apagar los respaldos de servicios** (aprobado por Nico el 4/12 como parte de la mudanza): cuando `informado-servicios` dé lo mismo que lo que se mide acá durante al menos un día, sacar `tiempo.yml` y los pasos de indicadores, alertas y tiempo de `recolectar.yml`, y que la app deje de leer la rama `tiempo`. Primera comparación (4/12, 17:09 UTC): dólar, riesgo país, inflación, alertas y tiempo idénticos.
 - [ ] **Clasificador, cambio:** cuando la sombra lleve al menos un día idéntica, «Procesar» toma la sección de `secciones.json` y la configuración del clasificador pasa a `informado-procesamiento` (`config/clasificador.yaml`, con las exclusiones y `tema_por_defecto`). Después, el recolector deja de clasificar y de excluir (va con la mudanza del recolector).
 - [ ] **Calendario del INDEC:** cargar las fechas del segundo semestre de 2027 cuando el INDEC publique `calendario_2sem2027.pdf` (las del primer semestre ya están).
