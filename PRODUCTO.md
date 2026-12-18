@@ -10,6 +10,14 @@ Este documento es la misión de Informado: qué es, para quién y cuándo cumple
 - `DISENO.md`: lo que se resuelve en el diseño.
 - `CLAUDE.md` del repositorio `informado`: reglas de trabajo, autonomía de Claude y alertas.
 
+## El núcleo: agrupar y titular (Nico, 18/12)
+
+**Lo más valioso del proyecto no es la app, sino la tecnología que tiene detrás.** Consume notas de muchos medios distintos, las agrupa con sentido (cada grupo es una historia) y les pone un título. Informado es una forma de mostrar ese trabajo al usuario de manera útil y entretenida: una especie de clipping para informarse más rápido.
+
+- **La misma tecnología puede servir para otra cosa.** Por ejemplo, otros medios, otras prioridades o un feed diario sobre los intereses de cada usuario. Por eso el agrupamiento y la titulación se diseñan sin atarlos a Informado.
+- **Es lo que hoy anda mal, y resolverlo tiene prioridad máxima.** Va antes que cualquier función de la app.
+- **Cómo se construye:** sin un sistema de inteligencia artificial que haga todo por su cuenta como primer reflejo, y con alternativas gratuitas hasta encontrar un modelo que tenga sentido. El modelo de negocio se define mucho más adelante.
+
 ## Qué es
 
 **Informado es un resumen diario para quien quiere informarse y tiene poco tiempo.** El usuario elige cuánto tiempo tiene, recorre una serie de slides y sale sabiendo lo que pasa ahora y lo que va a pasar pronto.
