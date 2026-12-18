@@ -1,7 +1,8 @@
 /* Informado · diseño «Póster», en prueba (pedido de Nico del 4/12).
  * Desde el 18/12 tiene el estilo B «Cabecera», que eligió Nico en el artefacto «Informado · Estilo: dos versiones»
  * (claude.ai): papel y tinta, la marca en gótica, titulares en serif (Newsreader), interfaz en palo seco
- * (Public Sans) y pictogramas de sección en dos tintas de risografía (rosa y azul).
+ * (Public Sans) y pictogramas de sección en dos tintas de risografía (rosa y azul). Publicado el 18/12 a pedido de Nico,
+ * con «Publicar» prendido solo para esa corrida (la pausa del 18/12 sigue).
  * Se prende con …/informado/?diseno=poster o desde Guardadas › «Probar el diseño Póster»,
  * y se apaga con ?diseno=actual o desde el Póster › Ajustes › «Volver al diseño actual».
  * Queda guardado en el celular (localStorage «diseno»). No cambia el diseño actual (G3):
