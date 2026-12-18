@@ -21,14 +21,16 @@
   var q = new URLSearchParams(location.search), d = q.get('diseno');
   if (d === 'poster' || d === 'actual') { localStorage.setItem('diseno', JSON.stringify(d)); q.delete('diseno'); var r = q.toString(); history.replaceState(null, '', location.pathname + (r ? '?' + r : '') + location.hash); }
   if (JSON.parse(localStorage.getItem('diseno')) === 'poster') {
-    document.documentElement.classList.add('poster'); document.querySelector('meta[name=theme-color]').setAttribute('content', '#F3EEE4');
-    // Animación de entrada «Pulso» (6/12): al cargar la portada, no al abrir un enlace compartido a un tema (misma regla que poster.js).
+    document.documentElement.classList.add('poster'); document.querySelector('meta[name=theme-color]').setAttribute('content', '#F4EFE4');
+    // Animación de entrada «Pulso» (6/12; con el estilo B, papel y gótica, desde el 18/12): al cargar la portada,
+    // no al abrir un enlace compartido a un tema (misma regla que poster.js).
     var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0] || {}).type;
     if (!(nav === 'navigate' && /^#tema\//.test(location.hash))) {
-      document.documentElement.classList.add('entrada'); window.entradaDesde = performance.now(); document.querySelector('meta[name=theme-color]').setAttribute('content', '#18191C');
-      var f = document.createElement('link'); f.id = 'p-fuentes'; f.rel = 'stylesheet';
-      f.href = 'https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap';
-      document.head.appendChild(f);
+      document.documentElement.classList.add('entrada'); window.entradaDesde = performance.now();
+      [['p-fuentes', 'https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap'],
+       ['p-gotica', 'https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=block']].forEach(function (x) {
+        var f = document.createElement('link'); f.id = x[0]; f.rel = 'stylesheet'; f.href = x[1]; document.head.appendChild(f);
+      });
     }
   }
 } catch (e) {} })();

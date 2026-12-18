@@ -560,7 +560,7 @@ function vistaGuardadas() {
   ${viejas.length ? `<h3>Notas guardadas · ${viejas.length}</h3><div class="caja">${viejas.map(n => `<div class="hn"><div class="cuerpo"><span class="d"><b>${esc(nombreDiario(n.diario))}</b>${n.tema ? ` · ${esc(n.tema).slice(0, 40)}` : ''}</span><span class="t">${esc(n.titulo)}</span>
       <a class="leer" href="${esc(n.url)}" target="_blank" rel="noopener">Leer en ${esc(nombreDiario(n.diario))} ↗</a></div><span class="acc-fila"><button class="pin on" data-quitar-guardada="${esc(n.id)}" aria-label="Quitar de guardadas">${ICONO.guardar}</button></span></div>`).join('')}</div>` : ''}
   ${reportesGuardadasHTML()}
-  ${window.Poster ? `<section class="cierre"><b>Diseño en prueba: Póster</b><p>Historias para leer los temas de hoy en 3, 5, 10 o 20 minutos, con la letra y los colores de la maqueta «Póster · Tinta y papel». Lo que guardaste y tus reportes siguen igual. Se apaga desde sus Ajustes.</p>
+  ${window.Poster ? `<section class="cierre"><b>Diseño en prueba: Póster</b><p>Historias para leer los temas de hoy en 3, 5 o 10 minutos, y «A fondo» con todos los temas del día, con el estilo «Cabecera»: papel y tinta, la marca en gótica y titulares en serif. Lo que guardaste y tus reportes siguen igual. Se apaga desde sus Ajustes.</p>
     <button class="btn" data-diseno="poster">Probar el diseño Póster</button></section>` : ''}
   <p class="aviso">Todo se guarda en este celular. Las notas se leen siempre en el sitio del diario.</p>`;
   if (esNico()) cargarCadena();
