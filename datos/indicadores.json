@@ -1,16 +1,16 @@
 {
- "generado": "2026-12-16T06:59:56+00:00",
+ "generado": "2026-12-18T05:24:07+00:00",
  "dolar": {
-  "compra": 1600.0,
-  "venta": 1650.0,
-  "fecha": "2026-12-15",
+  "compra": 1595.0,
+  "venta": 1645.0,
+  "fecha": "2026-12-17",
   "fuente": "Banco Nación",
   "url": "https://www.bna.com.ar/Personas",
   "actualizado": true
  },
  "riesgo_pais": {
-  "valor": 971,
-  "fecha": "2026-12-14",
+  "valor": 816,
+  "fecha": "2026-12-17",
   "fuente": "JP Morgan (EMBI), vía ArgentinaDatos",
   "url": "https://argentinadatos.com/",
   "actualizado": true

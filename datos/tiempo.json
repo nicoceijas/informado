@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-16T04:00:05-03:00",
+ "actualizado": "2026-12-18T02:24:13-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 20.0,
-   "estado": "Despejado",
-   "hora": "2026-12-16T04:00:00-03:00",
+   "temp": 19.5,
+   "estado": "Chaparrones",
+   "hora": "2026-12-18T02:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.8,
-   "max": 29.0,
+   "min": 18.7,
+   "max": 28.4,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
-     "fecha": "2026-12-17",
-     "estado": "Llovizna",
-     "min": 23.1,
-     "max": 33.9,
-     "lluvia": 51
-    },
-    {
-     "fecha": "2026-12-18",
-     "estado": "Chaparrones",
-     "min": 19.9,
-     "max": 29.6,
-     "lluvia": 78
-    },
-    {
      "fecha": "2026-12-19",
-     "estado": "Nublado",
-     "min": 21.7,
-     "max": 28.8,
-     "lluvia": 9
+     "estado": "Llovizna",
+     "min": 21.8,
+     "max": 26.8,
+     "lluvia": 4
+    },
+    {
+     "fecha": "2026-12-20",
+     "estado": "Tormentas",
+     "min": 20.1,
+     "max": 27.7,
+     "lluvia": 19
+    },
+    {
+     "fecha": "2026-12-21",
+     "estado": "Chaparrones",
+     "min": 21.5,
+     "max": 30.3,
+     "lluvia": 37
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,43 +41,40 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 16.6,
-   "estado": "Despejado",
-   "hora": "2026-12-16T04:00:00-03:00",
+   "temp": 18.8,
+   "estado": "Llovizna",
+   "hora": "2026-12-18T02:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 16.0,
-   "max": 31.6,
+   "min": 18.5,
+   "max": 29.8,
    "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
-     "fecha": "2026-12-17",
-     "estado": "Llovizna",
-     "min": 20.9,
-     "max": 34.5,
-     "lluvia": 69
-    },
-    {
-     "fecha": "2026-12-18",
-     "estado": "Chaparrones",
-     "min": 19.4,
-     "max": 30.0,
-     "lluvia": 77
-    },
-    {
      "fecha": "2026-12-19",
-     "estado": "Llovizna",
+     "estado": "Nublado",
      "min": 19.6,
-     "max": 30.2,
-     "lluvia": 14
+     "max": 29.1,
+     "lluvia": 9
+    },
+    {
+     "fecha": "2026-12-20",
+     "estado": "Tormentas",
+     "min": 19.0,
+     "max": 29.6,
+     "lluvia": 26
+    },
+    {
+     "fecha": "2026-12-21",
+     "estado": "Tormentas",
+     "min": 20.9,
+     "max": 31.9,
+     "lluvia": 37
     }
    ],
    "fuente_pronostico": "Open-Meteo",
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [],
- "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  16/DIC/2026 00Hs.        17.1       181 |   7         0.0 \r\n  16/DIC/2026 03Hs.        16.1       151 |   4         0.0 \r\n  16/DIC/2026 06Hs.        14.5       235 |   1         0.0 \r\n  16/DIC/2026 09Hs.        23.1       343 |   4         0.0 \r\n  16/DIC/2026 12Hs.        28.1       110 |   6         0.0 \r\n  16/DIC/2026 15Hs.        28.8       105 |  12         0.0 \r\n  16/DIC/2026 18Hs.        26.1        80 |   8         0.0 \r\n  16/DIC/2026 21Hs.        21.1        57 |   4         0.0 \r\n  17/DIC/2026 00H"
- }
+ "errores": []
 }
