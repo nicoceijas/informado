@@ -1,9 +1,12 @@
-name: Reloj (cada 2 horas)
+name: Reloj (por franja horaria)
 
 # Cadena que no depende del reloj de GitHub (que demora o saltea corridas programadas):
-#   1. «disparar» lanza la recolección ya mismo.
-#   2. «esperar» usa el entorno «reloj», que tiene una espera (wait timer) de 120 minutos
-#      configurada en Settings → Environments. La espera no ocupa ninguna máquina.
+#   1. «disparar» lanza la recolección ya mismo y calcula cuánto esperar según la franja horaria
+#      (reloj/franjas.py, decisión de Nico del 17/12; antes, siempre 120 minutos).
+#   2. «esperar» usa un entorno con espera (wait timer, Settings → Environments): «reloj» (120 minutos),
+#      «reloj-60», «reloj-30», «reloj-20» y «reloj-10». La espera del entorno no ocupa ninguna máquina.
+#      Lo que falta para completar la espera de la franja (o toda, si el entorno no tiene su espera
+#      configurada) lo espera la corrida.
 #   3. Al terminar la espera, lanza este mismo workflow: vuelve al paso 1.
 # El horario programado es solo un respaldo para reiniciar la cadena si alguna vez se corta.
 # Aprobado por Nico el 25/11 (opción A).
@@ -13,6 +16,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/reloj.yml"
+      - "reloj/franjas.py"
   schedule:
     - cron: "37 */6 * * *"   # respaldo: reinicia la cadena si se cortó
   workflow_dispatch:
@@ -30,10 +34,23 @@ concurrency:
 jobs:
   disparar:
     runs-on: ubuntu-latest
+    outputs:
+      espera: ${{ steps.franja.outputs.espera }}
+      entorno: ${{ steps.franja.outputs.entorno }}
+      inicio: ${{ steps.franja.outputs.inicio }}
     steps:
       # 11/12 (paso 3 de la mudanza): la recolección la hace nicoceijas/informado-recolector. Este reloj lo
       # lanza con la clave INFORMADO_AVISOS hasta que el reloj pase a Cloudflare. Si el aviso falla, el
       # recolector corre igual con sus relojes de respaldo (17 y 47, cada 2 horas).
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: reloj
+      - name: Cuánto esperar
+        id: franja
+        run: |
+          python3 reloj/franjas.py >> "$GITHUB_OUTPUT"
+          echo "inicio=$(date -u +%s)" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
       - name: Lanzar la recolección
         env:
           GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
@@ -47,21 +64,24 @@ jobs:
   esperar:
     needs: disparar
     runs-on: ubuntu-latest
-    environment: reloj   # espera de 120 minutos, configurada en Settings → Environments
+    timeout-minutes: 130
+    environment: ${{ needs.disparar.outputs.entorno || 'reloj' }}   # espera configurada en Settings → Environments
     steps:
-      - name: Controlar que la espera esté configurada
+      - name: Completar la espera de la franja
         env:
-          GH_TOKEN: ${{ github.token }}
+          ESPERA: ${{ needs.disparar.outputs.espera || '120' }}
+          INICIO: ${{ needs.disparar.outputs.inicio }}
+          ENTORNO: ${{ needs.disparar.outputs.entorno }}
         run: |
-          # Si el entorno no tuviera la espera, la cadena se relanzaría en segundos.
-          # Por seguridad, solo sigue si pasaron al menos 100 minutos desde que empezó esta corrida.
-          inicio=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
-          minutos=$(( ( $(date -u +%s) - $(date -u -d "$inicio" +%s) ) / 60 ))
-          echo "Pasaron $minutos minutos desde el inicio."
-          if [ "$minutos" -lt 100 ]; then
-            echo "::error::La espera del entorno «reloj» no está configurada (Settings → Environments → reloj → Wait timer: 120). La cadena se detiene."
-            exit 1
+          # Nunca relanza antes de la espera de la franja: si el entorno no tiene su espera (o es más corta),
+          # la completa acá. Así la cadena no puede girar en segundos.
+          inicio=${INICIO:-$(date -u +%s)}
+          resta=$(( ESPERA * 60 - ( $(date -u +%s) - inicio ) ))
+          echo "Espera de la franja: $ESPERA minutos (entorno $ENTORNO). Falta: $(( resta / 60 )) minutos."
+          if [ "$resta" -gt 300 ]; then
+            echo "::warning::El entorno «$ENTORNO» no tiene su espera configurada (Settings → Environments → $ENTORNO → Wait timer). La corrida espera $(( resta / 60 )) minutos ocupando una máquina."
           fi
+          if [ "$resta" -gt 0 ]; then sleep "$resta"; fi
       - name: Lanzar la próxima vuelta
         env:
           GH_TOKEN: ${{ github.token }}
