@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-18T09:46:29-03:00",
+ "actualizado": "2026-12-18T10:27:44-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 24.4,
+   "temp": 24.8,
    "estado": "Parcialmente nublado",
-   "hora": "2026-12-18T09:45:00-03:00",
+   "hora": "2026-12-18T10:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 17.3,
@@ -16,22 +16,22 @@
     {
      "fecha": "2026-12-19",
      "estado": "Nublado",
-     "min": 22.2,
-     "max": 28.9,
+     "min": 21.1,
+     "max": 28.5,
      "lluvia": 3
     },
     {
      "fecha": "2026-12-20",
      "estado": "Tormentas",
-     "min": 21.2,
-     "max": 28.6,
+     "min": 20.1,
+     "max": 27.7,
      "lluvia": 41
     },
     {
      "fecha": "2026-12-21",
-     "estado": "Tormentas con granizo",
+     "estado": "Tormentas",
      "min": 22.7,
-     "max": 30.2,
+     "max": 31.1,
      "lluvia": 60
     }
    ],
@@ -76,5 +76,7 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [
+  "Open-Meteo gba: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
