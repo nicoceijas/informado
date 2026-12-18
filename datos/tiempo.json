@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-18T02:24:13-03:00",
+ "actualizado": "2026-12-18T02:58:40-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 19.5,
+   "temp": 19.6,
    "estado": "Chaparrones",
-   "hora": "2026-12-18T02:15:00-03:00",
+   "hora": "2026-12-18T02:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 18.7,
@@ -43,7 +43,7 @@
    "nombre": "Gran Buenos Aires",
    "temp": 18.8,
    "estado": "Llovizna",
-   "hora": "2026-12-18T02:15:00-03:00",
+   "hora": "2026-12-18T02:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 18.5,
