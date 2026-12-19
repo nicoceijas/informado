@@ -254,3 +254,151 @@ html.entrada #entrada{display:flex;position:fixed;inset:0;z-index:40;flex-direct
 html.entrada.sale #entrada{transform:translateY(-100%)}
 @keyframes entrada-linea{to{stroke-dashoffset:0}}
 @keyframes entrada-marca{to{opacity:1;transform:none}}
+
+/* ======================================================================================================
+ * Estilo A «Diario» (19/12, pedido de Nico; artefacto «Informado · Estilo: dos versiones» › A · Sistema).
+ * Se elige en Ajustes › Estilo (poster.js, html.est-a). Papel #F2F0EB, tinta #141414, gris #5C5A55,
+ * rojo señal #C42A12 para lo de hoy, amarillo #FFE14D solo de fondo (resaltador) y azul #1F44B8 solo en
+ * las formas de sección. Archivo (condensada al 62 % en carteles y títulos) e IBM Plex Mono en las etiquetas.
+ * Filetes de 6, 2 y 1 px entre bloques; nunca cajas.
+ * ====================================================================================================== */
+html.poster.est-a,html.poster.est-a body{background:var(--p-fondo,#F2F0EB)}
+html.poster.est-a #poster{background:var(--p-fondo,#F2F0EB);color:#141414;font-family:'Archivo',system-ui,sans-serif;
+  --papel:#F2F0EB;--tinta:#141414;--gris:#5C5A55;--carm:#C42A12;--rojo:#C42A12;--amarillo:#FFE14D;--azulA:#1F44B8;--linea:#D8D5CD;
+  --serif:'Archivo',system-ui,sans-serif;--gotica:'Archivo',system-ui,sans-serif}
+.est-a #poster svg{stroke-width:2.5}
+.est-a #poster .eti{font-family:'IBM Plex Mono',ui-monospace,monospace;font-weight:500;letter-spacing:.04em;font-size:12px}
+.est-a #poster .rojo{color:var(--rojo)}
+.est-a #poster .filete6{height:6px;background:var(--tinta)}
+.est-a #poster .marca-g,.est-a #poster .marca-a,.est-a #poster .marca-c{font-family:'Archivo',system-ui,sans-serif;font-weight:800;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em}
+.est-a #poster .marca-c{font-size:22px}
+.est-a #poster .cargando-p{font-size:52px}
+.est-a #poster strong{font-weight:800}
+.est-a #poster .tt-a strong,.est-a #poster .p-fila .r strong,.est-a #poster .h-cab h2 strong{background:var(--amarillo);padding:0 2px;font-weight:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* formas de sección */
+.est-a #poster .forma{display:inline-block;flex:none;width:14px;height:14px;margin-right:8px;vertical-align:-1px}
+.est-a #poster .f-politica{background:var(--rojo)}
+.est-a #poster .f-economia{background:var(--azulA);border-radius:50%}
+.est-a #poster .f-internacionales{width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-bottom:14px solid var(--tinta)}
+.est-a #poster .f-ciudad{width:11px;height:11px;margin:0 10px 0 2px;background:var(--azulA);transform:rotate(45deg)}
+.est-a #poster .f-sindicales{width:16px;height:8px;background:var(--rojo);vertical-align:1px}
+.est-a #poster .f-futbol{width:12px;height:12px;border-radius:50%;border:2px solid var(--tinta)}
+.est-a #poster .f-otros{width:12px;height:12px;border:2px solid var(--tinta)}
+.est-a #poster .sec-l{display:flex;align-items:center;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+/* botones */
+.est-a #poster .b-prim{font-weight:800;box-shadow:4px 4px 0 var(--rojo)}
+.est-a #poster .b-sec{border-width:2px;font-weight:800}
+.est-a #poster .ch{border-width:2px;font-weight:800}
+/* historias */
+.est-a #poster .segs span{height:4px;background:var(--linea)}
+.est-a #poster .segs span.ya{background:var(--tinta)}
+.est-a #poster .p-arriba{height:44px}
+/* apertura (A1) */
+.est-a #poster .ap-arriba{gap:min(24px,2.8dvh)}
+.est-a #poster .cabecera-a{display:flex;flex-direction:column;gap:8px}
+.est-a #poster .marca-a{font-size:80px;font-size:min(80px,21vw,9.5dvh);line-height:.9}
+.est-a #poster .linea-a{display:flex;justify-content:space-between;gap:12px}
+.est-a #poster .ap-antes-a{display:flex;flex-direction:column;gap:8px;width:calc(100% - 4px);padding:16px;background:var(--amarillo);box-shadow:4px 4px 0 var(--tinta);text-align:left}
+.est-a #poster .av-t{font-family:'Archivo',system-ui,sans-serif;font-size:18px;line-height:1.25;font-weight:800;font-stretch:75%}
+.est-a #poster .av-s{color:var(--tinta)}
+.est-a #poster .h-pregunta{font-size:36px;font-size:min(36px,9.4vw);line-height:1;font-weight:800;font-stretch:62%;text-align:left}
+.est-a #poster .ops-a{display:flex;flex-direction:column;border-bottom:2px solid var(--tinta)}
+.est-a #poster .op-a{display:flex;align-items:center;gap:16px;padding:12px 0;padding:min(12px,1.4dvh) 0;border-top:2px solid var(--tinta);text-align:left;width:100%}
+.est-a #poster .op-a .nu{width:64px;flex:none;font-size:52px;font-size:min(52px,6.2dvh);line-height:1;font-weight:800;font-stretch:62%;font-variant-numeric:tabular-nums}
+.est-a #poster .op-c{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}
+.est-a #poster .op-a .op-d{font-size:16px;line-height:1.4}
+.est-a #poster .op-a svg{width:24px;height:24px}
+.est-a #poster .afondo{align-self:flex-start;text-align:left;line-height:1.4}
+/* tu día (A2) */
+.est-a #poster .tit-sec{border-bottom:0;padding-bottom:0}
+.est-a #poster .tit-sec h1{font-size:36px;line-height:1;font-weight:800;font-stretch:62%}
+.est-a #poster .num-g{font-size:52px;font-weight:800;font-stretch:62%}
+.est-a #poster .cl-e{font-weight:800}
+.est-a #poster .cl-d .fg2{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--tinta)}
+.est-a #poster .cl-2 strong.carm{background:var(--amarillo);color:var(--tinta);padding:0 4px;font-weight:800}
+.est-a #poster .nums3{border-top:2px solid var(--tinta);border-bottom:0;padding:12px 0 0}
+.est-a #poster .nums3 a+a{border-left:2px solid var(--tinta)}
+.est-a #poster .num-m{font-size:28px;font-size:min(28px,7.4vw);font-weight:800;font-stretch:62%}
+.est-a #poster .h2{font-size:28px;line-height:1;font-weight:800;font-stretch:62%;background:var(--amarillo);padding:0 4px}
+.est-a #poster .its{border-bottom:2px solid var(--tinta)}
+.est-a #poster .it{border-top:1px solid var(--tinta)}
+.est-a #poster .it:first-child{border-top:2px solid var(--tinta)}
+.est-a #poster .it-t{font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.4}
+.est-a #poster .it-t small{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase}
+/* tema (A3) */
+.est-a #poster .sec-a{display:flex;flex-direction:column;gap:12px;flex:none}
+.est-a #poster .num-fila{display:flex;align-items:flex-end;gap:16px}
+.est-a #poster .num-xl{font-size:120px;font-size:min(120px,13dvh);line-height:.85;font-weight:800;font-stretch:62%;color:var(--rojo);font-variant-numeric:tabular-nums}
+.est-a #poster .meta-a{display:flex;flex-direction:column;gap:4px;padding-bottom:4px}
+.est-a #poster .tt-a{line-height:1.05;font-weight:800;font-stretch:62%;overflow-wrap:anywhere}
+.est-a #poster .ult{border-top:2px solid var(--tinta)}
+.est-a #poster .ult p{font-family:'Archivo',system-ui,sans-serif;font-size:14px;line-height:1.4}
+/* cierre (A6) */
+.est-a #poster .fin-a{gap:24px;gap:min(24px,2.8dvh)}
+.est-a #poster .fin-rojo{margin:calc(-16px - env(safe-area-inset-top,0px)) -24px 0;padding:calc(16px + env(safe-area-inset-top,0px)) 24px 24px;height:380px;height:min(380px,45dvh);background:var(--rojo);color:var(--papel);display:flex;flex-direction:column;justify-content:space-between;flex:none}
+.est-a #poster .fin-rojo .segs span,.est-a #poster .fin-rojo .segs span.ya{background:var(--papel)}
+.est-a #poster .fin-r-t{display:flex;flex-direction:column;gap:12px}
+.est-a #poster .fin-t{font-size:80px;font-size:min(80px,21vw,9.5dvh);line-height:.9}
+.est-a #poster .fin-a .pregs{flex:1;justify-content:flex-start}
+.est-a #poster .preg legend{text-align:left;font-family:'Archivo',system-ui,sans-serif;font-size:22px;line-height:1.1;font-weight:800;font-stretch:75%}
+.est-a #poster .b-sn{border-width:2px;box-shadow:4px 4px 0 var(--tinta);font-weight:800}
+.est-a #poster .fin-nav{border-top-width:2px}
+/* panel y listas */
+.est-a #poster .p-tit{border-bottom:6px solid var(--tinta)}
+.est-a #poster .p-tit h1{font-size:36px;line-height:1;font-weight:800;font-stretch:62%}
+.est-a #poster .p-sec h2{font-size:28px;line-height:1;font-weight:800;font-stretch:62%}
+.est-a #poster .doble-arriba{border-top:6px solid var(--tinta)}
+.est-a #poster .p-fila .n{font-size:28px;font-weight:800;font-stretch:62%}
+.est-a #poster .p-fila .r{font-size:18px;line-height:1.25;font-weight:800;font-stretch:75%}
+.est-a #poster .p-fila .eti{display:flex;align-items:center}
+.est-a #poster .poco .p-t,.est-a #poster .nota-f .p-t,.est-a #poster .lee .p-t,.est-a #poster .sigue .p-t{font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.4}
+.est-a #poster .accesos{border-bottom-width:2px}
+.est-a #poster .accesos a{border-top-width:2px}
+.est-a #poster .accesos b{font-weight:800}
+.est-a #poster .buscador{border-width:2px;background:var(--papel)}
+.est-a #poster .buscador input{font-family:'Archivo',system-ui,sans-serif}
+.est-a #poster .ajuste{border-top-width:2px}
+.est-a #poster .op{padding:12px 8px}
+.est-a #poster .op .nu{font-weight:800;font-stretch:62%}
+/* hojas: «Leer más» con las pantallas «a fondo» (A4 y A5) */
+.est-a #poster .velo-p{background:rgba(20,20,20,.5)}
+.est-a #poster .hoja-p{border-top:2px solid var(--tinta)}
+.est-a #poster .h-cab{border-bottom:6px solid var(--tinta)}
+.est-a #poster .h-cab h2{font-size:28px;line-height:1.05;font-weight:800;font-stretch:62%}
+.est-a #poster .h-sec{gap:8px}
+.est-a #poster .h-sec>h3.h-a{display:block;margin:0;text-transform:none;letter-spacing:0;font-family:'Archivo',system-ui,sans-serif;color:var(--tinta);font-size:36px;line-height:1;font-weight:800;font-stretch:62%}
+.est-a #poster .h-sec .filete6{margin:4px 0 0}
+.est-a #poster .h-sec .filete6+.lee{border-top:0}
+.est-a #poster .lee{border-top:1px solid var(--tinta)}
+.est-a #poster .lee.no-pub{display:block;padding:8px 0;color:var(--gris)}
+.est-a #poster .lee.no-pub>span{display:flex;flex-direction:column;gap:4px}
+.est-a #poster .lee a{padding:8px 0}
+.est-a #poster .barras-a{margin:8px 0 0;display:flex;flex-direction:column;gap:6px}
+.est-a #poster .b-fila{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:end;border-bottom:2px solid var(--tinta);padding-bottom:6px}
+.est-a #poster .b-fila .c{display:flex;flex-direction:column;align-items:center;gap:4px}
+.est-a #poster .barra-a{width:100%;background:var(--tinta)}
+.est-a #poster .barra-a.hoy{background:var(--rojo)}
+.est-a #poster .b-dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
+.est-a #poster .hitos{display:flex;flex-direction:column;border-bottom:1px solid var(--tinta);margin-top:8px}
+.est-a #poster .hito{position:relative;display:flex;flex-direction:column;gap:4px;padding:10px 0 10px 20px;border-top:1px solid var(--tinta)}
+.est-a #poster .hito:first-child{border-top:2px solid var(--tinta)}
+.est-a #poster .hito::before{content:"";position:absolute;left:0;top:15px;width:8px;height:8px;background:var(--tinta)}
+.est-a #poster .hito p{font-size:16px;line-height:1.4}
+.est-a #poster .aviso-p p,.est-a #poster .hfrase{font-family:'Archivo',system-ui,sans-serif;font-weight:800;font-stretch:75%}
+.est-a #poster .ind-p b{font-weight:800;font-stretch:62%;font-size:28px}
+.est-a #poster .alerta-p{border:0;background:var(--amarillo);color:var(--tinta);box-shadow:4px 4px 0 var(--tinta)}
+html.poster.est-a .hoja,html.poster.est-a .hoja .btn,html.poster.est-a .toast,html.poster.est-a .hoja textarea,html.poster.est-a .hoja input[type=text]{font-family:'Archivo',system-ui,sans-serif}
+html.poster.est-a .hoja{background:#F2F0EB;color:#141414;border-top:2px solid #141414}
+html.poster.est-a .hoja .btn.prim{background:#141414;border-color:#141414;color:#F2F0EB;box-shadow:4px 4px 0 #C42A12}
+html.poster.est-a .toast{background:#141414;color:#F2F0EB}
+@media (max-height:700px){
+  .est-a #poster .op-a .op-d{font-size:14px}
+  .est-a #poster .ap-antes-a{padding:12px}
+}
+@media (max-height:660px){
+  .est-a #poster .op-a .op-d{display:none}
+}
+/* entrada «Pulso» en el estilo A: misma línea, «INFORMADO» en Archivo condensada */
+html.est-a #entrada{background:#F2F0EB;border-bottom-color:#141414}
+html.est-a #entrada path{stroke:#141414}
+html.est-a #entrada span{font:800 64px/1 'Archivo',system-ui,sans-serif;font-stretch:62%;text-transform:uppercase;color:#141414}
