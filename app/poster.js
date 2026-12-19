@@ -3,6 +3,11 @@
  * (claude.ai): papel y tinta, la marca en gótica, titulares en serif (Newsreader), interfaz en palo seco
  * (Public Sans) y pictogramas de sección en dos tintas de risografía (rosa y azul). Publicado el 18/12 a pedido de Nico,
  * con «Publicar» prendido solo para esa corrida (la pausa del 18/12 sigue).
+ * Desde el 19/12 convive con el estilo A «Diario» del mismo artefacto (pedido de Nico): Archivo condensada, IBM Plex Mono,
+ * amarillo resaltador, rojo señal y formas de sección. Se elige en Ajustes › Estilo y queda guardado en el celular
+ * (localStorage «poster_estilo»: «a» o «b»; sin elegir, B). Las pantallas que cambian de forma tienen su versión A
+ * (apertura, tema, cierre y «Leer más», que en A muestra «Cómo lo titula cada diario» y «Cómo fue avanzando»);
+ * el resto cambia solo con poster.css (html.est-a).
  * Se prende con …/informado/?diseno=poster o desde Guardadas › «Probar el diseño Póster»,
  * y se apaga con ?diseno=actual o desde el Póster › Ajustes › «Volver al diseño actual».
  * Queda guardado en el celular (localStorage «diseno»). No cambia el diseño actual (G3):
@@ -21,6 +26,14 @@
   // Paleta B (artefacto «Estilo: dos versiones» › B · Sistema). El carmesí es solo para lo nuevo, lo de hoy y las alertas;
   // el rosa y el azul, solo para pictogramas, sombras y gráficos, nunca para texto.
   const C = {papel: '#F4EFE4', tinta: '#1C1813', gris: '#5F574B', carmesi: '#9B1C1C', rosa: '#FF48B0', azul: '#0078BF', linea: '#D9D1C1'};
+  // Paleta A (A · Sistema): el rojo señal es lo de hoy; el amarillo, solo fondo (resaltador); el azul, solo formas de sección.
+  const CA = {papel: '#F2F0EB', tinta: '#141414', gris: '#5C5A55', rojo: '#C42A12', amarillo: '#FFE14D', azul: '#1F44B8'};
+  const estilo = () => leer('poster_estilo', 'b') === 'a' ? 'a' : 'b';
+  const esA = () => estilo() === 'a';
+  const papel = () => esA() ? CA.papel : C.papel;
+  // Formas de sección del estilo A (A · Sistema › Piezas); «otros» se suma: un cuadrado con borde.
+  const formaSec = s => `<span class="forma f-${SEC_A[s] ? s : 'otros'}" aria-hidden="true"></span>`;
+  const SEC_A = {politica: 1, economia: 1, internacionales: 1, ciudad: 1, sindicales: 1, futbol: 1};
 
   const svg = (d, t = 16, extra = '') => `<svg width="${t}" height="${t}" viewBox="0 0 24 24" aria-hidden="true"${extra}><path d="${d}"/></svg>`;
   const I = {
@@ -106,6 +119,8 @@
     if (partes.length < 3) return esc(txt);
     return partes.map((p, i) => i % 2 ? esc(p) : `<strong>${esc(p)}</strong>`).join('');
   }
+  // Solo se marcan los nombres automáticos: un título del titulador con «y» o comas va tal cual.
+  const marcasDe = h => { const n = nombre(h); return h.rotulo && n === h.rotulo && !(h.tit && h.tit.titulo === n) ? marcas(n) : esc(n); };
   const tamTitulo = t => { const n = String(t).length; const px = n <= 50 ? 32 : n <= 80 ? 28 : n <= 110 ? 25 : 22; return `min(${px}px, ${(px / 3.9).toFixed(1)}vw)`; };
   // Última nota de cada diario en un tema (la más nueva primero)
   function porDiario(h) {
@@ -176,13 +191,13 @@
     sessionStorage.setItem('poster_pos', st.pos);
     const sl = SL[st.pos], t = sl.t;
     const segs = Array.from({length: total - 1}, (_, j) => `<span class="${j < st.pos ? 'ya' : ''}"></span>`).join('');
-    const arriba = t === 'apertura' ? '' : `<div class="segs${total > 20 ? ' muchos' : ''}" aria-hidden="true">${segs}</div>` + (t === 'fin' ? '' :
+    const arriba = t === 'apertura' || (t === 'fin' && esA()) ? '' : `<div class="segs${total > 20 ? ' muchos' : ''}" aria-hidden="true">${segs}</div>` + (t === 'fin' ? '' :
       `<div class="p-arriba"><span class="marca-c">Informado</span><button class="p-ib" data-acc="ir" data-a="#todos" aria-label="Cerrar y ver todos los temas de hoy">${I.x}</button></div>`);
-    const cuerpo = {apertura: slApertura, servicios: slServicios, tema: slTema, fin: slFin}[t](sl);
+    const cuerpo = (esA() ? {apertura: slAperturaA, servicios: slServicios, tema: slTemaA, fin: slFinA} : {apertura: slApertura, servicios: slServicios, tema: slTema, fin: slFin})[t](sl, segs);
     base().innerHTML = `<div class="pant hist" data-slide="${t}">${arriba}
       <div class="escena"><button class="tap atras" data-acc="atras" aria-label="Anterior"></button><button class="tap adelante" data-acc="adelante" aria-label="Siguiente"></button>
         ${cuerpo}</div></div>`;
-    pintarBarraDelSistema(C.papel);
+    pintarBarraDelSistema(papel());
     st.pintado = 'hoy'; st.sucio = false;
   }
   // El aviso de la apertura: el más urgente de hoy y mañana o, si no hay, el primero de lo que viene.
@@ -221,7 +236,8 @@
         <span class="fg2">${caba.id === 'caba' ? 'CABA' : esc(caba.nombre)}${caba.min != null && caba.max != null ? ` · mín. ${grados(caba.min)}, máx. ${grados(caba.max)}` : ''}</span></span></div>
         ${extra ? `<p class="cl-2">${extra}</p>` : ''}${gba ? `<p class="cl-3 fg2">Gran Buenos Aires: ${grados(gba.temp)}, ${esc(String(gba.estado).toLowerCase())}.</p>` : ''}`
       : `<p class="cl-2">No pudimos obtener el tiempo. <a href="https://www.smn.gob.ar" target="_blank" rel="noopener" style="text-decoration:underline">Consultalo en el SMN ↗</a></p>${al ? `<p class="cl-2"><strong class="carm">${esc(al.txt)}</strong> en el AMBA.${esc(al.hasta)}</p>` : ''}`;
-    const nombreN = {'Dólar BNA': ['Dólar', 'BNA'], 'Riesgo país': ['Riesgo', 'país'], 'Inflación': ['Inflación', '']};
+    const nombreN = esA() ? {'Dólar BNA': ['Dólar BNA', 'venta'], 'Riesgo país': ['Riesgo país', ''], 'Inflación': ['Inflación', '']}
+      : {'Dólar BNA': ['Dólar', 'BNA'], 'Riesgo país': ['Riesgo', 'país'], 'Inflación': ['Inflación', '']};
     const nums = indicadores().slice(0, 3).map(x => {
       const [n, s] = nombreN[x.n] || [x.n, ''];
       const v = x.n === 'Dólar BNA' && IND && IND.dolar ? '$' + Math.round(IND.dolar.venta).toLocaleString('es-AR') : x.n === 'Inflación' ? String(x.v).replace('%', ' %') : x.v;
@@ -237,7 +253,7 @@
     return `<div class="cont tudia">
       <div class="td-arriba">
         <div class="tit-sec"><h1>Tu día</h1><span class="eti">Ahora · ${esc(ahora())}</span></div>
-        <section class="td-clima">${caba ? NUBE : ''}${clima}</section>
+        <section class="td-clima">${caba && !esA() ? NUBE : ''}${clima}</section>
         ${nums ? `<section class="nums3">${nums}</section>` : ''}
         <button class="antes" data-acc="ir" data-a="#antes"><span class="antes-h"><span class="h2">Antes de salir</span>${I.chevron}</span><span class="its">${items}</span></button>
       </div>
@@ -246,13 +262,13 @@
   function slTema(sl) {
     const h = sl.h, nom = nombre(h), g = guardado(h.id), n = Math.min(CANT[minutos()], agendaHoy().length);
     const b = bajadaDe(h), u = ultimoEvento(h);
-    const deTit = h.tit && h.tit.generado ? ` · título del ${cuandoCorto(h.tit.generado)}` : '';
+    const deTit = h.tit && h.tit.generado ? ` · título ${diaAR(h.tit.generado) === D.hoy.fecha ? 'de' : 'del'} ${cuandoCorto(h.tit.generado)}` : '';
     return `<div class="cont tema">
       <div class="tm-arriba">
         <div class="heroe">${pictoSec(h.seccion, 150, 128, 'grande')}
           <div class="heroe-t"><span class="eti">${esc(h.seccion_nombre)} · Tema ${sl.i + 1} de ${n}</span>
           <span class="fg2 chico">${diarios(h.n_diarios)}${h.tapas ? ` · en tapa de ${h.tapas}` : ''}</span></div></div>
-        <h1 class="tt-t" style="font-size:${tamTitulo(nom)}">${marcas(nom)}</h1>
+        <h1 class="tt-t" style="font-size:${tamTitulo(nom)}">${marcasDe(h)}</h1>
         ${b ? `<div class="baj"><p>${esc(b.txt)}</p><span class="fg2 fuente">Bajada de ${esc(b.diario)}${esc(deTit)}</span></div>` : ''}
         ${u ? `<div class="ult"><span class="eti"><span class="${u.hoy ? 'carm' : ''}">Lo último · ${esc(cuandoCorto(u.fecha))}</span>${u.diario ? ` · ${esc(u.diario)}` : ''}</span><p>${esc(u.titulo)}</p></div>` : ''}
       </div>
@@ -269,12 +285,69 @@
         <div class="pregs">${preg('¿Te sentiste al día?')}${preg('¿Algo de esto te afecta?')}</div></div>
       <nav class="fin-nav"><button data-acc="inicio">Volver al principio</button><button class="fg2" data-acc="ir" data-a="#todos">Todos los temas de hoy</button></nav></div>`;
   }
+  /* ---------- historias, estilo A «Diario» ---------- */
+  function avisoTexto(p, al) {
+    if (p) return `<span class="eti">Antes de salir · ${esc(estadoCorto(p.estado))} · ${esc(p.quien)}</span><span class="av-t">${esc(tituloAviso(p))}</span>${al ? `<span class="av-s">Y hay ${esc(al.txt.charAt(0).toLowerCase() + al.txt.slice(1))} en el AMBA.</span>` : ''}`;
+    if (al) return `<span class="eti">Antes de salir · Alerta del SMN</span><span class="av-t">${esc(al.txt)} en el AMBA.${esc(al.hasta)}</span>`;
+    return `<span class="eti">Antes de salir</span><span class="av-s">Nada anunciado de tránsito ni transporte para hoy y mañana.</span>`;
+  }
+  function slAperturaA() {
+    const ag = agendaHoy().length;
+    const lema = {3: 'Lo que te afecta y lo más importante', 5: 'Lo que te afecta y los temas del día', 10: 'Todo lo de hoy'};
+    const ops = [3, 5, 10].map(m => { const n = Math.min(CANT[m], ag);
+      return `<button class="op-a" data-acc="min-ir" data-min="${m}"><span class="nu">${m}</span><span class="op-c"><span class="eti">Minutos · ${plural(n, 'tema', 'temas')}</span><span class="op-d">${n ? lema[m] : 'Lo que te afecta'}</span></span>${I.sigue}</button>`; }).join('');
+    return `<div class="cont apertura-a">
+      <div class="ap-arriba">
+        <header class="cabecera-a"><div class="marca-a">Informado</div><div class="filete6" aria-hidden="true"></div>
+          <div class="eti linea-a"><span>${esc(fechaLarga(D.hoy.fecha))}</span><span>Actualizado ${esc(horaCorta(D.generado))}</span></div></header>
+        <button class="ap-antes-a" data-acc="ir" data-a="#antes">${avisoTexto(avisoApertura(), alertaAMBA())}</button>
+        <div class="ap-tiempo"><h1 class="h-pregunta">¿Cuánto tiempo tenés?</h1>
+          <div class="ops-a" role="group" aria-label="Elegí cuánto tiempo tenés">${ops}</div>
+          ${ag ? '' : '<p class="av-s">Todavía no hay temas de hoy</p>'}</div>
+      </div>
+      <a class="afondo" href="#todos" data-acc="ir" data-a="#todos">20 min · A fondo: ${ag > 1 ? `los ${Math.min(12, ag)} temas` : 'los temas'} y cómo los cuenta cada diario</a></div>`;
+  }
+  // «Desde el vie 11/12»: el día de la nota más vieja del tema.
+  function desdeA(h) {
+    const ns = notasDe(h); if (!ns.length) return '';
+    const iso = diaAR(ns[ns.length - 1].fecha); if (iso === D.hoy.fecha) return 'Desde hoy';
+    const d = new Date(iso + 'T12:00:00-03:00');
+    return `Desde el ${DIA_C[d.getUTCDay()].toLowerCase()} ${fechaCorta(iso)}`;
+  }
+  function slTemaA(sl) {
+    const h = sl.h, nom = nombre(h), g = guardado(h.id), b = bajadaDe(h), u = ultimoEvento(h);
+    const deTit = h.tit && h.tit.generado ? ` · título ${diaAR(h.tit.generado) === D.hoy.fecha ? 'de' : 'del'} ${cuandoCorto(h.tit.generado)}` : '';
+    const n = String(sl.i + 1).padStart(2, '0'), px = String(nom).length <= 60 ? 36 : String(nom).length <= 95 ? 30 : 26;
+    return `<div class="cont tema-a">
+      <div class="tm-arriba">
+        <div class="sec-a"><span class="sec-l">${formaSec(h.seccion)}${esc(h.seccion_nombre)}</span>
+          <div class="num-fila"><span class="num-xl">${n}</span><span class="eti meta-a"><span>${diarios(h.n_diarios)}</span>${h.tapas ? `<span>En tapa de ${h.tapas}</span>` : ''}<span>${esc(desdeA(h))}</span></span></div>
+          <div class="filete6" aria-hidden="true"></div></div>
+        <h1 class="tt-a" style="font-size:min(${px}px, ${(px / 3.9).toFixed(1)}vw)">${marcasDe(h)}</h1>
+        ${b ? `<div class="baj"><p>${esc(b.txt)}</p><span class="eti fg2 fuente">Bajada de ${esc(b.diario)}${esc(deTit)}</span></div>` : ''}
+        ${u ? `<div class="ult"><span class="eti"><span class="${u.hoy ? 'rojo' : ''}">Lo último · ${esc(cuandoCorto(u.fecha))}</span>${u.diario ? ` · ${esc(u.diario)}` : ''}</span><p>${esc(u.titulo)}</p></div>` : ''}
+      </div>
+      <div class="tm-acc"><button class="b-prim" data-acc="ir" data-a="#tema/${h.id}">Leer más${I.sigue}</button>
+        <div class="dos"><button class="b-sec" data-acc="guardar" data-id="${h.id}" aria-pressed="${g}">${I.guardar}${g ? 'Guardado' : 'Guardar'}</button>
+        <button class="b-sec" data-acc="compartir" data-id="${h.id}">${I.compartir}Compartir</button></div></div></div>`;
+  }
+  // Cierre A: bloque rojo arriba con su propia barra de avance. Las preguntas se ven, pero todavía no hacen nada (Nico, 18/12).
+  function slFinA(sl, segs) {
+    const preg = q => `<fieldset class="preg"><legend>${q}</legend><div class="dos"><button class="b-sn" type="button">Sí</button><button class="b-sn" type="button">No</button></div></fieldset>`;
+    const resto = agendaHoy().length - sl.n;
+    return `<div class="cont fin-a">
+      <section class="fin-rojo"><div class="segs" aria-hidden="true">${segs}</div>
+        <div class="fin-r-t"><h1 class="marca-a fin-t">Ya estás<br>al día.</h1>
+        <span class="eti">${esc(fechaMedia(D.hoy.fecha))} · actualizado ${esc(horaCorta(D.generado))} · ${sl.n ? plural(sl.n, 'tema', 'temas') : 'todavía sin temas de hoy'}</span></div></section>
+      <div class="pregs">${preg('¿Te sentiste al día?')}${preg('¿Algo de esto te afecta?')}</div>
+      <nav class="fin-nav"><button data-acc="inicio">Volver al principio</button><button class="fg2" data-acc="ir" data-a="#todos">${resto > 0 ? `Seguir: ${resto === 1 ? 'el otro tema' : `los otros ${resto} temas`}` : 'Todos los temas de hoy'}</button></nav></div>`;
+  }
   function mover(d) { st.pos += d; pintarHistorias(); }
 
   /* ---------- panel y vistas de lista ---------- */
   function filaTema(h, n, detalle = true) {
     return `<li><button class="p-fila${n ? '' : ' sin-n'}" data-acc="ir" data-a="#tema/${h.id}">${n ? `<span class="n">${n}</span>` : ''}
-      <span class="c"><span class="eti">${esc(h.seccion_nombre)}</span><span class="r">${marcas(nombre(h))}</span>
+      <span class="c"><span class="eti">${esA() ? formaSec(h.seccion) : ''}${esc(h.seccion_nombre)}</span><span class="r">${marcasDe(h)}</span>
       ${detalle ? `<span class="p-d">${diarios(h.n_diarios)}${h.hoy ? ` · ${plural(h.hoy, 'nota', 'notas')} hoy` : ''}</span>` : ''}</span></button></li>`;
   }
   function cabPanel(conAtras) {
@@ -284,7 +357,7 @@
   const tituloPanel = (t, sub) => `<div class="p-tit"><h1>${esc(t)}</h1>${sub ? `<span class="eti fg2">${sub}</span>` : ''}</div>`;
   function pantallaPanel(conAtras, html) {
     base().innerHTML = `<div class="pant p-panel">${cabPanel(conAtras)}<div class="p-scroll">${html}</div></div>`;
-    pintarBarraDelSistema(C.papel);
+    pintarBarraDelSistema(papel());
   }
   function itemPoco(t) {
     const h = DE_TEMA[t.id];
@@ -366,6 +439,8 @@
       <div class="ajuste"><b class="eti">Reportes de errores</b>${nico
         ? `<p>Modo Nico: la banderita abre GitHub con el error ya escrito.${np + nr ? ` Tenés ${plural(np + nr, 'reporte', 'reportes')} para revisar.` : ''}</p><button class="b-sec ancho" data-acc="ir" data-a="#reportes">Cargar reportes recibidos</button>`
         : `<p>${np ? `Tenés ${plural(np, 'reporte', 'reportes')} sin enviar.` : 'Usá la banderita de «Leer más» para avisar de un error. Los reportes quedan guardados acá hasta que se los mandes a Nico.'}</p>${np ? '<button class="b-sec ancho" data-acc="enviar-reportes">Enviar reportes</button>' : ''}`}</div>
+      <div class="ajuste"><b class="eti">Estilo</b><p>Las dos versiones del artefacto «Estilo: dos versiones». Queda guardado en este celular.</p>
+        <div class="ops" role="group" aria-label="Estilo">${[['a', 'A', 'Diario'], ['b', 'B', 'Cabecera']].map(([k, l, d]) => `<button class="op" data-acc="estilo" data-e="${k}" aria-pressed="${estilo() === k}"><span class="nu">${l}</span><span class="op-d">${d}</span></button>`).join('')}</div></div>
       <div class="ajuste"><b class="eti">Diseño</b><p>Estás probando el diseño <b>Póster</b>. Lo que guardaste, tus reportes y tu semana son los mismos en los dos diseños.</p>
         <button class="b-prim" data-acc="diseno-actual">Volver al diseño actual</button></div></section>`);
   }
@@ -380,6 +455,7 @@
   function hojaTema(id) {
     const h = tema(id);
     if (!h) return hojaGuardada(id);
+    if (esA()) return hojaTemaA(h);
     const s = semanaDe(h, 92), g = guardado(h.id);
     const notas = porDiario(h), faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !notas.some(n => n.diario === k));
     const sigue = h.feed.map(d => {
@@ -400,6 +476,34 @@
           <button class="p-flag" data-acc="reportar-nota" data-id="${esc(n.id)}" aria-label="Reportar un error con esta nota">${I.bandera}</button></div>`).join('')}
         ${faltan.length ? `<p class="faltan">No lo cubrieron: ${esc(y(faltan.map(nombreDiario)))}.</p>` : ''}</section>
       <section class="h-sec"><h3 class="eti">Cómo siguió</h3>${sigue}</section>`);
+  }
+  // «Leer más» del estilo A: las dos pantallas «a fondo» de la maqueta (A4 y A5) en una hoja.
+  function hojaTemaA(h) {
+    const g = guardado(h.id), notas = porDiario(h);
+    const orden = notas.slice().sort((a, b) => (a.home_mejor_pos ?? 1e9) - (b.home_mejor_pos ?? 1e9));
+    const faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !notas.some(n => n.diario === k));
+    const mx = Math.max(...h.dias, 1), total = h.dias.reduce((a, b) => a + b, 0);
+    const barras = h.dias.map((v, j) => `<div class="c"><span class="eti${j === 6 ? ' rojo' : ''}">${v}</span><span class="barra-a${j === 6 ? ' hoy' : ''}" style="height:${v ? Math.max(4, Math.round(v / mx * 64)) : 2}px"></span></div>`).join('');
+    const dias = h.dias.map((_, j) => { const iso = dia7(j), d = new Date(iso + 'T12:00:00-03:00');
+      return `<span class="${j === 6 ? 'rojo' : ''}">${j === 6 ? 'Hoy' : DIA_C[d.getUTCDay()]}<br>${d.getUTCDate()}</span>`; }).join('');
+    const avance = h.feed.map(d => {
+      const e = d.eventos[0], ns = [...new Set(d.eventos.flatMap(x => x.notas))].map(i => NOTA[i]).filter(Boolean);
+      const ds = [...new Set(ns.map(n => nombreDiario(n.diario)))], hoy = d.dia === D.hoy.fecha;
+      return `<div class="hito"><span class="eti"><span class="${hoy ? 'rojo' : ''}">${esc(diaCorto(d.dia))} ${hoy ? '' : '· '}${esc(horaCorta(e.fecha))}</span> · ${esc(ds.length <= 3 ? ds.join(', ') : ds.length + ' diarios')}</span><p>${esc(e.titulo)}</p></div>`;
+    }).join('');
+    return hojaHTML('Leer más', 'A fondo', nombre(h), `
+      <div class="h-acc"><button class="b-sec" data-acc="guardar" data-id="${h.id}" aria-pressed="${g}">${I.guardar}${g ? 'Guardado' : 'Guardar'}</button>
+        <button class="b-sec" data-acc="compartir" data-id="${h.id}">${I.compartir}Compartir</button>
+        <button class="b-sec" data-acc="reportar-tema" data-id="${h.id}">${I.bandera}Reportar</button></div>
+      <section class="h-sec"><span class="sec-l">${formaSec(h.seccion)}${esc(h.seccion_nombre)}</span>
+        <h3 class="h-a">Cómo lo titula cada diario</h3><p class="p-expl">La última nota de cada uno, en el orden del lugar que le dio en su portada web.</p>
+        <div class="filete6" aria-hidden="true"></div>
+        ${orden.map(n => `<div class="lee"><a href="${esc(n.url)}" target="_blank" rel="noopener"><span><span class="eti">${esc(nombreDiario(n.diario))}${n.home_mejor_pos ? ` #${n.home_mejor_pos}` : ' · fuera de portada'}</span><span class="p-t">${esc(n.titulo)}</span></span>${I.sale}</a>
+          <button class="p-flag" data-acc="reportar-nota" data-id="${esc(n.id)}" aria-label="Reportar un error con esta nota">${I.bandera}</button></div>`).join('')}
+        ${faltan.map(k => `<div class="lee no-pub"><span><span class="eti">${esc(nombreDiario(k))}</span><span class="p-t">No lo publicó.</span></span></div>`).join('')}</section>
+      <section class="h-sec"><h3 class="h-a">Cómo fue avanzando</h3><span class="eti">${plural(total, 'nota', 'notas')} en 7 días · ${diarios(h.n_diarios)}</span>
+        <figure class="barras-a" role="img" aria-label="${esc(semanaDe(h, 64).frase)}"><div class="b-fila">${barras}</div><div class="b-dias eti" aria-hidden="true">${dias}</div></figure>
+        <div class="hitos">${avance}</div></section>`);
   }
   function hojaGuardada(id) {
     const t = guardadas().temas[id];
@@ -450,8 +554,11 @@
   // Letras del estilo B. La gótica va aparte y con display=block, así nunca se ve primero con otra letra.
   const URL_LETRAS = 'https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap';
   const URL_GOTICA = 'https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=block';
+  // Letras del estilo A: Archivo con su eje de ancho (62 a 125 %) e IBM Plex Mono.
+  const URL_A = 'https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@500&display=swap';
+  function aplicarEstilo() { document.documentElement.classList.toggle('est-a', esA()); }
   function fuentes() {
-    [['p-fuentes', URL_LETRAS], ['p-gotica', URL_GOTICA]].forEach(([id, href]) => {
+    (esA() ? [['p-fuentes-a', URL_A]] : [['p-fuentes', URL_LETRAS], ['p-gotica', URL_GOTICA]]).forEach(([id, href]) => {
       if (document.getElementById(id)) return;
       const l = document.createElement('link'); l.id = id; l.rel = 'stylesheet'; l.href = href;
       document.head.appendChild(l);
@@ -467,7 +574,7 @@
     try {
       if (vista === 'reportes') { document.documentElement.classList.remove('poster'); return false; }
       document.documentElement.classList.add('poster');
-      fuentes(); asegurarRaiz();
+      aplicarEstilo(); fuentes(); asegurarRaiz();
       if (st.pila.length && st.pila[st.pila.length - 1] === location.hash) st.pila.pop();
       const hoja = vista === 'tema' || vista === 'antes' || vista === 'proximos';
       if (!hoja) {
@@ -522,6 +629,7 @@
     if (acc === 'enviar-reportes') { abrirEnvio(); return; }
     if (acc === 'buscar-notas') { buscarNotas(); return; }
     if (acc === 'diseno-actual') { cambiar('actual'); return; }
+    if (acc === 'estilo') { guardar('poster_estilo', el.dataset.e); aplicarEstilo(); fuentes(); toast(el.dataset.e === 'a' ? 'Estilo A · Diario' : 'Estilo B · Cabecera'); pintarAjustes(); return; }
   }
   document.addEventListener('keydown', e => {
     if (!activo() || !raiz || !document.documentElement.classList.contains('poster') || document.getElementById('velo-reporte')) return;
@@ -567,7 +675,7 @@
     const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0] || {}).type;
     const enlace = nav === 'navigate' && /^#tema\//.test(location.hash);
     if (!enlace && location.hash !== '#hoy') history.replaceState(null, '', location.pathname + location.search + '#hoy');
-    fuentes(); asegurarRaiz(); base().innerHTML = '<div class="cargando-p marca-g">Informado</div>';
+    aplicarEstilo(); fuentes(); asegurarRaiz(); base().innerHTML = `<div class="cargando-p ${esA() ? 'marca-a' : 'marca-g'}">Informado</div>`;
     setTimeout(levantarEntrada, 8000); // por las dudas: nunca queda tapada más de 8 s
   }
   // Si el diseño Póster no está prendido, la animación no se muestra (index.html solo la prende con el Póster).
