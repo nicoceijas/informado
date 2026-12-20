@@ -1,6 +1,6 @@
 # Informado · Arquitectura
 
-**Aprobado por Nico el 11/12/2026. Actualizado el 18/12** con la frecuencia por franjas horarias (sección 1) y, el 17/12, con lo que entró a producción entre el 15 y el 17/12: el juez LLM del agrupador (Qwen en Groq, con Gemma en Cloudflare de respaldo), las fichas del hecho, la memoria del juez en la rama `publicado`, la regla de títulos por hecho nuevo con el tope de 12 historias de Hoy, y los servicios de modelos con sus cupos. El detalle de las pruebas está en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`). Nico revisa los cambios.
+**Aprobado por Nico el 11/12/2026. Actualizado el 20/12** con el núcleo del agrupador (sección 6: freno por sección y por país, significado como filtro, juez de historias y memoria del juez por notas; `informado-procesamiento` #7), el 18/12 con la frecuencia por franjas horarias (sección 1) y, el 17/12, con lo que entró a producción entre el 15 y el 17/12: el juez LLM del agrupador (Qwen en Groq, con Gemma en Cloudflare de respaldo), las fichas del hecho, la memoria del juez en la rama `publicado`, la regla de títulos por hecho nuevo con el tope de 12 historias de Hoy, y los servicios de modelos con sus cupos. El detalle de las pruebas está en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`). Nico revisa los cambios.
 
 Este documento describe **adónde va el sistema** y marca qué está hecho (✅) y qué falta (⏳). Para cada pieza dice qué hace, dónde corre y por qué. Hay otros documentos para lo demás:
 - **Detalle técnico de lo que corre hoy** (workflows, relojes, claves, comandos): `MAPA.md`.
@@ -32,7 +32,7 @@ Informarse con datos de hace 2 horas no convive con el principio de Informado. N
     | **Franjas** | **52** | **136** | **305** | **~7.600** |
     | Cada 20 minutos | 72 | 141 | 350 | ~8.200 |
 
-    El sábado 6/12, con franjas: 41 vueltas, 114 títulos, 250 pedidos, ~6.400 neuronas. La cuenta: fichas ~2.000, títulos a 10,6 neuronas, y del juez Groq contesta unos 1.300 casos por día (lo limitan sus 100 pedidos y 200.000 tokens diarios); el resto va a Cloudflare a 1,6 neuronas por caso. Con franjas son unos 3.900 casos por día. El control no le pide respuestas al juez, así que los grupos quedan como los arman las palabras: es una estimación. **Entra en el cupo gratis, con poco margen:** queda por encima del 80 % de la alerta en un día hábil. ✅ En producción desde el 18/12 (`reloj/franjas.py` de `informado`), con un control del cupo en cada vuelta: primero los títulos, el respaldo del juez en Cloudflare hasta 7.000 neuronas en 24 horas y las fichas hasta 5.000 (`agrupador/cupo.py` de `informado-procesamiento`).
+    El sábado 6/12, con franjas: 41 vueltas, 114 títulos, 250 pedidos, ~6.400 neuronas. La cuenta: fichas ~2.000, títulos a 10,6 neuronas, y del juez Groq contesta unos 1.300 casos por día (lo limitan sus 100 pedidos y 200.000 tokens diarios); el resto va a Cloudflare a 1,6 neuronas por caso. Con franjas son unos 3.900 casos por día. El control no le pide respuestas al juez, así que los grupos quedan como los arman las palabras: es una estimación. **Entra en el cupo gratis, con poco margen:** queda por encima del 80 % de la alerta en un día hábil. ✅ En producción desde el 18/12 (`reloj/franjas.py` de `informado`), con un control del cupo en cada vuelta: primero los títulos, el respaldo del juez en Cloudflare hasta 7.000 neuronas en 24 horas y las fichas hasta 5.000 (`agrupador/cupo.py` de `informado-procesamiento`). Con la memoria del juez por notas (20/12), los pedidos estimados bajan de 305 a 195 por día. ⏳ Falta medir un día hábil entero con el núcleo.
   - **Segunda etapa:** adelantar la vuelta cuando pasa algo (propuesta 8 de `NUEVAS-FUNCIONES.md`, en el proyecto de Claude).
 - **Hasta el 18/12 la vuelta era cada 2 horas, y casi todo ese tiempo era espera.** En 66 vueltas medidas el 9/12, la espera entre recolecciones fue de 120 minutos, la recolección de 1, el procesamiento de 1 y la publicación de medio minuto. Más del 95 % de la demora es espera, no trabajo.
 - **Hay tres frenos:**
@@ -104,7 +104,7 @@ SMN, dólar, INDEC → servicios ───────────────�
 |---|---|---|---|
 | **Recolector** | Captura las notas de los diarios. Borra las más viejas, así que guarda unas 3 semanas | `informado-recolector` | ✅ Desde el 11/12 (paso 3). Lo lanza el reloj de `informado` y usa la configuración de `informado` hasta el paso 5 |
 | **Clasificador** | Le asigna a cada nota una sección de Informado (en los datos va en el campo `tema`, aunque no es el tema) | `informado-procesamiento` | ✅ Desde el 11/12 (paso 2): «Procesar» lo corre antes del agrupador |
-| **Agrupador** | Arma los temas, las historias y los avisos de «Antes de salir» y «Lo que viene». Agrupa por palabras, junta los partidos por la ficha del hecho y un juez LLM decide los casos dudosos (sección 6) | `informado-procesamiento` | ✅ Desde el 4/12. Con fichas y juez desde el 17/12 |
+| **Agrupador** | Arma los temas, las historias y los avisos de «Antes de salir» y «Lo que viene». Las palabras proponen los grupos; la sección, la ficha del hecho y el significado frenan; un juez LLM decide los casos dudosos, también qué temas se unen en historias (sección 6) | `informado-procesamiento` | ✅ Desde el 4/12. Con fichas y juez desde el 17/12, y con el núcleo desde el 20/12 |
 | **Titulador** | Le pone título a las historias visibles (las 12 primeras de Hoy y las de la Semana) y lo rehace solo con un hecho nuevo | `informado-titulos` | ✅ Desde el 4/12. Con la regla de hecho nuevo desde el 17/12 |
 | **Servicios** | El tiempo, las alertas del SMN, el dólar, el riesgo país y la inflación | `informado-servicios` | ✅ Desde el 4/12 |
 | **Informado** | Solo la app: lo que se muestra, el diseño y la experiencia de uso | `informado` | ✅ La app. Desde el 11/12 ya no recolecta. ⏳ Todavía tiene el reloj de la recolección, la configuración, los respaldos de servicios y el código viejo del recolector (pasos 1 y 5) |
@@ -179,17 +179,24 @@ Estas definiciones no son estructurales: responden a lo que hacía falta para un
 
 **Un tema es un asunto, no un protagonista.** Un asunto es aquello de lo que se habla, como la reforma de la carta orgánica del Banco Central, y va cambiando con sus hechos. Un protagonista, como el Papa, puede estar en varios asuntos a la vez, y cada uno es un tema distinto. Lo que pasa dentro de un asunto, como la declaración de Redrado sobre la reforma, va en la evolución del tema.
 
-**Cómo se arma un tema** ✅ Desde el 17/12 (variante 24a de `ITERACIONES.md`). Antes el agrupador unía las notas en cadena (si A se parece a B y B a C, las tres van juntas) y partía los grupos de más de 35 notas: unía de más (cuatro asuntos del Papa en un tema) y partía de menos (Santucho). Ahora son tres pasos:
+**Cómo se arma un tema** ✅ Desde el 17/12 (variante 24a de `ITERACIONES.md`). Antes el agrupador unía las notas en cadena (si A se parece a B y B a C, las tres van juntas) y partía los grupos de más de 35 notas: unía de más (cuatro asuntos del Papa en un tema) y partía de menos (Santucho). **El principio desde el 20/12 (Nico, 18/12): las palabras proponen, algo con sentido confirma o frena, y el juez decide las dudas.** Son estos pasos:
 1. **Palabras.** Una nota entra a un grupo si se parece al grupo en conjunto (unión por promedio), no a una sola nota. La similitud pesa también el texto sin nombres propios, para que un protagonista no junte asuntos distintos. Las notas que el clasificador manda a «otros» pueden sumarse a un tema, aunque no lo forman solas.
 2. **Fichas del hecho.** Un modelo (Gemma 4 en Cloudflare) escribe una ficha corta de cada nota nueva: qué pasó, quiénes y, en deportes, qué partido. Los partidos de los mismos dos equipos van juntos. Se escriben hasta 600 neuronas de fichas por vuelta (unas 350 notas); lo demás queda para la vuelta siguiente.
 3. **El juez.** Un modelo de lenguaje decide los casos dudosos con el criterio de Nico («¿son la misma historia?»): si se unen dos grupos parecidos, adónde va cada nota de un grupo de hasta 3, si una nota está fuera de lugar y si una nota con un nombre exclusivo de otra historia («Santucho», «Carta Orgánica») va con ella. Pregunta en lotes de 20 pares, con una letra por par, y solo por las notas de las historias visibles de la vuelta anterior. Cada respuesta se guarda (sección 4), así una pregunta se hace una sola vez, y hay un tope de 15 pedidos por vuelta.
    - **Proveedor:** Qwen 3.8 27B en Groq. Si Groq falla o se agota su cupo, ese lote va a Gemma 4 26B en Cloudflare. **Si fallan los dos, el grupo queda como lo armaron las palabras.**
    - **Por qué Qwen:** en los pares de los casos acertó 31 de 32, contra 26 de Gemma, y une las repercusiones que Gemma rechazaba (las críticas a la Carta Orgánica con el BCRA).
    - **Cómo se vuelve atrás:** `EDITOR_PROVEEDOR: cloudflare` en `procesar.yml` (todo el juez en Gemma) o `"editor": 0` en `PARAMS` (solo palabras).
+   - **Memoria por notas** (20/12): una respuesta guardada sirve para dos grupos que comparten al menos la mitad de sus notas (`EDITOR_REUSO=0.5`). Antes, la pregunta guardada incluía los títulos más nuevos del grupo, así que cada nota nueva obligaba a volver a preguntar: el 44 % de las respuestas de producción repetía un par. La respuesta reusada coincide con la real en el 87 % de las preguntas y deja los casos igual.
+4. **El freno: sección y país** (20/12). Después del juez, un grupo que mezcla fútbol con otra sección, o hechos de países distintos según la ficha de cada nota, se parte (`partir_seccion`, `partir_pais`). Internacionales no se separa de las secciones nacionales: la repercusión argentina de un hecho de afuera es la misma historia. No usa cupo.
+5. **El significado como filtro** (20/12). Una nota que no se parece en sentido al resto de su grupo sale (mpnet, que corre en la máquina de GitHub, umbral 0,55), y las notas que salen de un mismo grupo y se parecen entre sí forman su propio grupo (0,6). No une nada: para unir, el significado de un modelo chico junta por tema general.
+6. **Las historias** (20/12). Dos temas que las palabras unirían en una historia solo se unen si no los frena la sección, el país ni el significado (0,8) y si el juez dice que son la misma historia (`historias_juez`). Son 1 o 2 pares por hora. Sin respuesta del juez, vale la regla de palabras.
 
 **Lo que se probó y se descartó:**
 - **Ajustar parámetros de la cadena:** no alcanza. Sacar el tope hace que la cadena junte de más.
-- **El significado con un modelo chico (*embeddings*):** agrupa por tema general («economía», «el Papa»), no por historia.
+- **El significado con un modelo chico (*embeddings*) para unir:** agrupa por tema general («economía», «el Papa»), no por historia. Como filtro, en cambio, sí sirve (paso 5).
+- **Separar internacionales de las secciones nacionales** (18/12): rompía repercusiones como la condena del Gobierno a Irán.
+- **Volver a juntar por protagonistas compartidos** (18/12): «Estados Unidos» o «Milei» unen historias distintas.
+- **Un juez para las notas dudosas según el significado** (19/12): saca de más (43 de 81 en una hora) y rompe casos que estaban bien.
 - **Similitud aprendida** (entrenar cómo pesar cada señal): no mejora la mezcla de hoy, y los *embeddings* dependían de ella.
 - **Identidad fija** (asignar cada nota a un tema una sola vez, al llegar): sin juez empeora, porque las primeras notas de una historia se pegan a otra que ya existía.
 - **Que el juez reordene los grupos mezclados, o ofrecerle candidatos solo por nombre:** corta por hecho o une por protagonista.
@@ -207,7 +214,14 @@ Estas definiciones no son estructurales: responden a lo que hacía falta para un
 | Lo que corría hasta el 16/12 (cadena) | 70,6 % | 27 | 5 | 80 % | 2 |
 | Solo palabras (iteración 9) | 91,1 % | 32 | 4 | 100 % | 0 |
 | Juez Gemma en Cloudflare (21b) | 97,8 % | 38 | 1 | 100 % | 0 |
-| **Juez Qwen en Groq (24a), en producción desde el 17/12** | **98,5 %** | **39** | **0** | **100 %** | **0** |
+| Juez Qwen en Groq (24a), en producción del 17 al 18/12 | 98,5 % | 39 | 0 | 100 % | 0 |
+
+**50 casos desde el 18/12:** los 39 de antes y 11 armados con los reportes de Nico del 18/12, dos de ellos de historias. Las notas congeladas llegan al 18/12.
+
+| Medición (50 casos) | Notas bien | Partidos | Vigencia | Ocultos | Los 39 | Los 11 del 18/12 |
+|---|---|---|---|---|---|---|
+| 24a, con las fichas completas | 87,8 % | 0 | 100 % | 0 | 39 | 1 |
+| **Núcleo, en producción desde el 20/12** | **95,9 %** | **0** | **100 %** | **0** | **39** | **7** |
 
 **Control general** ✅ desde el 14/12 (`evaluacion/temas/control_general.py`). Repite un día entero de producción con las notas congeladas, sin gastar cupo, y mide cuántos temas y títulos salen y cuántas preguntas haría el juez. Ningún cambio del agrupador entra sin esta medición, además de los casos.
 
@@ -285,7 +299,8 @@ Para Nico, el muro de pago es un límite tecnológico a superar cuando se pueda:
 
 ## 11. Qué necesita Nico
 
-- **Probar los temas y los títulos nuevos en la app** (desde el 17/12). Nico valida usando la app, no leyendo muestras.
+- **Probar los temas del núcleo en la app** (desde el 20/12). Nico valida usando la app, no leyendo muestras.
+- **Definir si el paro de la CGT y el de ATE del 21/12 son una historia o dos** (reportes #41 a #47).
 - **Configurar la espera de los entornos del reloj** (Settings → Environments de `informado`): `reloj-60`, `reloj-30`, `reloj-20` y `reloj-10`, con «Wait timer» de 60, 30, 20 y 10 minutos. Mientras no la tengan, el reloj anda igual, pero espera ocupando una máquina de GitHub.
 - **Definir la jerarquía de los temas** (prioridad 3; criterio del 15/12: lo internacional pesa menos salvo que involucre a un argentino o importe para la Argentina).
 - **Hacer los merges a `main`.** Nico dio permiso el 16 y el 17/12 para que Claude mergee los cambios medidos y la documentación, pero el control de las sesiones de Claude lo bloquea, así que los hace Nico. La documentación del 17/12 entró con `informado` #30, que Nico mergeó ese día.
