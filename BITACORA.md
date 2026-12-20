@@ -25,6 +25,10 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 20/12/2026
+
+- **20/12 · Nico → Claude · C** — **Fichas de la semana completas en la evaluación** (11.928 de 12.108, en siete corridas de «Fichas del hecho» sin tope, en la rama `pruebas-nucleo`), y la mejor variante repetida con ellas: el mismo 95,9 % de notas bien, 39 de 39 y 7 de 11. Las fichas de producción (`estado/` de `publicado`) no cambiaron. **Dónde:** `informado-procesamiento`, rama `pruebas-nucleo`. **Respaldo:** pedido de Nico del 18/12 («sin tope») y del 19/12 («seguí como venimos»). **Deshacer:** no hace falta.
+
 ### 19/12/2026
 
 - **19/12 · Nico → Claude · C** — **Pruebas del núcleo (rama `pruebas-nucleo` de `informado-procesamiento`, apagadas por defecto):** volver a juntar las notas sacadas (`reagrupar_sacadas`), que lleva la propuesta completa a 95,9 % de notas bien en los 50 casos y 7 de 11 casos del 18/12; un juez para las notas dudosas (`cohesion_dudosa`), descartado porque rompe 2 casos; y la medición de la memoria reusada del juez (`EDITOR_REUSO_MEDIR`, `EDITOR_REUSO_FORZAR`), que no empeora los casos. Las fichas de la semana se siguen pidiendo cada 3 horas, sin tope (pedido de Nico). Resultados en `ITERACIONES.md`, undécima serie. **Dónde:** `informado-procesamiento`, rama `pruebas-nucleo`, hasta el commit 0aefb0f. **Respaldo:** pedido de Nico del 19/12 («seguí como venimos»). **Deshacer:** no hace falta; la rama no está en `main`.
