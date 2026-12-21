@@ -21,6 +21,12 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-063 · 21/12/2026 · Ahora, diseño: se cierra el sprint del núcleo con lo que hay
+**Pregunta:** si el núcleo (agrupar y titular) y el diseño van en paralelo o primero uno.
+**Opciones:** núcleo primero, como dice `PRODUCTO.md` (18/12); los dos en paralelo; diseño primero.
+**Decisión:** «Ahora mismo quiero que vayamos a diseño y terminemos este sprint con los resultados que encontremos. Quiero probar un tiempo la aplicación para evaluar si cumple con los requisitos que me propuse» (Nico). Las pruebas del núcleo se cierran con los resultados que haya. Sigue la vuelta de diseño y, después, Nico usa la app un tiempo para evaluar si cumple con `PRODUCTO.md`.
+**Estado:** vigente. Por ahora reemplaza la prioridad del núcleo de `PRODUCTO.md` (18/12).
+
 ### D-062 · 21/12/2026 · `BITACORA.md` sigue igual
 **Pregunta:** si la bitácora sigue existiendo con los documentos nuevos.
 **Decisión:** sí, sin cambios. Cada documento responde una pregunta distinta: la bitácora, qué se hizo; `DECISIONES.md`, por qué; `ESTADO.md`, dónde estamos; `PENDIENTES.md`, qué sigue; `vueltas/`, qué se está probando. Los niveles A y B se siguen apoyando en la bitácora para saber si un tipo de arreglo ya tuvo su «primera vez».
@@ -42,7 +48,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 **Opciones:** (a) en `recursos/metodo/` de la PC, con un resumen en `CLAUDE.md`; (b) en el repo público; (c) la app y lo que necesita para correr en el repo público, como hoy, y el método y lo que Claude necesita para operar en un repo privado.
 **Criterio:** las sesiones web y las tareas en la nube no ven el disco de la PC. Nico quiere conservar el repo público tal cual, porque es lo que permite usar gratis las máquinas de GitHub.
 **Decisión:** la (c), si la prueba confirma que funciona. Los libros no van a ningún repo.
-**Estado:** en prueba. Repo de prueba `nicoceijas/prueba-metodo`, que se borra después.
+**Estado:** vigente. La prueba funcionó el 21/12: en la web, una sesión con `informado` y el repo privado de prueba vio el `CLAUDE.md` y la skill del repo privado (Nico). El método quedó en el repo privado `nicoceijas/metodo` (creado el 21/12; los textos con derechos de autor siguen solo en la PC). El repo de prueba `nicoceijas/prueba-metodo` se borra con el permiso de Nico.
 
 ### D-058 · 21/12/2026 · GitHub es la fuente de verdad, y el Proyecto de claude.ai sincroniza desde ahí
 **Pregunta:** cómo mantener sincronizado el Proyecto «Informado» de claude.ai, que Nico usa bastante.
@@ -71,7 +77,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ### D-054 · 21/12/2026 · Los hitos del producto y lo que sigue
 **Pregunta:** en qué hito está Informado y cuál es la próxima vuelta grande.
-**Decisión:** la arquitectura está cumplida (LCA) y falta que funcione para usuarios reales, medido con ellos (IOC). Antes de medir con gente, una vuelta más de diseño, para tener algo que otra persona pueda ver. Según `PRODUCTO.md` (18/12), el núcleo (agrupar y titular) tiene prioridad máxima. El orden entre núcleo y diseño queda para confirmar.
+**Decisión:** la arquitectura está cumplida (LCA) y falta que funcione para usuarios reales, medido con ellos (IOC). Antes de medir con gente, una vuelta más de diseño, para tener algo que otra persona pueda ver. Según `PRODUCTO.md` (18/12), el núcleo (agrupar y titular) tiene prioridad máxima. El orden lo fija D-063.
 **Estado:** vigente.
 
 ### D-053 · 21/12/2026 · Una sola lista de pendientes, y repaso de la lista

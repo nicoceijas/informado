@@ -3,28 +3,28 @@
 Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace al cerrar cada vuelta, según riesgo × valor. Lo decidido va a `DECISIONES.md`, lo hecho a `BITACORA.md`, y las ideas sin compromiso a `NUEVAS-FUNCIONES.md`.
 
 - **Quién lo escribe:** Claude, con las decisiones de Nico. Si un pendiente se cierra, sale de acá y queda en la bitácora o en las decisiones.
-- **Orden general (D-054):** el núcleo (agrupar y titular) tiene prioridad máxima según `PRODUCTO.md`. Después viene una vuelta de diseño, para tener algo que otra persona pueda ver, y recién ahí la medición con usuarios. **Falta que Nico confirme si núcleo y diseño van en paralelo o en serie.**
+- **Orden general (D-063, 21/12):** ahora, la vuelta de diseño. Las pruebas del núcleo se cierran con los resultados que haya. Después, Nico usa la app un tiempo para evaluar si cumple con `PRODUCTO.md`, y recién ahí viene la medición con usuarios.
 
 ## En curso
 
-1. **Pruebas del núcleo** (otra sesión de Nico): medir un día hábil entero (`prompt-medir-dia.md`), confirmar la regla de títulos con otro día y los reportes del 18/12 (issues abiertos). Incluye definir si el paro de la CGT y el de ATE del 21/12 son una historia o dos (#41 a #47).
-2. **Método de trabajo** (D-050 a D-062): esta reorganización de documentos. Después: la prueba del repo privado (D-059), las skills `/vuelta` y `/cierre` (D-060) y pasar a GitHub los documentos que hoy viven solo en el Proyecto de claude.ai: el borrador de `ESTADO.md`, `DISENO.md`, `HIPOTESIS.md`, `NUEVAS-FUNCIONES.md` y `memoria-agrupador.md` (D-058).
-
-## Próximo
-
-3. **Cuenta de Cloudflare para pruebas** (D-055). La crea Nico. Después, Claude carga la clave de pruebas solo en los workflows de experimentos y suma el reuso de las respuestas grabadas del juez.
-4. **Memoria del juez a largo plazo:** hoy está en `estado/` de la rama `publicado` y pasa a Cloudflare con el archivo de notas. Se hace cuando terminen las pruebas en curso.
-5. **Vuelta de diseño** (D-054): Nico sigue probando diseños; el Póster es el diseño por defecto desde el 21/12, con los estilos A y B. Entran:
+1. **Vuelta de diseño** (D-063): Nico sigue probando diseños; el Póster es el diseño por defecto desde el 21/12, con los estilos A y B. Entran:
    - **H:** la nota que se muestra debajo del nombre del tema.
    - **O:** temas armados con epígrafes de fotos.
    - El antetítulo con el hecho central, fijo arriba del título.
    - Qué queda de «Fusionar temas».
+2. **Cerrar las pruebas del núcleo con lo que hay** (D-063, otra sesión de Nico): la medición del día hábil (`prompt-medir-dia.md`), la regla de títulos con otro día y los reportes del 18/12, entre ellos si el paro de la CGT y el de ATE del 21/12 son una historia o dos (#41 a #47).
+3. **Método de trabajo** (D-050 a D-063): esta reorganización de documentos y el repo privado del método (D-059, hecho: `nicoceijas/metodo`). Después: las skills `/vuelta` y `/cierre` (D-060) y pasar a GitHub los documentos que hoy viven solo en el Proyecto de claude.ai: el borrador de `ESTADO.md`, `DISENO.md`, `HIPOTESIS.md`, `NUEVAS-FUNCIONES.md` y `memoria-agrupador.md` (D-058).
+
+## Próximo
+
+4. **Cuenta de Cloudflare para pruebas** (D-055). La crea Nico. Después, Claude carga la clave de pruebas solo en los workflows de experimentos y suma el reuso de las respuestas grabadas del juez.
+5. **Memoria del juez a largo plazo:** hoy está en `estado/` de la rama `publicado` y pasa a Cloudflare con el archivo de notas. Se hace cuando terminen las pruebas en curso.
 6. **Borrar los respaldos de servicios** (aprobado el 4/12; Nico confirmó el 21/12): `tiempo.yml`, los pasos de indicadores, alertas y tiempo de `recolectar.yml`, y la lectura de la rama `tiempo` en la app. Hoy esos respaldos están prendidos y corren.
 7. **Alertas de cupo que incluyan a Groq**, además de Cloudflare.
 8. **Errores de gramática del titulador** («reelecto» en lugar de «reeligió»): sumarlos a la evaluación del titulador.
 9. **Pasar el clasificador a `informado-procesamiento`** cuando la sombra lleve al menos un día idéntica, con su configuración en `config/clasificador.yaml`. Después, el recolector deja de clasificar.
 10. **Revisión general de estructura** de los cinco repositorios: modularidad, cohesión y acoplamiento (pedido de Nico, 21/12). Va después del punto 9.
-11. **Medición con usuarios** (hito IOC, D-054): el servicio de *feedback* y las preguntas «¿te sentiste al día?» y «¿algo de esto te afecta?» de `PRODUCTO.md`. Va después de la vuelta de diseño.
+11. **Nico usa la app un tiempo** (D-063) para evaluar si cumple con `PRODUCTO.md`. Después viene la **medición con usuarios** (hito IOC): el servicio de *feedback* y las preguntas «¿te sentiste al día?» y «¿algo de esto te afecta?».
 
 ## Para decidir (Nico)
 

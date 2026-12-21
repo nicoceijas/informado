@@ -4,8 +4,8 @@
 
 ## Dónde estamos
 
-- **Hito:** la arquitectura está cumplida (LCA). Falta que funcione para usuarios reales, medido con ellos (IOC), y antes de eso, una vuelta de diseño (D-054).
-- **Núcleo en producción desde el 20/12** (`informado-procesamiento` #7). Las palabras proponen los grupos; la sección, el país, la ficha del hecho y el significado frenan, y el juez (Qwen en Groq, con Gemma en Cloudflare de respaldo) decide las dudas. Sobre 50 casos: 95,9 % de notas bien, ningún asunto partido y vigencia del 100 %. Tiene prioridad máxima según `PRODUCTO.md`.
+- **Hito:** la arquitectura está cumplida (LCA). Falta que funcione para usuarios reales, medido con ellos (IOC), y antes de eso, una vuelta de diseño y un tiempo de uso de Nico (D-063).
+- **Núcleo en producción desde el 20/12** (`informado-procesamiento` #7). Las palabras proponen los grupos; la sección, el país, la ficha del hecho y el significado frenan, y el juez (Qwen en Groq, con Gemma en Cloudflare de respaldo) decide las dudas. Sobre 50 casos: 95,9 % de notas bien, ningún asunto partido y vigencia del 100 %. Este sprint se cierra con lo que hay (D-063).
 - **Titulador:** titula las 12 primeras historias de Hoy y rehace un título solo con un hecho nuevo (`informado-titulos`).
 - **App:** el Póster es el diseño por defecto desde el 21/12, con los estilos A «Diario» y B «Cabecera» a elección en Ajustes.
 - **Recolección por franjas:** de 9 a 20 cada 20 minutos los días hábiles, y más espaciado de noche y los fines de semana (`reloj/franjas.py`).
@@ -13,16 +13,16 @@
 
 ## Vuelta abierta
 
-- Ninguna con ficha todavía. El método arrancó el 21/12 (D-050). Las pruebas del núcleo siguen en otra sesión de Nico.
+- **Diseño** (D-063): todavía sin ficha. Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
 
 ## Lo próximo
 
 Lo primero de `PENDIENTES.md`:
-1. Pruebas del núcleo (en curso).
-2. Método de trabajo: prueba del repo privado y las skills `/vuelta` y `/cierre`.
-3. Cuenta de Cloudflare para pruebas (la crea Nico).
-4. Memoria del juez a largo plazo.
-5. Vuelta de diseño.
+1. Vuelta de diseño.
+2. Cerrar las pruebas del núcleo con lo que hay.
+3. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
+4. Cuenta de Cloudflare para pruebas (la crea Nico).
+5. Nico usa la app un tiempo para evaluar si cumple con `PRODUCTO.md`.
 
 ## Alarmas y reportes
 
