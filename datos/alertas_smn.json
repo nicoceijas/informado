@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:12:47+00:00",
+ "actualizado": "2026-12-21T16:15:34+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -24,7 +24,7 @@
   }
  ],
  "zonas_vistas": [
-  "MENDOZA: GRAL ALVEAR. SAN LUIS: GDOR DUPUY - GRAL PEDERNERA - JUAN M.  DE PUEYRREDON."
+  "CORDOBA: GRAL ROCA. SAN LUIS: GRAL PEDERNERA."
  ],
  "avisos_leidos": 271,
  "control": {
@@ -35,10 +35,10 @@
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -35.5,
-     -66.9,
-     -34.5,
-     -65.1
+     -34.6,
+     -65.8,
+     -34.0,
+     -64.8
     ]
    ],
    [
