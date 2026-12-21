@@ -78,7 +78,7 @@
   let raiz = null;
 
   /* ---------- utilidades ---------- */
-  const activo = () => leer('diseno', 'actual') === 'poster';
+  const activo = () => leer('diseno', 'poster') === 'poster';
   // Un tiempo por defecto de 20 minutos (de antes del 18/12) equivale ahora a 10: los dos daban 12 temas.
   const minDef = () => { const m = +leer('poster_min', 5); return m === 20 ? 10 : CANT[m] ? m : 5; };
   const minutos = () => (CANT[st.min] ? st.min : minDef());
