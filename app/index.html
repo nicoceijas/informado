@@ -16,11 +16,12 @@
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="poster.css">
 <script>
-// Diseño «Póster» en prueba (4/12): ?diseno=poster lo prende en este celular y ?diseno=actual lo apaga.
+// Diseño «Póster» (4/12; por defecto desde el 21/12, a pedido de Nico): sin nada guardado se usa el Póster en cualquier dispositivo.
+// ?diseno=actual vuelve al G3 en este dispositivo y ?diseno=poster al Póster.
 (function () { try {
   var q = new URLSearchParams(location.search), d = q.get('diseno');
   if (d === 'poster' || d === 'actual') { localStorage.setItem('diseno', JSON.stringify(d)); q.delete('diseno'); var r = q.toString(); history.replaceState(null, '', location.pathname + (r ? '?' + r : '') + location.hash); }
-  if (JSON.parse(localStorage.getItem('diseno')) === 'poster') {
+  if ((JSON.parse(localStorage.getItem('diseno')) || 'poster') === 'poster') {
     // Estilo del Póster (19/12): «a» (Diario) o «b» (Cabecera, el que se usa si no se eligió).
     var estA = JSON.parse(localStorage.getItem('poster_estilo')) === 'a';
     document.documentElement.classList.add('poster'); if (estA) document.documentElement.classList.add('est-a');

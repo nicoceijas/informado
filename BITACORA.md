@@ -25,6 +25,10 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 21/12/2026
+
+- **21/12 · Nico → Claude · C (pedido de Nico)** — **El Póster pasa a ser el diseño por defecto en cualquier dispositivo.** Antes solo se veía si el navegador tenía guardado `diseno=poster`; en una computadora o un celular nuevo salía el G3. Ahora, sin nada guardado, se abre el Póster, con el estilo B «Cabecera» o el que el usuario elija en Ajustes › Estilo (A «Diario» o B). Quien ya había elegido «Volver al diseño actual» conserva su elección en ese dispositivo (`?diseno=poster` lo prende de nuevo). El G3 y su botón «Probar el diseño Póster» siguen en la app. Caché de la app: `informado-v26`. **Dónde:** `informado` (`app/index.html`, `app/poster.js`, `app/sw.js`). **Respaldo:** pedido de Nico del 21/12. **Deshacer:** revertir el commit.
+
 ### 20/12/2026
 
 - **20/12 · Nico → Claude · C** — **Informado vuelve a andar con el núcleo.** Nico mergeó `informado-procesamiento` #7 a las 6:20. Claude copió a `estado/fichas.json` de `publicado` las fichas de la semana escritas para la evaluación (mismo modelo e instrucciones: 2.571 + 9.357) y prendió a las 6:34 los siete workflows apagados el 18/12. Primera vuelta: 17 minutos (la primera calcula los vectores de significado de la semana), 15 pedidos al juez, todos en Groq, 562 temas y 543 historias; «Publicar» publicó la app, y su paso «Alarma» marcó que servicios no publicaba desde el 18/12, porque estaba apagado. **Dónde:** workflows de los cuatro repositorios y rama `publicado` de `informado-procesamiento`. **Respaldo:** Nico eligió «pasar la propuesta y prender» el 20/12. **Deshacer:** revertir `informado-procesamiento` #7; para apagar, `gh api -X PUT …/disable` en los siete workflows (lista en la entrada del 18/12).
