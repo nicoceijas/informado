@@ -4,7 +4,7 @@ Estas reglas las fijó Nico (dueño del proyecto, usuario `nicoceijas`). Valen p
 
 **Este archivo es la única fuente de las reglas de trabajo.** No hay otro documento de reglas vigente.
 
-## 0. Dónde está cada cosa (9/12/2026)
+## 0. Dónde está cada cosa (9/12/2026, actualizado el 21/12)
 
 Leé solo el documento que necesitás para la tarea. Desde el 7/12 se reorganizan los documentos: los nuevos están en el proyecto de Claude «Informado» (carpeta `claude/`) y pasan a este repositorio cuando estén aprobados.
 
@@ -12,7 +12,10 @@ Leé solo el documento que necesitás para la tarea. Desde el 7/12 se reorganiza
 |---|---|---|
 | Reglas de trabajo | Este archivo | Este repositorio |
 | Qué es Informado, para quién y cuándo cumple | `PRODUCTO.md` (aprobado el 9/12) | Este repositorio (desde el 13/12) |
-| Cómo está hoy la app | `ESTADO.md` (borrador) | Proyecto de Claude. El `ESTADO.md` de este repositorio sigue vigente para las tareas programadas hasta la migración, y después pasa a `ESTADO-LEGACY.md` |
+| Dónde estamos (una página) | `ESTADO.md` (desde el 21/12). Lo viejo está en `ESTADO-LEGACY.md` | Este repositorio |
+| Qué sigue, en orden | `PENDIENTES.md` (desde el 21/12) | Este repositorio |
+| Por qué se decidió algo | `DECISIONES.md` (desde el 21/12) | Este repositorio |
+| La vuelta en curso | `vueltas/` (desde el 21/12) | Este repositorio |
 | Qué se hizo y cuándo | `BITACORA.md` | Este repositorio |
 | Lo que se resuelve en el diseño | `DISENO.md` (borrador) | Proyecto de Claude |
 | Adónde va el sistema y por qué (piezas, plataformas, etapas) | `ARQUITECTURA.md` (aprobado el 11/12, actualizado el 14/12) | Este repositorio (desde el 13/12) |
@@ -46,7 +49,7 @@ El JSON del reporte trae `sobre`: `nota`, `tema`, `titulo` (error en el nombre d
 
 - **Qué cuenta como chico:** agregar o sacar palabras en las listas de configuración. Por ejemplo, las palabras de cada sección y `palabras_otros` o `secciones_otros` en `config/temas.yaml`; `excluir_titulos`, `servicio_sin_tema` o `excluir_secciones` en `config/fuentes.yaml`; las palabras que no sirven para los rótulos (`NO_ROTULO` en `agrupador/historias.py` de `nicoceijas/informado-procesamiento`).
 - **Cómo se hace:** un cambio mínimo por reporte. Hay que correr las pruebas del repositorio que se toca y simular el procesamiento como corre en producción, clasificador y agrupador (`python procesar.py RUTA_DE_INFORMADO CARPETA_TEMPORAL --datos RUTA_DEL_RECOLECTOR/datos --forzar`, en un clon de `informado-procesamiento`: las notas salen de un clon de `informado-recolector` y el `config/` modificado, de RUTA_DE_INFORMADO) para comprobar que el caso reportado se arregla y que nada más cambia de forma notoria. Después se commitea citando el *issue* (`#N`; si el cambio es en `informado-procesamiento`, como `nicoceijas/informado#N`), se comenta en el *issue* qué se hizo y se lo cierra. Se informa en el resumen y en la notificación.
-- **No es chico, y se propone a Nico:** los parámetros o el código del agrupador y de las historias, el titulador (sus instrucciones, el control o el modelo), la app (diseño, textos, funciones), las fuentes, los workflows, todo lo que tenga costo y todo lo que toque las reglas de contenido. Estos reportes se comentan como «pendiente de Nico», quedan abiertos y se anotan en `ESTADO.md`.
+- **No es chico, y se propone a Nico:** los parámetros o el código del agrupador y de las historias, el titulador (sus instrucciones, el control o el modelo), la app (diseño, textos, funciones), las fuentes, los workflows, todo lo que tenga costo y todo lo que toque las reglas de contenido. Estos reportes se comentan como «pendiente de Nico», quedan abiertos y se anotan en `PENDIENTES.md`, en «Para decidir».
 - Solo cuentan los *issues* abiertos por `nicoceijas`, incluidos los que subió con la etiqueta `de-otros`. Los *issues* abiertos por otras cuentas se ignoran.
 - Los *issues* con la etiqueta `titulos` no son reportes de error: son las marcas «Bien» y «Mal» que Nico manda desde la pantalla «Títulos» (modo Nico). La tarea de errores no los toca; los lee la revisión diaria.
 - Al simular, los ids de temas e historias pueden salir distintos de los publicados (la corrida publicada hereda los de la anterior con `datos/temas/ids_anterior.json`): se compara por notas y títulos, no por ids.
@@ -56,7 +59,7 @@ El JSON del reporte trae `sobre`: `nota`, `tema`, `titulo` (error en el nombre d
 - **La app tiene que funcionar en cualquier navegador, en Android y en iPhone** (`PRODUCTO.md`, aprobado el 9/12). Nada puede depender de las funciones exclusivas de un navegador. Nico usa un Android **sin Chrome** y no le interesa instalarlo, pero es probable que la mayoría de los usuarios use Chrome: se prueba en los dos casos.
 - Solo `nicoceijas` puede enviar feedback de curaduría. Se ignoran los *issues* de otros autores.
 - De cada nota se guarda título, bajada breve, fecha, sección y enlace. Nunca el cuerpo de la nota, y nada que saltee muros de pago. Desde el 8/12, las fuentes y qué se guarda son definiciones revisables (`ARQUITECTURA.md`), pero hasta que se cambien rige esto.
-- El estado, las decisiones y los pendientes están en `ESTADO.md`. Leelo al empezar y actualizalo al terminar.
+- **Al empezar, leé `ESTADO.md` (una página) y `PENDIENTES.md`; al terminar, actualizalos** (21/12). Las decisiones, con su porqué, van a `DECISIONES.md`. `ESTADO-LEGACY.md` no se lee entero: se busca con `grep`.
 - **Cada cambio se anota en `BITACORA.md`** (9/12): fecha, quién, qué, dónde, respaldo y cómo se deshace.
 - **Desde el 4/12, los temas los arma `nicoceijas/informado-procesamiento`** (paquete `agrupador/`: temas, historias y avisos), en sus propias máquinas. Informado no ejecuta ese código: solo consume el JSON que procesamiento publica en su rama `publicado` (workflow «Publicar», `informado/consumir.py`). Los cambios al agrupador se hacen allá, no en este repositorio. La configuración (`config/`) sigue acá.
 
@@ -94,3 +97,14 @@ Se activan cuando exista el servicio de feedback (`ARQUITECTURA.md`). Claude ana
 - **Canales:** el aviso al celular sale de la tarea programada de Claude, y al tocarlo se abre esa sesión para conversarlo. La bandeja va en la app, en modo Nico, junto al panel de estado.
 - **Período de base:** durante las primeras dos o tres semanas solo funcionan las alertas de «Roto», mientras se mide cómo andan las cosas normalmente.
 - **Feedback de otros usuarios:** hoy solo cuenta el de `nicoceijas` (sección 2). Con el servicio de feedback, va a contar el de todos los usuarios.
+
+## 6. Método de trabajo (acordado con Nico el 21/12/2026)
+
+El método completo está en preparación (D-050 a D-062 de `DECISIONES.md`). Lo que ya rige:
+
+- **La unidad de trabajo es la vuelta** (D-050). Antes de empezar se escribe su ficha (`vueltas/PLANTILLA.md`): el riesgo que baja, el apetito (tiempo y cupo), cómo se sabe que salió bien y, al cerrar, la decisión y el costo real.
+- **Nico es el tester definitivo** (D-057). Nada que el usuario vea llega a otro usuario sin que Nico lo haya visto y usado. No cubre los niveles A y B de la sección 4.
+- **Experimentos con la cuenta de pruebas** (D-055). Cuando exista la cuenta de Cloudflare de pruebas, los experimentos usan solo su clave, y la de producción queda solo en los workflows de producción.
+- **GitHub es la fuente de verdad** (D-058). Lo que Nico decide en un chat del Proyecto se anota en `DECISIONES.md` y en `PENDIENTES.md`.
+- **Registro de errores** (D-056). Cada error se anota en una línea: qué fue, quién lo cometió y qué control lo habría evitado. Si algo se corrigió dos veces, pasa a ser una regla o un control.
+

@@ -5,7 +5,7 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 - **Qué va acá:** qué se hizo, quién lo hizo, dónde y cómo se deshace.
 - **Qué no va acá:** por qué se decidió. Eso está en `DECISIONES.md`, y cada entrada lo enlaza cuando hay una decisión detrás.
 - **Quién la escribe:** Claude, en cada cambio que hace, también desde las tareas programadas. Si Nico cambia algo a mano, se lo cuenta a Claude, que lo anota.
-- **Lo anterior al 9/12/2026** está en `ESTADO.md`, sección «Decisiones tomadas».
+- **Lo anterior al 9/12/2026** está en `DECISIONES.md` (D-001 a D-049) y en `ESTADO-LEGACY.md`.
 
 ## Cómo leer cada entrada
 
@@ -26,6 +26,16 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 ## Entradas
 
 ### 21/12/2026
+
+- **21/12 · Nico → Claude · C (decisiones de Nico del 21/12, D-050 a D-062)** — **Documentos del método de trabajo.**
+  - `ESTADO.md` queda en una página. El de antes, de 101 KB, pasa sin cambios a `ESTADO-LEGACY.md`.
+  - Se crea `DECISIONES.md`, con las 49 decisiones de la tabla «Decisiones tomadas» (D-001 a D-049, texto original) y las del 21/12.
+  - Se crea `PENDIENTES.md`: una sola lista ordenada, con el repaso de Nico del 21/12.
+  - Se crea `vueltas/`, con la plantilla de la ficha.
+  - En `CLAUDE.md` cambian el índice (sección 0), la regla de lectura (sección 2) y dónde se anotan los reportes pendientes (sección 1), y se suma la sección 6, «Método de trabajo».
+
+  No toca la app ni el sistema. **Dónde:** `informado`, pull request #74. **Respaldo:** `DECISIONES.md`, D-050 a D-062. **Deshacer:** revertir el pull request; `ESTADO-LEGACY.md` es el `ESTADO.md` original con un encabezado de tres líneas.
+- **21/12 · Nico → Claude · C (pedido de Nico)** — **Repo privado de prueba `nicoceijas/prueba-metodo`**, con un `CLAUDE.md` y una skill con palabras marcadoras, para probar qué carga una sesión con dos repos (D-059). En la PC, con `--add-dir`, se carga la skill pero no el `CLAUDE.md`. Según la documentación, en la web se cargan los dos y no corren los hooks de ningún repo. **Deshacer:** borrar el repo cuando termine la prueba (`gh repo delete nicoceijas/prueba-metodo`).
 
 - **21/12 · Nico → Claude · C (pedido de Nico)** — **El Póster pasa a ser el diseño por defecto en cualquier dispositivo.** Antes solo se veía si el navegador tenía guardado `diseno=poster`; en una computadora o un celular nuevo salía el G3. Ahora, sin nada guardado, se abre el Póster, con el estilo B «Cabecera» o el que el usuario elija en Ajustes › Estilo (A «Diario» o B). Quien ya había elegido «Volver al diseño actual» conserva su elección en ese dispositivo (`?diseno=poster` lo prende de nuevo). El G3 y su botón «Probar el diseño Póster» siguen en la app. Caché de la app: `informado-v26`. **Dónde:** `informado` (`app/index.html`, `app/poster.js`, `app/sw.js`). **Respaldo:** pedido de Nico del 21/12. **Deshacer:** revertir el commit.
 
