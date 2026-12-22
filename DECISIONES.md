@@ -21,6 +21,13 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-067 · 21/12/2026 · La cifra como imagen
+**Pregunta:** qué va en el campo de imagen del slide del tema cuando el título tiene un número.
+**Decisión:** la cifra en grande, con su referencia debajo (maqueta I2): «El slide del número me pareció bien» (Nico). Siguen abiertos el campo a sangre o con márgenes (I4 o I2) y el banco de imágenes en duotono.
+**Criterio de las medidas:** el campo de imagen mide lo mismo con cualquier contenido. Es un campo de la retícula (Müller-Brockmann) y un tamaño fijo del sistema (Refactoring UI, p. 28).
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
 ### D-066 · 21/12/2026 · «Leer más»: acciones en una barra abajo y la lista solo con títulos
 **Pregunta:** cómo queda «Leer más» sin la semana ni «Cómo siguió» (D-064).
 **Opciones:** L1 (acciones de texto arriba y cada nota con su bajada y su banderita) o L2 (Guardar, Compartir y Reportar en una barra fija abajo y la lista solo con títulos).
