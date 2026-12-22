@@ -21,6 +21,13 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-074 · 22/12/2026 · `PRODUCTO.md` ya no pide mostrar la evolución de cada tema
+**Pregunta:** qué hacer con el choque entre D-064 (afuera la semana del tema y «Cómo siguió») y `PRODUCTO.md`, «Vigencia», que decía «en lugar de la vista de la semana, se muestra la evolución de cada tema vigente».
+**Opciones:** cambiar `PRODUCTO.md` o traer de vuelta la evolución del tema de otra forma.
+**Decisión:** «sacar» (Nico). Se borró de «Vigencia» la frase de la evolución. Lo demás de la sección sigue igual: «No hay una vista del pasado. Lo pasado de un tema que ya no está vigente deja de verse».
+**Estado:** vigente.
+**Relacionado:** D-064, D-073, `PRODUCTO.md`.
+
 ### D-073 · 22/12/2026 · Lo diseñado en las vueltas 001 y 002 pasa a la app de todos, sin la etapa de prueba
 **Pregunta:** cómo entra a la app lo decidido en las vueltas 001 (D-064 a D-068) y 002 (D-070 a D-072).
 **Opciones:** como opción a prueba solo para Nico, hasta que lo use y lo apruebe (D-057), o directo para todos.
@@ -31,7 +38,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 - **Criterios que tomó Claude al implementar,** para que Nico los revise usando la app:
   - **Cuándo sale el sello.** Si el título que se ve se puso hoy. La hora es la del primer título igual, contando hacia atrás en el historial del titulador. Un cambio solo de mayúsculas, tildes o signos no cuenta como título nuevo.
   - **Qué cuenta como cifra.** La primera del título que tiene unidad: %, $, US$, millones, grados, km/h o mm. Sin unidad no cuenta, así quedan afuera años, fechas, horas y edades. Se muestra tal como la escribió el título: «cayó 1,6 %» se muestra «1,6 %», sin signo. La referencia de abajo son los términos del rótulo automático y, si no hay rótulo, la sección.
-- **Sigue abierto:** D-064 choca con `PRODUCTO.md`, «Vigencia» («en lugar de la vista de la semana, se muestra la evolución de cada tema vigente»). La app ya no muestra la evolución en «Leer más». Cambiar `PRODUCTO.md` lo decide Nico (`PENDIENTES.md`, «Para decidir»).
+- **Choque con `PRODUCTO.md`:** D-064 chocaba con «Vigencia». Se resolvió sacando la frase de la evolución (D-074).
 **Estado:** vigente.
 **Relacionado:** vueltas 001 y 002, `BITACORA.md` del 22/12. Reemplaza, para estas dos vueltas, la etapa de prueba de D-057.
 
@@ -111,7 +118,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 ### D-064 · 21/12/2026 · Afuera la semana del tema y «Cómo siguió»
 **Pregunta:** qué queda en «Leer más» del Póster.
 **Decisión:** «El desarrollo de la nota durante la semana, ya sea en su versión de gráfico de barras como en el acumulado que explica cómo fue evolucionando el tema, no sirve para Informado» (Nico, con capturas de «La semana del tema» y «Cómo siguió»). Salen de las maquetas de la vuelta 001. En la app siguieron hasta el 22/12, cuando entraron para todos por D-073.
-**Choca con:** `PRODUCTO.md`, «Vigencia», que dice que en lugar de la vista de la semana se muestra la evolución de cada tema vigente. Cambiar ese documento lo decide Nico.
+**Choca con:** `PRODUCTO.md`, «Vigencia», que decía que en lugar de la vista de la semana se muestra la evolución de cada tema vigente. Resuelto el 22/12: se sacó esa frase (D-074).
 **Estado:** vigente.
 **Relacionado:** vuelta 001 (`vueltas/001-diseno.md`).
 

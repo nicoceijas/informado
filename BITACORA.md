@@ -27,6 +27,7 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ### 22/12/2026
 
+- **22/12 · Nico → Claude · C (decisión de Nico, D-074)** — **`PRODUCTO.md` sin la evolución de cada tema.** En «Vigencia» se borró «En lugar de la vista de la semana, se muestra la evolución de cada tema vigente», que chocaba con D-064. El resto de la sección no cambia. Sale de `PENDIENTES.md` el punto «"Leer más" sin la evolución del tema». No toca la app. **Dónde:** `informado`, rama `producto-sin-evolucion`. **Respaldo:** D-074. **Deshacer:** revertir el pull request.
 - **22/12 · Nico → Claude · C (pedido de Nico, D-073)** — **El diseño de las vueltas 001 y 002 pasa a la app de todos.** Nico lo pidió así: «Nada de prueba solo para mí».
   - **El slide del tema** (D-065, maqueta E1) lleva la sección y el sello «Hecho nuevo · HH:MM» si el título se puso hoy, el título, «Lo último» sin bajada y, abajo, «Tema N de M · diarios · tapas», con «Leer más» y los íconos de Guardar y Compartir.
   - **La cifra a sangre** (D-067 y D-068, maqueta I4): si el título tiene una cifra con unidad, va en grande en un campo de borde a borde, con la barra de progreso encima.

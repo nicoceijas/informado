@@ -43,18 +43,17 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
     El detalle está en `ESTADO-LEGACY.md`, «Propuestas pendientes».
 14. **Temas sin hecho:** cerca del 20 % de las notas no cuentan un hecho (explicadores, preguntas, servicio, listas, opinión, epígrafes). Las opciones son mostrarlas aparte, sacarlas de los temas o dejarlas como están. Se decide después de la vuelta de diseño.
 15. **La mínima del SMN** en la caja «El tiempo» se veía baja el 3 y el 4/12. Se cierra si Nico no vio temperaturas raras.
-16. **«Leer más» sin la evolución del tema y `PRODUCTO.md`** (D-064 y D-073): «Vigencia» dice que, en lugar de la vista de la semana, se muestra la evolución de cada tema vigente. Desde el 22/12, «Leer más» ya no la muestra. Hay que decidir si se cambia `PRODUCTO.md` o si la evolución vuelve de otra forma.
-17. **Dos criterios que tomó Claude al implementar la vuelta 001** (D-073), para revisar usando la app:
+16. **Dos criterios que tomó Claude al implementar la vuelta 001** (D-073), para revisar usando la app:
     - El sello «Hecho nuevo» sale si el título que se ve se puso hoy. El 21/12 lo habrían llevado los 12 temas de la agenda, porque el titulador los cambió a todos ese día.
     - La cifra a sangre sale con la primera cifra del título que tiene unidad: %, $, millones, grados, km/h o mm.
 
 ## Con fecha
 
-18. **Renovar la clave `INFORMADO_AVISOS` antes del 9/3/2027.** Avisar desde el 23/2. Cómo se hace: GitHub, Settings › Developer settings › Personal access tokens › la clave › «Regenerate token», y cargar el valor nuevo como secreto en `informado`, `informado-procesamiento`, `informado-titulos` e `informado-recolector`. Si vence, la cadena no se corta: cada salto espera hasta 30 minutos más.
-19. **Calendario del INDEC del segundo semestre de 2027:** cargarlo cuando el INDEC publique `calendario_2sem2027.pdf`. Es mantenimiento de nivel A.
+17. **Renovar la clave `INFORMADO_AVISOS` antes del 9/3/2027.** Avisar desde el 23/2. Cómo se hace: GitHub, Settings › Developer settings › Personal access tokens › la clave › «Regenerate token», y cargar el valor nuevo como secreto en `informado`, `informado-procesamiento`, `informado-titulos` e `informado-recolector`. Si vence, la cadena no se corta: cada salto espera hasta 30 minutos más.
+18. **Calendario del INDEC del segundo semestre de 2027:** cargarlo cuando el INDEC publique `calendario_2sem2027.pdf`. Es mantenimiento de nivel A.
 
 ## Más adelante
 
-20. **Crónica:** leer la home directamente (versión 1.1).
-21. **«Lecturas del fin de semana» y fichas de periodistas:** pasan a `NUEVAS-FUNCIONES.md`, que hoy vive en el Proyecto de claude.ai.
-22. **Limpiar las ramas viejas** de `informado` (`docs-*`, `bitacora-*` y otras ya mergeadas).
+19. **Crónica:** leer la home directamente (versión 1.1).
+20. **«Lecturas del fin de semana» y fichas de periodistas:** pasan a `NUEVAS-FUNCIONES.md`, que hoy vive en el Proyecto de claude.ai.
+21. **Limpiar las ramas viejas** de `informado` (`docs-*`, `bitacora-*` y otras ya mergeadas).
