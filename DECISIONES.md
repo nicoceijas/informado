@@ -21,6 +21,26 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-072 · 22/12/2026 · La entrada: la «i» viaja a la palabra
+**Pregunta:** cómo es la animación de entrada que reemplaza a «Pulso» (D-048), con el símbolo de D-070.
+**Opciones:** B1, la «i» se arma en el centro y la cabecera ya está en su lugar (0,52 s hasta poder tocar, con datos rápidos), y B6, la «i» se arma en el centro y viaja a ser la primera letra de «informado» mientras se imprime la cabecera (0,64 s). Las dos se comparan con «Pulso», que tarda 1,10 s.
+**Criterio:** B6 presenta la marca entera en un solo gesto y deja claro que el ícono es la «i» de la palabra. Sigue por debajo de 1 s (Nielsen). La cabecera termina donde la deja la apertura, sin persiana ni salto (Apple, «Launching»).
+**Decisión:** «Definitivamente es la última versión» (Nico). La regla tiene cuatro casos:
+- la primera vez del día, el gesto completo (0,46 s);
+- otra vez en el mismo día, o con «reducir movimiento», sin gesto;
+- si los datos tardan, pasado 1 s aparece «Juntando los diarios de hoy», con el mismo tope de 8 s de hoy;
+- un enlace compartido a un tema no lleva entrada.
+**Estado:** vigente. Entra primero como opción a prueba solo para Nico (D-057).
+**Relacionado:** vuelta 002, lámina B6 del lienzo «Informado · Vuelta 002 · Logo y entrada». Reemplaza a D-048 y D-049 cuando pase a ser para todos.
+
+### D-071 · 22/12/2026 · La marca en palabra: «informado» en minúsculas, con el símbolo como primera letra
+**Pregunta:** cómo se relaciona la palabra «Informado» (gótica en tinta) con el símbolo en dos tintas (D-070).
+**Opciones:** con mayúscula: en tinta, como hoy (W0), en azul profundo (W1), toda en dos tintas (W2) o solo la inicial en dos tintas (W3). En minúsculas (pedido de Nico: «la diferencia entre la i y la I no me cierra»): toda en azul profundo (M1), la «i» en dos tintas y el resto en azul profundo (M2), la «i» en dos tintas y el resto en tinta (M3), o toda en dos tintas (M4).
+**Criterio:** en minúsculas, la primera letra de la palabra es el símbolo mismo, así que hay un solo signo. Además, la mayúscula de la fraktur es la que se lee mal: suelta, se confunde con una «J». Las dos tintas quedan en una sola letra y no bordean toda la palabra, porque el rosa y el azul juntos vibran (`criterios-informado.md` §4). A 32 px o menos, toda la palabra va en una sola tinta.
+**Decisión:** M2 (Nico eligió B6, que la usa). Solo el logo va en minúsculas: en los textos, el nombre sigue siendo «Informado».
+**Estado:** vigente.
+**Relacionado:** vuelta 002, láminas B4, B5 y B6 del lienzo.
+
 ### D-070 · 22/12/2026 · El símbolo de Informado: la «i» gótica en dos tintas
 **Pregunta:** qué símbolo representa a Informado en el ícono de la app, el favicon, la barra de los slides y la entrada, en lugar de la línea de pulso del diseño anterior.
 **Opciones:** tres direcciones con la misma «i» gótica minúscula, dibujada a mano para cada tamaño: A «Capitular» (sobre un disco rosa, como una inicial iluminada), B «Dos tintas» (dos pasadas corridas, rosa y azul; donde se pisan, azul profundo) y C «Taco» (calada en un bloque de tinta con sombra sólida rosa). Antes se descartó la línea de pulso, porque «no convive con la letra gótica» (Nico). También se descartó la «I» mayúscula: suelta se lee como una «J» y repite el ícono de diarios conocidos.

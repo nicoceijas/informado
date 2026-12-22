@@ -28,7 +28,7 @@
   - el favicon y la barra;
   - los colores del manifiesto en papel;
   - cómo se ve con «reducir movimiento» y con datos lentos.
-- **Avance (22/12):** Nico eligió el símbolo B «Dos tintas» (D-070). Pregunta abierta: cómo se lleva la palabra «Informado» con el símbolo. Hay cuatro versiones en la lámina B4 del lienzo.
+- **Avance (22/12):** Nico eligió el símbolo B «Dos tintas» (D-070), la palabra «informado» en minúsculas con la «i» del símbolo (M2, D-071) y la entrada en la que la «i» viaja a la palabra (B6, D-072). Sigue la versión final como opción a prueba solo para Nico.
 - **Quién la ve antes que otros usuarios:** vos (D-057). Lo que elijas entra primero como opción a prueba solo para vos. Pasa a ser lo de todos cuando lo usaste y lo aprobaste.
 - **Queda afuera:** el estilo A, el cierre «Ya estás al día» (salvo que la marca nueva obligue a revisarlo, y en ese caso lo consulto), la apertura «¿Cuánto tiempo tenés?» más allá de la marca, y el contenido.
 
