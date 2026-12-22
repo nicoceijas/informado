@@ -21,6 +21,24 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-078 · 22/12/2026 · Los temas armados con epígrafes de fotos pasan a «Temas sin hecho»
+**Pregunta:** si los temas armados con epígrafes de fotos, como los de Olé (punto O), se resuelven en la vuelta de diseño.
+**Opciones:** mostrarlos como hoy, saltearlos en el recorrido o tratarlos en el agrupador.
+**Criterio:** el problema es del agrupador, y en los 36 slides revisados no apareció ninguno.
+**Decisión:** «Lo de temas sin hechos por Olé me parece bien» (Nico). Salen de diseño y se deciden con «Temas sin hecho» (`PENDIENTES.md`).
+**Estado:** vigente.
+**Relacionado:** vuelta 001, propuesta O de `ESTADO-LEGACY.md`.
+
+### D-077 · 22/12/2026 · «Lo último» saltea las notas de servicio del tiempo
+**Pregunta:** qué va debajo del título del slide cuando lo más nuevo es una nota como «El tiempo en el AMBA para este martes 22 de diciembre» (punto H).
+**Opciones:** las cuatro medidas en `vueltas/001-diseno-casos.md`.
+**Criterio:** es la única que dejó en 0 los slides mal (de 3 en 36). Buscar otra nota del tema trae notas del clima de otro lugar o que el agrupador mezcló.
+**Decisión:** «Hagamos lo del tiempo. Sí» (Nico). Se saltean los hechos cuyo título empieza con «El tiempo en…» o «Clima en…». Si ese día no queda otro, el slide va sin «Lo último». Vale para los estilos A y B, que comparten la regla.
+- **Costo conocido:** la app mira el título del hecho, que puede agrupar varias notas. El 22/12, el tema del temporal queda sin «Lo último», aunque ese hecho también tenía «Temporal con granizo y destrozos en el centro del país: evacuados, cortes de luz y daños». Mostrar otra nota del mismo hecho arregla ese caso, pero en 2 de los 5 casos revisados trae una de otro lugar o de otro asunto.
+- **Sin resolver:** las 4 notas flojas de los 36 slides (crónicas de color y un adelanto sin dato) siguen igual.
+**Estado:** vigente. Nico la revisa usando la app.
+**Relacionado:** vuelta 001, D-065.
+
 ### D-076 · 22/12/2026 · Afuera «Fusionar temas»
 **Pregunta:** qué queda de «Unir con otro tema», el botón del G3 que juntaba dos temas en el celular del usuario (punto de la vuelta 001).
 **Opciones:** sacarlo y dejar solo la banderita, dejarlo solo en modo Nico o llevarlo al Póster para todos.
