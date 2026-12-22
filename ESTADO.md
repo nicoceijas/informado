@@ -13,7 +13,8 @@
 
 ## Vuelta abierta
 
-- **Diseño** (D-063): todavía sin ficha. Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
+- **Vuelta 001 · Diseño: el slide de cada tema** (D-063, `vueltas/001-diseno.md`). Nico aprobó la ficha el 21/12. Va hasta el 26/12 y no usa cupo de modelos. El 21/12 se contaron los casos de H y del antetítulo (`vueltas/001-diseno-casos.md`), y faltan las maquetas.
+- Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
 
 ## Lo próximo
 

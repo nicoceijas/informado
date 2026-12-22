@@ -27,6 +27,7 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ### 21/12/2026
 
+- **21/12 · Nico → Claude · C (Nico aprobó la ficha)** — **Se abre la vuelta 001 · Diseño: el slide de cada tema** (D-063, `vueltas/001-diseno.md`). Ya se contaron los casos de H y del antetítulo en los 36 slides de tema del 15, el 20 y el 21/12 (`vueltas/001-diseno-casos.md`). No toca la app. **Dónde:** `informado`, `vueltas/` y `ESTADO.md`. **Respaldo:** visto bueno de Nico del 21/12. **Deshacer:** revertir el commit.
 - **21/12 · Nico → Claude · C (decisiones de Nico del 21/12, D-050 a D-062)** — **Documentos del método de trabajo.**
   - `ESTADO.md` queda en una página. El de antes, de 101 KB, pasa sin cambios a `ESTADO-LEGACY.md`.
   - Se crea `DECISIONES.md`, con las 49 decisiones de la tabla «Decisiones tomadas» (D-001 a D-049, texto original) y las del 21/12.
