@@ -21,6 +21,14 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-079 · 22/12/2026 · Sin antetítulo
+**Pregunta:** si el slide del tema lleva arriba del título una línea fija con el hecho central (pedido de Nico del 2/12).
+**Opciones:** el hecho central, el rótulo automático del tema o ninguna línea.
+**Criterio:** en los 36 slides revisados, el hecho central decía lo mismo que el título (`vueltas/001-diseno-casos.md`).
+**Decisión:** «Sí. Descartalo» (Nico). El slide queda como está: arriba del título van la sección y, si corresponde, el sello «Hecho nuevo» (D-065). El titulador sigue publicando el hecho central.
+**Estado:** vigente. Con esta quedan decididos los cuatro puntos de la vuelta 001: H (D-077), antetítulo, «Fusionar temas» (D-076) y O (D-078).
+**Relacionado:** vuelta 001, D-053, D-065.
+
 ### D-078 · 22/12/2026 · Los temas armados con epígrafes de fotos pasan a «Temas sin hecho»
 **Pregunta:** si los temas armados con epígrafes de fotos, como los de Olé (punto O), se resuelven en la vuelta de diseño.
 **Opciones:** mostrarlos como hoy, saltearlos en el recorrido o tratarlos en el agrupador.

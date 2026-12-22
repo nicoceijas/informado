@@ -29,7 +29,8 @@
 - **Reorientación de Nico (21/12):** la vuelta trabaja diseño, maquetado, UX y UI, y no contenido, salvo que haya un fundamento de diseño. De los casos contados quedan solo dos fundamentos: el hecho central repite el título, y la segunda línea a veces llega floja o falta. Los fundamentos tienen que estar alineados con `recursos/libros-ux` o con material nuevo que se suma. Nico decidió sacar la semana del tema y «Cómo siguió» (D-064). Maquetas: lienzo «Informado · Vuelta 001 · El slide del tema».
 - **Avance (22/12):** lo decidido (D-064 a D-068) está en la app para todos, a pedido de Nico (D-073). Las fotos en duotono (D-069) esperan el banco de imágenes. Falta la prueba del vistazo (criterio 1), que se hace con Nico usando la app.
 - **Fusionar temas (22/12):** se va, también del G3 (D-076). Queda la banderita.
-- **H y O (22/12):** «Lo último» saltea las notas de servicio del tiempo (D-077), y los temas armados con epígrafes pasan a «Temas sin hecho» (D-078). Siguen abiertos el antetítulo y la prueba del vistazo, que Nico hace en los próximos días.
+- **H y O (22/12):** «Lo último» saltea las notas de servicio del tiempo (D-077), y los temas armados con epígrafes pasan a «Temas sin hecho» (D-078).
+- **Antetítulo (22/12):** se descarta (D-079). Los cuatro puntos ya tienen decisión (criterio 3). Falta la prueba del vistazo, que Nico hace en los próximos días.
 - **Quién la ve antes que otros usuarios:** Nico (D-057). Lo elegido entra primero como opción a prueba (como `?diseno=poster` en su momento) y pasa a ser lo de todos cuando Nico lo usó y lo aprueba.
 - **Queda afuera:** elegir entre A y B (Nico los sigue probando), qué es «A fondo», qué queda en «Leer más», sacar el G3, el sello «Hecho nuevo», las palabras clave en negrita y las preguntas del cierre (necesitan el servicio de *feedback*). Si alguno pesa más que el slide del tema, es otra vuelta.
 
