@@ -21,6 +21,14 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-070 · 22/12/2026 · El símbolo de Informado: la «i» gótica en dos tintas
+**Pregunta:** qué símbolo representa a Informado en el ícono de la app, el favicon, la barra de los slides y la entrada, en lugar de la línea de pulso del diseño anterior.
+**Opciones:** tres direcciones con la misma «i» gótica minúscula, dibujada a mano para cada tamaño: A «Capitular» (sobre un disco rosa, como una inicial iluminada), B «Dos tintas» (dos pasadas corridas, rosa y azul; donde se pisan, azul profundo) y C «Taco» (calada en un bloque de tinta con sombra sólida rosa). Antes se descartó la línea de pulso, porque «no convive con la letra gótica» (Nico). También se descartó la «I» mayúscula: suelta se lee como una «J» y repite el ícono de diarios conocidos.
+**Criterio:** la «i» con punto se lee a cualquier tamaño y es la «i» de «información». B usa las mismas dos tintas que las fotos (D-069).
+**Decisión:** «El modelo B es el mejor» (Nico). La marca en palabra y la versión final de la entrada siguen en la vuelta 002.
+**Estado:** vigente.
+**Relacionado:** vuelta 002, lienzo «Informado · Vuelta 002 · Logo y entrada».
+
 ### D-069 · 21/12/2026 · Las fotos van teñidas con dos tintas
 **Pregunta:** qué mapa de color se usa para las fotos del campo de imagen (lámina B0 del lienzo).
 **Opciones:** solo azul; dos tintas (azul profundo, azul, rosa y papel); rosa suave.
