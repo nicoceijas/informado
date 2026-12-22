@@ -13,7 +13,8 @@
 
 ## Vuelta abierta
 
-- **Diseño** (D-063): todavía sin ficha. Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
+- **Vuelta 001 · Diseño: el slide de cada tema** (D-063, `vueltas/001-diseno.md`). Nico aprobó la ficha el 21/12. Va hasta el 26/12 y no usa cupo de modelos. El 21/12 se contaron los casos de H y del antetítulo (`vueltas/001-diseno-casos.md`), y faltan las maquetas.
+- Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
 
 ## Lo próximo
 
@@ -21,8 +22,9 @@ Lo primero de `PENDIENTES.md`:
 1. Vuelta de diseño.
 2. Cerrar las pruebas del núcleo con lo que hay.
 3. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
-4. Cuenta de Cloudflare para pruebas (la crea Nico).
-5. Nico usa la app un tiempo para evaluar si cumple con `PRODUCTO.md`.
+4. Vuelta del banco de imágenes en duotono de dos tintas.
+5. Vuelta del logo y la animación de entrada (`prompt-logo-entrada.md`).
+6. Cuenta de Cloudflare para pruebas (la crea Nico).
 
 ## Alarmas y reportes
 

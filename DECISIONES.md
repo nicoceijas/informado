@@ -21,6 +21,58 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-069 · 21/12/2026 · Las fotos van teñidas con dos tintas
+**Pregunta:** qué mapa de color se usa para las fotos del campo de imagen (lámina B0 del lienzo).
+**Opciones:** solo azul; dos tintas (azul profundo, azul, rosa y papel); rosa suave.
+**Decisión:** «Definitivamente es 2 tintas» (Nico). El banco de imágenes queda para otra vuelta (`PENDIENTES.md`, punto 4).
+**Estado:** vigente.
+**Relacionado:** D-068, vuelta 001.
+
+### D-068 · 21/12/2026 · El campo de imagen va a sangre
+**Pregunta:** si el campo de imagen del slide del tema va con márgenes (I2, I3) o a sangre (I4, I5).
+**Decisión:** a sangre: va de borde a borde y desde arriba de todo, con la barra de progreso encima, sobre una capa oscura (Nico: «I4 e I5 están bien»). El pie de foto va dentro de la foto, para que no corra el texto. Fundamento: Müller-Brockmann (las ilustraciones a sangre, combinadas con texto con márgenes, hacen la página más generosa) y Refactoring UI, p. 202 (contraste parejo para el texto sobre una imagen).
+**Sigue en prueba:** un banco de imágenes propio en duotono de dos tintas (pedido de Nico), con 3 fotos de dominio público (`vueltas/001-diseno-casos.md`, «Banco de imágenes»).
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
+### D-067 · 21/12/2026 · La cifra como imagen
+**Pregunta:** qué va en el campo de imagen del slide del tema cuando el título tiene un número.
+**Decisión:** la cifra en grande, con su referencia debajo (maqueta I2): «El slide del número me pareció bien» (Nico). Siguen abiertos el campo a sangre o con márgenes (I4 o I2) y el banco de imágenes en duotono.
+**Criterio de las medidas:** el campo de imagen mide lo mismo con cualquier contenido. Es un campo de la retícula (Müller-Brockmann) y un tamaño fijo del sistema (Refactoring UI, p. 28).
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
+### D-066 · 21/12/2026 · «Leer más»: acciones en una barra abajo y la lista solo con títulos
+**Pregunta:** cómo queda «Leer más» sin la semana ni «Cómo siguió» (D-064).
+**Opciones:** L1 (acciones de texto arriba y cada nota con su bajada y su banderita) o L2 (Guardar, Compartir y Reportar en una barra fija abajo y la lista solo con títulos).
+**Decisión:** L2 (Nico). Como las notas ya no tienen banderita, para reportar una nota se toca «Reportar» en la barra, se elige qué está mal (el título, el tema o una nota) y, si es una nota, cuál. Maquetas E3 y E4: «Muy útil» (Nico, 21/12).
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
+### D-065 · 21/12/2026 · El slide del tema: título y lo último, sello solo si el hecho es nuevo, acciones al lado
+**Pregunta:** qué lleva el slide del tema debajo y arriba del título, y cómo se ven las acciones.
+**Opciones:**
+- Debajo del título: bajada (T1), lo último (T2) o las dos, como hoy (T0).
+- Arriba del título: un sello que dice si el hecho es nuevo o desde cuándo sigue el tema.
+- Acciones: botones con texto o íconos al lado de «Leer más».
+**Criterio:** stories de no más de unos 280 caracteres por pantalla (Google y AMP); una sola acción principal (Refactoring UI, p. 60); el carmesí solo para lo nuevo (estilo B).
+**Decisión (Nico):**
+- Debajo del título va lo último (T2), sin bajada.
+- El sello va solo cuando el hecho es nuevo («Hecho nuevo · hora»). El de «Sigue · desde el …» no sirve.
+- Guardar y Compartir van como íconos al lado de «Leer más».
+- El sello sale desde que cambia el título hasta el final del día, con la hora del cambio (Nico, 21/12).
+- El estilo A no se trabaja: «No trabajemos sobre algo que no estamos usando» (Nico, 21/12).
+- En la maqueta E1, la etiqueta de lo último pasó de «Lo nuevo», en carmesí, a «Lo último», en tinta, para que el carmesí quede solo en el sello. Falta que Nico lo vea.
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
+### D-064 · 21/12/2026 · Afuera la semana del tema y «Cómo siguió»
+**Pregunta:** qué queda en «Leer más» del Póster.
+**Decisión:** «El desarrollo de la nota durante la semana, ya sea en su versión de gráfico de barras como en el acumulado que explica cómo fue evolucionando el tema, no sirve para Informado» (Nico, con capturas de «La semana del tema» y «Cómo siguió»). Salen de las maquetas de la vuelta 001. En la app siguen hasta que Nico apruebe el cambio.
+**Choca con:** `PRODUCTO.md`, «Vigencia», que dice que en lugar de la vista de la semana se muestra la evolución de cada tema vigente. Cambiar ese documento lo decide Nico.
+**Estado:** vigente.
+**Relacionado:** vuelta 001 (`vueltas/001-diseno.md`).
+
 ### D-063 · 21/12/2026 · Ahora, diseño: se cierra el sprint del núcleo con lo que hay
 **Pregunta:** si el núcleo (agrupar y titular) y el diseño van en paralelo o primero uno.
 **Opciones:** núcleo primero, como dice `PRODUCTO.md` (18/12); los dos en paralelo; diseño primero.
