@@ -156,9 +156,11 @@
     return {frase, barras: v.map((x, j) => ({l: letra(dia7(j)), h: x ? Math.max(4, Math.round(x / mx * alto)) : 2, v: x, hoy: j === 6}))};
   }
   // Lo último del tema: el hecho más nuevo de hoy (o el más nuevo de todos), con su hora y su diario.
+  // Se saltean los hechos titulados con una nota de servicio del tiempo (D-077): si ese día no queda otro, va sin «Lo último».
+  const SERVICIO_TIEMPO = /^\s*(el tiempo|clima) en\s/i;
   function ultimoEvento(h) {
     const d = h.feed.find(x => x.dia === D.hoy.fecha) || h.feed[0];
-    const e = d && d.eventos[0]; if (!e) return null;
+    const e = d && d.eventos.find(x => !SERVICIO_TIEMPO.test(x.titulo)); if (!e) return null;
     const n = (e.notas || []).map(i => NOTA[i]).find(Boolean);
     return {titulo: e.titulo, fecha: e.fecha, hoy: d.dia === D.hoy.fecha, diario: n ? nombreDiario(n.diario) : ''};
   }

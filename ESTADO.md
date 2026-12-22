@@ -13,7 +13,7 @@
 
 ## Vuelta abierta
 
-- **Vuelta 001 · Diseño: el slide de cada tema** (`vueltas/001-diseno.md`): las decisiones D-064 a D-068 están en la app desde el 22/12 (D-073). Falta la prueba del vistazo, con Nico usando la app. Las fotos en duotono (D-069) esperan el banco de imágenes.
+- **Vuelta 001 · Diseño: el slide de cada tema** (`vueltas/001-diseno.md`): las decisiones D-064 a D-068 están en la app desde el 22/12 (D-073). «Lo último» saltea las notas de servicio del tiempo (D-077). Falta la prueba del vistazo, que Nico hace en los próximos días usando la app, y decidir el antetítulo. Las fotos en duotono (D-069) esperan el banco de imágenes.
 - **Vuelta 002 · Logo y animación de entrada** (`vueltas/002-logo-entrada.md`): se cerró el 22/12 y pasó a producción (D-070 a D-073).
 - **Vuelta 003 · Afuera «Lo que casi nadie contó»** (`vueltas/003-sin-lo-que-casi-nadie-conto.md`, D-075): se cerró el 22/12 y pasó a producción. Para Nico es la última vuelta de diseño antes de volver a arquitectura.
 - Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
@@ -21,7 +21,7 @@
 ## Lo próximo
 
 Lo primero de `PENDIENTES.md`:
-1. Vuelta de diseño.
+1. Cerrar la vuelta de diseño: la prueba del vistazo y el antetítulo.
 2. Cerrar las pruebas del núcleo con lo que hay.
 3. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
 4. Vuelta del banco de imágenes en duotono de dos tintas.

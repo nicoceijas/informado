@@ -7,10 +7,9 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
 
 ## En curso
 
-1. **Vuelta de diseño** (D-063): desde el 22/12, la app de todos tiene lo decidido en las vueltas 001 y 002 (D-073). Falta la prueba del vistazo de la vuelta 001, con Nico usando la app. El Póster es el diseño por defecto desde el 21/12, con los estilos A y B. El 22/12 Nico pidió que la vuelta 003 (D-075) sea la última de diseño antes de volver a arquitectura: falta que decida si los puntos de abajo se hacen antes o quedan para después.
-   - **H:** la nota que se muestra debajo del nombre del tema.
-   - **O:** temas armados con epígrafes de fotos.
-   - El antetítulo con el hecho central, fijo arriba del título.
+1. **Cerrar la vuelta de diseño** (D-063): lo decidido en las vueltas 001 a 003 ya está hecho (D-073 y D-075 a D-077). Para Nico es la última antes de volver a arquitectura. Quedan:
+   - **La prueba del vistazo** (`vueltas/001-diseno.md`): la hace Nico en los próximos días, usando la app. Mira unos segundos cada uno de los 12 temas y anota los que no entendió. Éxito: entender al menos 11.
+   - **El antetítulo** con el hecho central, fijo arriba del título: falta que Nico decida. Claude propuso descartarlo el 22/12, porque en los 36 slides revisados repetía el título.
 2. **Cerrar las pruebas del núcleo con lo que hay** (D-063, otra sesión de Nico): la medición del día hábil (`prompt-medir-dia.md`), la regla de títulos con otro día y los reportes del 18/12, entre ellos si el paro de la CGT y el de ATE del 21/12 son una historia o dos (#41 a #47).
 3. **Método de trabajo** (D-050 a D-063): esta reorganización de documentos y el repo privado del método (D-059, hecho: `nicoceijas/metodo`). Después: las skills `/vuelta` y `/cierre` (D-060) y pasar a GitHub los documentos que hoy viven solo en el Proyecto de claude.ai: el borrador de `ESTADO.md`, `DISENO.md`, `HIPOTESIS.md`, `NUEVAS-FUNCIONES.md` y `memoria-agrupador.md` (D-058).
 
@@ -40,7 +39,7 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
     - (3) Que `informado/fechas.py` entienda «hasta fin de mes» y «durante todo diciembre».
 
     El detalle está en `ESTADO-LEGACY.md`, «Propuestas pendientes».
-14. **Temas sin hecho:** cerca del 20 % de las notas no cuentan un hecho (explicadores, preguntas, servicio, listas, opinión, epígrafes). Las opciones son mostrarlas aparte, sacarlas de los temas o dejarlas como están. Se decide después de la vuelta de diseño.
+14. **Temas sin hecho:** cerca del 20 % de las notas no cuentan un hecho (explicadores, preguntas, servicio, listas, opinión, epígrafes). Las opciones son mostrarlas aparte, sacarlas de los temas o dejarlas como están. Se decide después de la vuelta de diseño. Incluye los temas armados con epígrafes de fotos, como los de Olé (D-078; el caso y dos arreglos posibles están en la propuesta O de `ESTADO-LEGACY.md`).
 15. **La mínima del SMN** en la caja «El tiempo» se veía baja el 3 y el 4/12. Se cierra si Nico no vio temperaturas raras.
 16. **Dos criterios que tomó Claude al implementar la vuelta 001** (D-073), para revisar usando la app:
     - El sello «Hecho nuevo» sale si el título que se ve se puso hoy. El 21/12 lo habrían llevado los 12 temas de la agenda, porque el titulador los cambió a todos ese día.
