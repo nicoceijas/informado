@@ -13,8 +13,8 @@
 
 ## Vuelta abierta
 
-- **Vuelta 004 · Informado habla de ahora** (`vueltas/004-informado-habla-de-ahora.md`, D-079, en prueba): los temas se arman con 3 días y Hoy se ordena por vigencia, con lo que ya aconteció pesando menos. Va antes que el cierre de la vuelta de diseño. Dos pull requests, uno en `informado` (la app respeta el orden) y otro en `informado-procesamiento`; los mergea Nico.
-- **Vuelta 001 · Diseño: el slide de cada tema** (`vueltas/001-diseno.md`): las decisiones D-064 a D-068 están en la app desde el 22/12 (D-073). «Lo último» saltea las notas de servicio del tiempo (D-077). Falta la prueba del vistazo, que Nico hace en los próximos días usando la app, y decidir el antetítulo. Las fotos en duotono (D-069) esperan el banco de imágenes.
+- **Vuelta 004 · Informado habla de ahora** (`vueltas/004-informado-habla-de-ahora.md`, D-080, en prueba): los temas se arman con 3 días y Hoy se ordena por vigencia, con lo que ya aconteció pesando menos. Va antes que el cierre de la vuelta de diseño. Dos pull requests, uno en `informado` (el Póster y `cadena.py` respetan el orden) y otro en `informado-procesamiento`; los mergea Nico.
+- **Vuelta 001 · Diseño: el slide de cada tema** (`vueltas/001-diseno.md`): las decisiones D-064 a D-068 están en la app desde el 22/12 (D-073). «Lo último» saltea las notas de servicio del tiempo (D-077). Falta la prueba del vistazo, que Nico hace en los próximos días usando la app. El antetítulo se descartó (D-079). Las fotos en duotono (D-069) esperan el banco de imágenes.
 - **Vuelta 002 · Logo y animación de entrada** (`vueltas/002-logo-entrada.md`): se cerró el 22/12 y pasó a producción (D-070 a D-073).
 - **Vuelta 003 · Afuera «Lo que casi nadie contó»** (`vueltas/003-sin-lo-que-casi-nadie-conto.md`, D-075): se cerró el 22/12 y pasó a producción. Para Nico es la última vuelta de diseño antes de volver a arquitectura.
 - Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
@@ -22,8 +22,8 @@
 ## Lo próximo
 
 Lo primero de `PENDIENTES.md`:
-1. La vuelta 004: temas de 3 días y orden por vigencia (D-079).
-2. Cerrar la vuelta de diseño: la prueba del vistazo y el antetítulo.
+1. La vuelta 004: temas de 3 días y orden por vigencia (D-080).
+2. Cerrar la vuelta de diseño: la prueba del vistazo.
 3. Cerrar las pruebas del núcleo con lo que hay.
 4. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
 5. Vuelta del banco de imágenes en duotono de dos tintas.

@@ -21,7 +21,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
-### D-079 · 22/12/2026 · Informado habla de ahora: temas de 3 días y lo que ya aconteció pesa menos
+### D-080 · 22/12/2026 · Informado habla de ahora: temas de 3 días y lo que ya aconteció pesa menos
 **Pregunta:** cómo se ordena Hoy. Hasta ahora, por cantidad de notas del día de calendario: mide volumen, no vigencia. El 21/12 a las 23:11 la despedida de Tevez, que ya había pasado, estaba 2.ª, y el Presupuesto, que se votaba al día siguiente, 20.ª; a medianoche la cuenta vuelve a cero (el 22/12 a las 00:12, Hoy tenía 4 temas).
 **Opciones:** dejar el orden por volumen; ordenar por vigencia con la ventana de 7 días; ordenar por vigencia y armar los temas con 3 días; lo mismo con 4 días (Nico, en el chat: casi igual que 3).
 **Criterio:** Informado habla de ahora mismo, de lo que pasa en un rato y del futuro; lo que ya pasó, si importa, vuelve en forma de otra cosa. Por eso la herramienta le resta peso a lo que ya aconteció, en el cálculo del orden y no en la pantalla. Los 7 días venían de la vista de la semana, que ya se decidió sacar (11/12), y chocaban con otra regla: el agrupador no une notas con más de 72 horas de diferencia. Con 3 días, los dos números son el mismo. En las pruebas de Nico (sin IA, cinco momentos), las notas de tapa que quedan entre los 12 primeros temas pasan de 60 a 92 de 193.
@@ -32,6 +32,14 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 - Reemplaza dos reglas de vigencia del 11/12 (`ARQUITECTURA.md`, sección 6): medir con las últimas 24 horas (ahora el peso baja de a poco) y no contar las notas de un hecho que ya pasó (ahora el tema entero pesa la mitad). Las demás siguen pendientes.
 **Estado:** en prueba.
 **Relacionado:** vuelta 004 (`vueltas/004-informado-habla-de-ahora.md`), D-063.
+
+### D-079 · 22/12/2026 · Sin antetítulo
+**Pregunta:** si el slide del tema lleva arriba del título una línea fija con el hecho central (pedido de Nico del 2/12).
+**Opciones:** el hecho central, el rótulo automático del tema o ninguna línea.
+**Criterio:** en los 36 slides revisados, el hecho central decía lo mismo que el título (`vueltas/001-diseno-casos.md`).
+**Decisión:** «Sí. Descartalo» (Nico). El slide queda como está: arriba del título van la sección y, si corresponde, el sello «Hecho nuevo» (D-065). El titulador sigue publicando el hecho central.
+**Estado:** vigente. Con esta quedan decididos los cuatro puntos de la vuelta 001: H (D-077), antetítulo, «Fusionar temas» (D-076) y O (D-078).
+**Relacionado:** vuelta 001, D-053, D-065.
 
 ### D-078 · 22/12/2026 · Los temas armados con epígrafes de fotos pasan a «Temas sin hecho»
 **Pregunta:** si los temas armados con epígrafes de fotos, como los de Olé (punto O), se resuelven en la vuelta de diseño.
