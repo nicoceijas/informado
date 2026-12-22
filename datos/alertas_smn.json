@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:52:09+00:00",
+ "actualizado": "2026-12-22T16:10:33+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -31,10 +31,10 @@
   "CORDOBA: CALAMUCHITA - RIO CUARTO.",
   "SANTA FE: CASTELLANOS - GARAY - LA CAPITAL - LAS COLONIAS - SAN CRISTOBAL - SAN JAVIER - SAN JUSTO - VERA. CORDOBA: RIO PRIMERO - SAN JUSTO."
  ],
- "avisos_leidos": 287,
+ "avisos_leidos": 239,
  "control": {
-  "vigentes": 287,
-  "amba_cualquier_vigencia": 12,
+  "vigentes": 239,
+  "amba_cualquier_vigencia": 6,
   "eventos": [
    [
     "TORMENTAS SEVERAS",
