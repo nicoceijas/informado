@@ -1,6 +1,6 @@
 # Vuelta 002 · Diseño: el logo y la animación de entrada
 
-**Abierta el:** 21/12/2026 (Nico aprobó la ficha el 21/12) · **Rama:** `vuelta-002-logo` · **Nivel:** C (`CLAUDE.md` §4) · **Estado:** abierta
+**Abierta el:** 21/12/2026 (Nico aprobó la ficha el 21/12) · **Rama:** `vuelta-002-logo` · **Nivel:** C (`CLAUDE.md` §4) · **Estado:** cerrada el 22/12 · pasó a producción (D-073)
 
 ## Al abrir (se escribe antes de empezar)
 
@@ -28,14 +28,28 @@
   - el favicon y la barra;
   - los colores del manifiesto en papel;
   - cómo se ve con «reducir movimiento» y con datos lentos.
-- **Avance (22/12):** Nico eligió el símbolo B «Dos tintas» (D-070), la palabra «informado» en minúsculas con la «i» del símbolo (M2, D-071) y la entrada en la que la «i» viaja a la palabra (B6, D-072). Sigue la versión final como opción a prueba solo para Nico.
+- **Avance (22/12):** Nico eligió el símbolo B «Dos tintas» (D-070), la palabra «informado» en minúsculas con la «i» del símbolo (M2, D-071) y la entrada en la que la «i» viaja a la palabra (B6, D-072). El mismo día pidió subirlo a la app de todos, sin la etapa de prueba (D-073).
 - **Quién la ve antes que otros usuarios:** vos (D-057). Lo que elijas entra primero como opción a prueba solo para vos. Pasa a ser lo de todos cuando lo usaste y lo aprobaste.
 - **Queda afuera:** el estilo A, el cierre «Ya estás al día» (salvo que la marca nueva obligue a revisarlo, y en ese caso lo consulto), la apertura «¿Cuánto tiempo tenés?» más allá de la marca, y el contenido.
 
 ## Al cerrar
 
-- **Resultado:** <números>
-- **Decisión:** seguir · cambiar · abandonar · pasar a producción → entrada en `DECISIONES.md`, si hubo decisión
-- **Costo real:** <tiempo y cupo usados>
+- **Resultado** (criterios de éxito):
+  1. **Dirección elegida:** el símbolo B (D-070), la palabra M2 (D-071) y la entrada B6 (D-072). Falta que Nico vea el ícono en la pantalla de inicio de su celular, ahora con la app publicada.
+  2. **Tamaños:** hay una versión dibujada para 16 px (píxel por píxel, una tinta), 24 y 32 (la «i» chica) y 180, 192 y 512 (la «i» grande con grano), más la de 512 para el recorte, dentro del círculo de radio 40 %. Se revisaron uno al lado del otro y en los recortes (lámina de tamaños del lienzo).
+  3. **Diarios:** no se hizo la comparación lado a lado con las cabeceras. Se razonó así: las cabeceras en gótica conocidas van con mayúscula inicial y en negro, y sus íconos son una mayúscula suelta. La marca de Informado va toda en minúsculas, en azul profundo, con la «i» en dos tintas de risografía. Queda pendiente una comparación visual, si Nico la quiere.
+  4. **Tiempo:** con datos rápidos, la portada se puede tocar a los 0,64 s la primera vez del día (0,46 s de gesto más 0,18 s de fundido) y apenas llegan los datos las otras veces. «Pulso» tardaba 1,10 s. Los tiempos salen de los temporizadores del código y de las pruebas con Playwright: no se grabaron con las herramientas de rendimiento. Con datos lentos, pasado 1 s aparece «Juntando los diarios de hoy».
+  5. **Reducir movimiento:** sin gesto y sin fundido (probado con la emulación en Chrome y en Firefox).
+  6. **Lo de siempre:**
+     - Chrome y Firefox en 360×640, 390×844 y 412×915, sin errores en la consola.
+     - La marca no depende de la letra: está en contornos SVG.
+     - Contraste del símbolo: el azul profundo sobre el papel da 13,9:1 y el azul, 4,1:1. El rosa va solo en formas.
+     - La caché pasó a `informado-v27`.
+     - Safari no se probó (como acordamos).
+- **Decisión:** pasar a producción para todos (D-073).
+- **Costo real:** dos sesiones de Claude Code (21 y 22/12). Sin Cloudflare ni Groq.
 - **Errores** (qué falló, quién lo cometió y qué control lo habría evitado, D-056):
-- **Registro:** <entradas de `BITACORA.md` y pull requests>
+  - 22/12 · la IA · El recorte en dos tintas no recortaba porque la transformación estaba en un `<g>` dentro del `clipPath`, y faltaba el azul profundo. Control: mirar cada símbolo dibujado en grande antes de armar la lámina.
+  - 22/12 · la IA · La versión para recorte de C se salía de la zona segura. Control: dibujar el círculo de radio 40 % sobre cada ícono para recorte.
+  - 22/12 · la IA · Las capturas de Chrome sin ventana salían antes de que cargara la letra de la web. Control: usar la letra local y esperar a que cargue en cada captura.
+- **Registro:** `BITACORA.md`, 22/12 (dos entradas); pull request de la rama `vuelta-002-logo`.

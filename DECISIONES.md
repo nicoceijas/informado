@@ -21,6 +21,20 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-073 · 22/12/2026 · Lo diseñado en las vueltas 001 y 002 pasa a la app de todos, sin la etapa de prueba
+**Pregunta:** cómo entra a la app lo decidido en las vueltas 001 (D-064 a D-068) y 002 (D-070 a D-072).
+**Opciones:** como opción a prueba solo para Nico, hasta que lo use y lo apruebe (D-057), o directo para todos.
+**Criterio:** Nico quiere evaluar el diseño usándolo como lo va a ver cualquiera, desde la próxima vez que abra la app.
+**Decisión:** «Quiero que todo lo que se trabajó con diseño hasta ahora sea subido a la aplicación pública. Así tiene que verse por ahora y quiero poder, desde la próxima vez que la use, usar este diseño para saber cómo me siento y qué le mejoraría. Nada de prueba solo para mí» (Nico, 22/12). Aprobó también cambiar el manifiesto y los íconos para todos. Es una excepción a D-057 para estas dos vueltas: la regla sigue para lo que venga.
+- **Entra:** el slide del tema E1 con el sello «Hecho nuevo» (D-065), la cifra a sangre cuando el título tiene una cifra con unidad (D-067 y D-068), «Leer más» L2 sin la semana ni «Cómo siguió», con la barra de abajo y «Reportar» en dos pasos (D-064 y D-066), el símbolo en la barra de los slides y en los íconos (D-070), «informado» en minúsculas en la apertura y los paneles (D-071) y la entrada en la que la «i» viaja a la palabra (D-072).
+- **No entra:** las fotos en duotono (D-069), porque el banco de imágenes es otra vuelta. Sin cifra, el slide lleva el pictograma de la sección, chico, como en E1. El estilo A queda como estaba, con «Pulso» («El estilo A no se trabaja», Nico, 21/12).
+- **Criterios que tomó Claude al implementar,** para que Nico los revise usando la app:
+  - **Cuándo sale el sello.** Si el título que se ve se puso hoy. La hora es la del primer título igual, contando hacia atrás en el historial del titulador. Un cambio solo de mayúsculas, tildes o signos no cuenta como título nuevo.
+  - **Qué cuenta como cifra.** La primera del título que tiene unidad: %, $, US$, millones, grados, km/h o mm. Sin unidad no cuenta, así quedan afuera años, fechas, horas y edades. Se muestra tal como la escribió el título: «cayó 1,6 %» se muestra «1,6 %», sin signo. La referencia de abajo son los términos del rótulo automático y, si no hay rótulo, la sección.
+- **Sigue abierto:** D-064 choca con `PRODUCTO.md`, «Vigencia» («en lugar de la vista de la semana, se muestra la evolución de cada tema vigente»). La app ya no muestra la evolución en «Leer más». Cambiar `PRODUCTO.md` lo decide Nico (`PENDIENTES.md`, «Para decidir»).
+**Estado:** vigente.
+**Relacionado:** vueltas 001 y 002, `BITACORA.md` del 22/12. Reemplaza, para estas dos vueltas, la etapa de prueba de D-057.
+
 ### D-072 · 22/12/2026 · La entrada: la «i» viaja a la palabra
 **Pregunta:** cómo es la animación de entrada que reemplaza a «Pulso» (D-048), con el símbolo de D-070.
 **Opciones:** B1, la «i» se arma en el centro y la cabecera ya está en su lugar (0,52 s hasta poder tocar, con datos rápidos), y B6, la «i» se arma en el centro y viaja a ser la primera letra de «informado» mientras se imprime la cabecera (0,64 s). Las dos se comparan con «Pulso», que tarda 1,10 s.
@@ -30,8 +44,8 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 - otra vez en el mismo día, o con «reducir movimiento», sin gesto;
 - si los datos tardan, pasado 1 s aparece «Juntando los diarios de hoy», con el mismo tope de 8 s de hoy;
 - un enlace compartido a un tema no lleva entrada.
-**Estado:** vigente. Entra primero como opción a prueba solo para Nico (D-057).
-**Relacionado:** vuelta 002, lámina B6 del lienzo «Informado · Vuelta 002 · Logo y entrada». Reemplaza a D-048 y D-049 cuando pase a ser para todos.
+**Estado:** vigente. Iba a entrar primero como opción a prueba solo para Nico (D-057). Por D-073 entró para todos el 22/12.
+**Relacionado:** vuelta 002, lámina B6 del lienzo «Informado · Vuelta 002 · Logo y entrada». Reemplaza a D-048 y D-049 en el estilo B. El estilo A sigue con «Pulso».
 
 ### D-071 · 22/12/2026 · La marca en palabra: «informado» en minúsculas, con el símbolo como primera letra
 **Pregunta:** cómo se relaciona la palabra «Informado» (gótica en tinta) con el símbolo en dos tintas (D-070).
@@ -96,7 +110,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ### D-064 · 21/12/2026 · Afuera la semana del tema y «Cómo siguió»
 **Pregunta:** qué queda en «Leer más» del Póster.
-**Decisión:** «El desarrollo de la nota durante la semana, ya sea en su versión de gráfico de barras como en el acumulado que explica cómo fue evolucionando el tema, no sirve para Informado» (Nico, con capturas de «La semana del tema» y «Cómo siguió»). Salen de las maquetas de la vuelta 001. En la app siguen hasta que Nico apruebe el cambio.
+**Decisión:** «El desarrollo de la nota durante la semana, ya sea en su versión de gráfico de barras como en el acumulado que explica cómo fue evolucionando el tema, no sirve para Informado» (Nico, con capturas de «La semana del tema» y «Cómo siguió»). Salen de las maquetas de la vuelta 001. En la app siguieron hasta el 22/12, cuando entraron para todos por D-073.
 **Choca con:** `PRODUCTO.md`, «Vigencia», que dice que en lugar de la vista de la semana se muestra la evolución de cada tema vigente. Cambiar ese documento lo decide Nico.
 **Estado:** vigente.
 **Relacionado:** vuelta 001 (`vueltas/001-diseno.md`).
@@ -191,13 +205,13 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 **Arreglo de la entrada «Pulso» (reporte de Nico con captura).** Mientras subía la persiana asomaba arriba una franja con el pie de la portada (los botones de tiempo) sobre fondo vacío. Causa: la portada tenía su propia entrada (aparecía y subía 18 px con `transform`), y eso dejaba su pantalla con altura 0 durante ese instante. Se sacó esa entrada: la persiana sube sobre la portada ya armada y quieta. Comprobado grabando la carga en un celular simulado lento. Caché de la app: `informado-v23`.
 
-**Estado:** sin revisar · migrada de `ESTADO.md` el 21/12/2026.
+**Estado:** reemplazada por D-072 en el estilo B (22/12); sigue en el estilo A · migrada de `ESTADO.md` el 21/12/2026.
 
 ### D-048 · 6/12/2026
 
 **Póster: animación de entrada «Pulso» (Nico la eligió entre tres propuestas, artefacto «Informado · Animación de entrada: tres propuestas»).** Al cargar la portada con el Póster prendido: pantalla oscura, se dibuja la línea del ícono (0,5 s), aparece «Informado» y el fondo sube como una persiana (0,3 s) mostrando la portada. Sube cuando pasaron al menos 0,8 s y la portada ya está dibujada; si los datos tardan, el logo queda quieto hasta que estén (tope de 8 s). No sale al abrir un enlace compartido a un tema ni en el diseño actual (G3). Archivos: `app/index.html`, `app/poster.css`, `app/poster.js`. Caché de la app: `informado-v22`.
 
-**Estado:** sin revisar · migrada de `ESTADO.md` el 21/12/2026.
+**Estado:** reemplazada por D-072 en el estilo B (22/12); sigue en el estilo A · migrada de `ESTADO.md` el 21/12/2026.
 
 
 ### D-047 · 4/12 (noche)/2026
