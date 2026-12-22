@@ -70,9 +70,8 @@ def visibilidad(actual, notas_semana):
         return out
 
     en_temas = {n["id"]: n["diario"] for t in temas.values() for n in t.get("notas", [])}
-    # Hoy muestra las 12 historias con más notas de hoy (desempate por puesto), igual que la app.
-    hoy = sorted((historias[h] for h in actual.get("hoy", {}).get("historias", []) if h in historias),
-                 key=lambda h: (-h.get("hoy", 0), h.get("puesto", 9999)))[:12]
+    # Hoy muestra las 12 primeras de hoy.historias, que ya viene ordenado por vigencia (D-079), igual que la app.
+    hoy = [historias[h] for h in actual.get("hoy", {}).get("historias", []) if h in historias][:12]
     en_hoy = notas_de([h["id"] for h in hoy])
     en_semana = notas_de(actual.get("semana", {}).get("propuestos", [])[:12])
     por_diario = {}

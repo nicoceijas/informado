@@ -114,6 +114,9 @@
   const diarios = n => `${n} de ${activos()} diarios`;
   const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l[l.length - 1];
   const dia7 = k => dias7()[k];
+  // Los temas se arman con los últimos 3 días (D-079): de los 7 lugares de h.dias, solo cuentan los días de calendario
+  // que toca la ventana, desde D.semana.desde. Devuelve el índice del primero (0 con la ventana de 7 días).
+  const primerDia = () => Math.max(0, dias7().indexOf(D.semana.desde));
   const NOMBRE_DIA = ['el domingo', 'el lunes', 'el martes', 'el miércoles', 'el jueves', 'el viernes', 'el sábado'];
   const nombreDia = iso => NOMBRE_DIA[new Date(iso + 'T12:00:00-03:00').getUTCDay()];
   const DIA_C = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
@@ -129,11 +132,10 @@
   const ahora = () => horaCorta(new Date().toISOString());
   function tema(id) { return H[id] || DE_TEMA[id] || null; }
 
-  // Los temas de hoy, en el mismo orden que la pantalla Hoy del diseño actual.
+  // Los temas de hoy, en el orden de hoy.historias, que ya viene ordenado por vigencia (D-079): la app no reordena.
   function agendaHoy() {
     const vistos = new Set();
-    return (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id))
-      .sort((a, b) => b.hoy - a.hoy || a.puesto - b.puesto).slice(0, 12);
+    return (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id)).slice(0, 12);
   }
   // En los nombres automáticos («Lula, cumbre y Mercosur») cada término va en negrita; los títulos del titulador, tal cual.
   function marcas(txt) {
@@ -150,10 +152,12 @@
     return notasDe(h).filter(n => !vistos.has(n.diario) && vistos.add(n.diario));
   }
   function semanaDe(h, alto) {
-    const v = h.dias, mx = Math.max(...v, 1), pr = v.findIndex(x => x > 0);
+    const i0 = primerDia(), v = h.dias, mx = Math.max(...v, 1), pr = v.findIndex(x => x > 0);
     let pc = 0; v.forEach((x, j) => { if (x >= v[pc]) pc = j; });
-    const frase = pr < 0 ? '' : pr === 6 ? 'Apareció hoy.' : `Viene desde ${nombreDia(dia7(pr))}.` + (pc === 6 ? ' Hoy es su pico.' : ` Su pico fue ${nombreDia(dia7(pc))}.`);
-    return {frase, barras: v.map((x, j) => ({l: letra(dia7(j)), h: x ? Math.max(4, Math.round(x / mx * alto)) : 2, v: x, hoy: j === 6}))};
+    // Si empezó el primer día de la ventana, puede venir de antes: no se dice «Viene desde…» (D-079).
+    const pico = pc === 6 ? 'Hoy es su pico.' : `Su pico fue ${nombreDia(dia7(pc))}.`;
+    const frase = pr < 0 ? '' : pr === 6 ? 'Apareció hoy.' : pr <= i0 ? pico : `Viene desde ${nombreDia(dia7(pr))}. ${pico}`;
+    return {frase, barras: v.slice(i0).map((x, k) => { const j = i0 + k; return {l: letra(dia7(j)), h: x ? Math.max(4, Math.round(x / mx * alto)) : 2, v: x, hoy: j === 6}; })};
   }
   // Lo último del tema: el hecho más nuevo de hoy (o el más nuevo de todos), con su hora y su diario.
   // Se saltean los hechos titulados con una nota de servicio del tiempo (D-077): si ese día no queda otro, va sin «Lo último».
@@ -372,10 +376,12 @@
       </div>
       <a class="afondo" href="#todos" data-acc="ir" data-a="#todos">20 min · A fondo: ${ag > 1 ? `los ${Math.min(12, ag)} temas` : 'los temas'} y cómo los cuenta cada diario</a></div>`;
   }
-  // «Desde el vie 11/12»: el día de la nota más vieja del tema.
+  // «Desde el vie 11/12»: el día de la nota más vieja del tema. Si cae en el primer día de la ventana de los temas,
+  // el tema puede venir de antes, y no se dice (D-079).
   function desdeA(h) {
     const ns = notasDe(h); if (!ns.length) return '';
     const iso = diaAR(ns[ns.length - 1].fecha); if (iso === D.hoy.fecha) return 'Desde hoy';
+    if (iso <= dia7(primerDia())) return '';
     const d = new Date(iso + 'T12:00:00-03:00');
     return `Desde el ${DIA_C[d.getUTCDay()].toLowerCase()} ${fechaCorta(iso)}`;
   }
@@ -386,7 +392,7 @@
     return `<div class="cont tema-a">
       <div class="tm-arriba">
         <div class="sec-a"><span class="sec-l">${formaSec(h.seccion)}${esc(h.seccion_nombre)}</span>
-          <div class="num-fila"><span class="num-xl">${n}</span><span class="eti meta-a"><span>${diarios(h.n_diarios)}</span>${h.tapas ? `<span>En tapa de ${h.tapas}</span>` : ''}<span>${esc(desdeA(h))}</span></span></div>
+          <div class="num-fila"><span class="num-xl">${n}</span><span class="eti meta-a"><span>${diarios(h.n_diarios)}</span>${h.tapas ? `<span>En tapa de ${h.tapas}</span>` : ''}${desdeA(h) ? `<span>${esc(desdeA(h))}</span>` : ''}</span></div>
           <div class="filete6" aria-hidden="true"></div></div>
         <h1 class="tt-a" style="font-size:min(${px}px, ${(px / 3.9).toFixed(1)}vw)">${marcasDe(h)}</h1>
         ${b ? `<div class="baj"><p>${esc(b.txt)}</p><span class="eti fg2 fuente">Bajada de ${esc(b.diario)}${esc(deTit)}</span></div>` : ''}
@@ -450,7 +456,7 @@
   }
   function pintarGuardadas() {
     const g = guardadas(), temas = Object.values(g.temas).sort((a, b) => b.guardado.localeCompare(a.guardado)), notas = Object.values(g.notas);
-    const fila = t => { const h = tema(t.id); return h ? filaTema(h, '') : `<li><button class="p-fila sin-n" data-acc="ir" data-a="#tema/${esc(t.id)}"><span class="c"><span class="eti">${esc(t.seccion_nombre || '')}</span><span class="r">${esc(t.titulo)}</span><span class="p-d">Ya no está en la semana actual</span></span></button></li>`; };
+    const fila = t => { const h = tema(t.id); return h ? filaTema(h, '') : `<li><button class="p-fila sin-n" data-acc="ir" data-a="#tema/${esc(t.id)}"><span class="c"><span class="eti">${esc(t.seccion_nombre || '')}</span><span class="r">${esc(t.titulo)}</span><span class="p-d">Ya no está entre los temas actuales</span></span></button></li>`; };
     pantallaPanel(true, `<section class="p-sec">${tituloPanel('Guardadas', plural(temas.length, 'tema', 'temas'))}
       ${temas.length ? `<ol class="lista">${temas.map(fila).join('')}</ol>` : '<p class="vacio-p">Todavía no guardaste temas. Tocá «Guardar» en un tema o en «Leer más».</p>'}</section>
       ${notas.length ? `<section class="p-sec"><h2>Notas guardadas</h2><div class="lista">${notas.map(n => `<a class="nota-f" href="${esc(n.url)}" target="_blank" rel="noopener"><span><span class="eti">${esc(nombreDiario(n.diario))}</span><span class="p-t">${esc(n.titulo)}</span></span>${I.sale}</a>`).join('')}</div></section>` : ''}
@@ -460,7 +466,7 @@
     const ws = norm(texto).split(/\s+/).filter(w => w.length > 2);
     if (!ws.length) return '';
     const hits = HS.filter(h => { const t = norm(nombre(h) + ' ' + h.feed.map(d => d.eventos.map(e => e.titulo).join(' ')).join(' ')); return ws.every(w => t.includes(w)); }).slice(0, 12);
-    return hits.length ? `<ol class="lista">${hits.map(h => filaTema(h, '')).join('')}</ol>` : '<p class="vacio-p">Ningún tema de la semana tiene esas palabras.</p>';
+    return hits.length ? `<ol class="lista">${hits.map(h => filaTema(h, '')).join('')}</ol>` : '<p class="vacio-p">Ninguno de los temas actuales tiene esas palabras.</p>';
   }
   function resultadosNotas() {
     if (st.buscandoNotas) return '<p class="vacio-p">Buscando…</p>';
@@ -549,9 +555,11 @@
     const g = guardado(h.id), notas = porDiario(h);
     const orden = notas.slice().sort((a, b) => (a.home_mejor_pos ?? 1e9) - (b.home_mejor_pos ?? 1e9));
     const faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !notas.some(n => n.diario === k));
-    const mx = Math.max(...h.dias, 1), total = h.dias.reduce((a, b) => a + b, 0);
-    const barras = h.dias.map((v, j) => `<div class="c"><span class="eti${j === 6 ? ' rojo' : ''}">${v}</span><span class="barra-a${j === 6 ? ' hoy' : ''}" style="height:${v ? Math.max(4, Math.round(v / mx * 64)) : 2}px"></span></div>`).join('');
-    const dias = h.dias.map((_, j) => { const iso = dia7(j), d = new Date(iso + 'T12:00:00-03:00');
+    // Solo los días de calendario que toca la ventana de los temas (D-079).
+    const i0 = primerDia(), ventana = h.dias.slice(i0), mx = Math.max(...ventana, 1), total = ventana.reduce((a, b) => a + b, 0);
+    const cols = `grid-template-columns:repeat(${ventana.length},minmax(0,1fr))`;
+    const barras = ventana.map((v, k) => { const j = i0 + k; return `<div class="c"><span class="eti${j === 6 ? ' rojo' : ''}">${v}</span><span class="barra-a${j === 6 ? ' hoy' : ''}" style="height:${v ? Math.max(4, Math.round(v / mx * 64)) : 2}px"></span></div>`; }).join('');
+    const dias = ventana.map((_, k) => { const j = i0 + k, iso = dia7(j), d = new Date(iso + 'T12:00:00-03:00');
       return `<span class="${j === 6 ? 'rojo' : ''}">${j === 6 ? 'Hoy' : DIA_C[d.getUTCDay()]}<br>${d.getUTCDate()}</span>`; }).join('');
     const avance = h.feed.map(d => {
       const e = d.eventos[0], ns = [...new Set(d.eventos.flatMap(x => x.notas))].map(i => NOTA[i]).filter(Boolean);
@@ -568,16 +576,16 @@
         ${orden.map(n => `<div class="lee"><a href="${esc(n.url)}" target="_blank" rel="noopener"><span><span class="eti">${esc(nombreDiario(n.diario))}${n.home_mejor_pos ? ` #${n.home_mejor_pos}` : ' · fuera de portada'}</span><span class="p-t">${esc(n.titulo)}</span></span>${I.sale}</a>
           <button class="p-flag" data-acc="reportar-nota" data-id="${esc(n.id)}" aria-label="Reportar un error con esta nota">${I.bandera}</button></div>`).join('')}
         ${faltan.map(k => `<div class="lee no-pub"><span><span class="eti">${esc(nombreDiario(k))}</span><span class="p-t">No lo publicó.</span></span></div>`).join('')}</section>
-      <section class="h-sec"><h3 class="h-a">Cómo fue avanzando</h3><span class="eti">${plural(total, 'nota', 'notas')} en 7 días · ${diarios(h.n_diarios)}</span>
-        <figure class="barras-a" role="img" aria-label="${esc(semanaDe(h, 64).frase)}"><div class="b-fila">${barras}</div><div class="b-dias eti" aria-hidden="true">${dias}</div></figure>
+      <section class="h-sec"><h3 class="h-a">Cómo fue avanzando</h3><span class="eti">${plural(total, 'nota', 'notas')} en ${ventana.length} días · ${diarios(h.n_diarios)}</span>
+        <figure class="barras-a" role="img" aria-label="${esc(semanaDe(h, 64).frase)}"><div class="b-fila" style="${cols}">${barras}</div><div class="b-dias eti" aria-hidden="true" style="${cols}">${dias}</div></figure>
         <div class="hitos">${avance}</div></section>`);
   }
   function hojaGuardada(id) {
     const t = guardadas().temas[id];
-    if (!t) return hojaHTML('Tema', 'Informado', 'Este tema ya no está', '<p class="vacio-p">Este tema ya no está en la semana actual.</p>');
+    if (!t) return hojaHTML('Tema', 'Informado', 'Este tema ya no está', '<p class="vacio-p">Este tema ya no está entre los temas actuales.</p>');
     return hojaHTML('Tema guardado', `${esc(t.seccion_nombre || '')} · guardado`, t.titulo, `
       <div class="h-acc" style="grid-template-columns:1fr"><button class="b-sec" data-acc="quitar-guardado" data-id="${esc(t.id)}" aria-pressed="true">${I.guardar}Quitar de Guardadas</button></div>
-      <section class="h-sec"><h3 class="eti">Ya no está en la semana actual. Estas son las notas que tenía cuando lo guardaste</h3>
+      <section class="h-sec"><h3 class="eti">Ya no está entre los temas actuales. Estas son las notas que tenía cuando lo guardaste</h3>
         ${(t.notas || []).map(n => `<div class="lee"><a href="${esc(n.url)}" target="_blank" rel="noopener"><span><span class="eti">${esc(nombreDiario(n.diario))}</span><span class="p-t">${esc(n.titulo)}</span></span>${I.sale}</a><span></span></div>`).join('')}</section>`);
   }
   function hojaAvisos() {
