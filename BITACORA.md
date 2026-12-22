@@ -27,6 +27,7 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ### 21/12/2026
 
+- **21/12 · Nico → Claude · C (decisiones de Nico)** — **Vuelta 001, diseño del slide del tema.** Se anotaron en `DECISIONES.md` las decisiones D-064 a D-069: afuera la semana del tema y «Cómo siguió»; el slide lleva el título, lo último y el sello «Hecho nuevo»; «Leer más» tiene las acciones en una barra abajo y un camino nuevo para reportar; la cifra va como imagen; el campo de imagen va a sangre; las fotos van en duotono de dos tintas. Se sumaron a `PENDIENTES.md` las vueltas del banco de imágenes (punto 4) y del logo y la animación de entrada (punto 5, con `prompt-logo-entrada.md`). Las maquetas están en el lienzo «Informado · Vuelta 001 · El slide del tema». No toca la app. **Dónde:** `informado`, rama `vuelta-001-diseno`. **Respaldo:** respuestas de Nico del 21/12. **Deshacer:** revertir el pull request.
 - **21/12 · Nico → Claude · C (Nico aprobó la ficha)** — **Se abre la vuelta 001 · Diseño: el slide de cada tema** (D-063, `vueltas/001-diseno.md`). Ya se contaron los casos de H y del antetítulo en los 36 slides de tema del 15, el 20 y el 21/12 (`vueltas/001-diseno-casos.md`). No toca la app. **Dónde:** `informado`, `vueltas/` y `ESTADO.md`. **Respaldo:** visto bueno de Nico del 21/12. **Deshacer:** revertir el commit.
 - **21/12 · Nico → Claude · C (decisiones de Nico del 21/12, D-050 a D-062)** — **Documentos del método de trabajo.**
   - `ESTADO.md` queda en una página. El de antes, de 101 KB, pasa sin cambios a `ESTADO-LEGACY.md`.
