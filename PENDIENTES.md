@@ -7,7 +7,7 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
 
 ## En curso
 
-1. **Vuelta de diseño** (D-063): Nico sigue probando diseños; el Póster es el diseño por defecto desde el 21/12, con los estilos A y B. Entran:
+1. **Vuelta de diseño** (D-063): desde el 22/12, la app de todos tiene lo decidido en las vueltas 001 y 002 (D-073). Falta la prueba del vistazo de la vuelta 001, con Nico usando la app. El Póster es el diseño por defecto desde el 21/12, con los estilos A y B. Quedan por trabajar:
    - **H:** la nota que se muestra debajo del nombre del tema.
    - **O:** temas armados con epígrafes de fotos.
    - El antetítulo con el hecho central, fijo arriba del título.
@@ -24,34 +24,37 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
    - **Cuántas:** unas 30 a 40, con 2 o 3 por tipo de hecho que se repite (paro o marcha, clima, dólar y precios, Congreso, Casa Rosada, tribunales, policía, salud, escuelas, fútbol, aeropuertos, trenes y colectivos).
    - **El pie:** «Imagen ilustrativa · autor», dentro de la foto.
    - **Qué imagen le toca a cada tema:** es un criterio de contenido y lo decide Nico. Si ninguna encaja, va la cifra (D-067) o el pictograma.
-5. **Vuelta: logo y animación de entrada** (pedido de Nico del 21/12). Se trabaja en otra sesión con `prompt-logo-entrada.md`.
-6. **Cuenta de Cloudflare para pruebas** (D-055). La crea Nico. Después, Claude carga la clave de pruebas solo en los workflows de experimentos y suma el reuso de las respuestas grabadas del juez.
-7. **Memoria del juez a largo plazo:** hoy está en `estado/` de la rama `publicado` y pasa a Cloudflare con el archivo de notas. Se hace cuando terminen las pruebas en curso.
-8. **Borrar los respaldos de servicios** (aprobado el 4/12; Nico confirmó el 21/12): `tiempo.yml`, los pasos de indicadores, alertas y tiempo de `recolectar.yml`, y la lectura de la rama `tiempo` en la app. Hoy esos respaldos están prendidos y corren.
-9. **Alertas de cupo que incluyan a Groq**, además de Cloudflare.
-10. **Errores de gramática del titulador** («reelecto» en lugar de «reeligió»): sumarlos a la evaluación del titulador.
-11. **Pasar el clasificador a `informado-procesamiento`** cuando la sombra lleve al menos un día idéntica, con su configuración en `config/clasificador.yaml`. Después, el recolector deja de clasificar.
-12. **Revisión general de estructura** de los cinco repositorios: modularidad, cohesión y acoplamiento (pedido de Nico, 21/12). Va después del punto 9.
-13. **Nico usa la app un tiempo** (D-063) para evaluar si cumple con `PRODUCTO.md`. Después viene la **medición con usuarios** (hito IOC): el servicio de *feedback* y las preguntas «¿te sentiste al día?» y «¿algo de esto te afecta?».
+5. **Cuenta de Cloudflare para pruebas** (D-055). La crea Nico. Después, Claude carga la clave de pruebas solo en los workflows de experimentos y suma el reuso de las respuestas grabadas del juez.
+6. **Memoria del juez a largo plazo:** hoy está en `estado/` de la rama `publicado` y pasa a Cloudflare con el archivo de notas. Se hace cuando terminen las pruebas en curso.
+7. **Borrar los respaldos de servicios** (aprobado el 4/12; Nico confirmó el 21/12): `tiempo.yml`, los pasos de indicadores, alertas y tiempo de `recolectar.yml`, y la lectura de la rama `tiempo` en la app. Hoy esos respaldos están prendidos y corren.
+8. **Alertas de cupo que incluyan a Groq**, además de Cloudflare.
+9. **Errores de gramática del titulador** («reelecto» en lugar de «reeligió»): sumarlos a la evaluación del titulador.
+10. **Pasar el clasificador a `informado-procesamiento`** cuando la sombra lleve al menos un día idéntica, con su configuración en `config/clasificador.yaml`. Después, el recolector deja de clasificar.
+11. **Revisión general de estructura** de los cinco repositorios: modularidad, cohesión y acoplamiento (pedido de Nico, 21/12). Va después del punto 8.
+12. **Nico usa la app un tiempo** (D-063) para evaluar si cumple con `PRODUCTO.md`. Después viene la **medición con usuarios** (hito IOC): el servicio de *feedback* y las preguntas «¿te sentiste al día?» y «¿algo de esto te afecta?».
 
 ## Para decidir (Nico)
 
-14. **Avisos de «Antes de salir»** (2/12): tres cambios de criterio separados.
+13. **Avisos de «Antes de salir»** (2/12): tres cambios de criterio separados.
     - (1) Que la tarea de errores pueda arreglar sola las listas de avisos (`OTRA_CORTE`, `NO_AFECTA`, `AFECTA_TRANSITO`).
     - (2) Que «Aerolíneas» deje de contar como vuelos cuando la nota habla de la empresa.
     - (3) Que `informado/fechas.py` entienda «hasta fin de mes» y «durante todo diciembre».
 
     El detalle está en `ESTADO-LEGACY.md`, «Propuestas pendientes».
-15. **Temas sin hecho:** cerca del 20 % de las notas no cuentan un hecho (explicadores, preguntas, servicio, listas, opinión, epígrafes). Las opciones son mostrarlas aparte, sacarlas de los temas o dejarlas como están. Se decide después de la vuelta de diseño.
-16. **La mínima del SMN** en la caja «El tiempo» se veía baja el 3 y el 4/12. Se cierra si Nico no vio temperaturas raras.
+14. **Temas sin hecho:** cerca del 20 % de las notas no cuentan un hecho (explicadores, preguntas, servicio, listas, opinión, epígrafes). Las opciones son mostrarlas aparte, sacarlas de los temas o dejarlas como están. Se decide después de la vuelta de diseño.
+15. **La mínima del SMN** en la caja «El tiempo» se veía baja el 3 y el 4/12. Se cierra si Nico no vio temperaturas raras.
+16. **«Leer más» sin la evolución del tema y `PRODUCTO.md`** (D-064 y D-073): «Vigencia» dice que, en lugar de la vista de la semana, se muestra la evolución de cada tema vigente. Desde el 22/12, «Leer más» ya no la muestra. Hay que decidir si se cambia `PRODUCTO.md` o si la evolución vuelve de otra forma.
+17. **Dos criterios que tomó Claude al implementar la vuelta 001** (D-073), para revisar usando la app:
+    - El sello «Hecho nuevo» sale si el título que se ve se puso hoy. El 21/12 lo habrían llevado los 12 temas de la agenda, porque el titulador los cambió a todos ese día.
+    - La cifra a sangre sale con la primera cifra del título que tiene unidad: %, $, millones, grados, km/h o mm.
 
 ## Con fecha
 
-17. **Renovar la clave `INFORMADO_AVISOS` antes del 9/3/2027.** Avisar desde el 23/2. Cómo se hace: GitHub, Settings › Developer settings › Personal access tokens › la clave › «Regenerate token», y cargar el valor nuevo como secreto en `informado`, `informado-procesamiento`, `informado-titulos` e `informado-recolector`. Si vence, la cadena no se corta: cada salto espera hasta 30 minutos más.
-18. **Calendario del INDEC del segundo semestre de 2027:** cargarlo cuando el INDEC publique `calendario_2sem2027.pdf`. Es mantenimiento de nivel A.
+18. **Renovar la clave `INFORMADO_AVISOS` antes del 9/3/2027.** Avisar desde el 23/2. Cómo se hace: GitHub, Settings › Developer settings › Personal access tokens › la clave › «Regenerate token», y cargar el valor nuevo como secreto en `informado`, `informado-procesamiento`, `informado-titulos` e `informado-recolector`. Si vence, la cadena no se corta: cada salto espera hasta 30 minutos más.
+19. **Calendario del INDEC del segundo semestre de 2027:** cargarlo cuando el INDEC publique `calendario_2sem2027.pdf`. Es mantenimiento de nivel A.
 
 ## Más adelante
 
-19. **Crónica:** leer la home directamente (versión 1.1).
-20. **«Lecturas del fin de semana» y fichas de periodistas:** pasan a `NUEVAS-FUNCIONES.md`, que hoy vive en el Proyecto de claude.ai.
-21. **Limpiar las ramas viejas** de `informado` (`docs-*`, `bitacora-*` y otras ya mergeadas).
+20. **Crónica:** leer la home directamente (versión 1.1).
+21. **«Lecturas del fin de semana» y fichas de periodistas:** pasan a `NUEVAS-FUNCIONES.md`, que hoy vive en el Proyecto de claude.ai.
+22. **Limpiar las ramas viejas** de `informado` (`docs-*`, `bitacora-*` y otras ya mergeadas).

@@ -25,6 +25,30 @@ Registro de cada corrección o modificación hecha en Informado, con fecha y una
 
 ## Entradas
 
+### 22/12/2026
+
+- **22/12 · Nico → Claude · C (pedido de Nico, D-073)** — **El diseño de las vueltas 001 y 002 pasa a la app de todos.** Nico lo pidió así: «Nada de prueba solo para mí».
+  - **El slide del tema** (D-065, maqueta E1) lleva la sección y el sello «Hecho nuevo · HH:MM» si el título se puso hoy, el título, «Lo último» sin bajada y, abajo, «Tema N de M · diarios · tapas», con «Leer más» y los íconos de Guardar y Compartir.
+  - **La cifra a sangre** (D-067 y D-068, maqueta I4): si el título tiene una cifra con unidad, va en grande en un campo de borde a borde, con la barra de progreso encima.
+  - **«Leer más» L2** (D-064 y D-066) ya no tiene la semana ni «Cómo siguió». La lista lleva solo títulos, sin banderitas, y abajo hay una barra fija con Guardar, Compartir y Reportar.
+  - **Reportar** abre «¿Qué está mal?» (el título, el tema o una nota). Si es una nota, abre «¿Qué nota?», y de ahí sigue la hoja de reporte de siempre.
+  - **La marca** (D-070 y D-071): el símbolo en la barra de los slides, «informado» en minúsculas en contornos SVG en la apertura (64 px, la «i» en dos tintas), en los paneles y en la pantalla de carga (24 px, una tinta).
+  - **La entrada** (D-072) reemplaza a «Pulso» en el estilo B. La primera vez del día, la «i» viaja a la palabra (0,46 s más un fundido de 0,18 s). Las otras veces del día y con «reducir movimiento», la cabecera queda quieta. Con datos lentos, pasado 1 s aparece «Juntando los diarios de hoy». El estilo A sigue con «Pulso».
+  - **Íconos nuevos:** 192 y 512 (`any`), 192 y 512 para el recorte (`maskable`), 180 para iPhone y favicon de 16 y 32. El manifiesto pasa a `#F4EFE4`, y la caché, a `informado-v27`.
+  - **Los generadores** de la marca quedan como respaldo en `vueltas/002-logo/`.
+
+  **Controles:**
+  - Chrome y Firefox (Playwright) en 360×640, 390×844 y 412×915, sin errores en la consola.
+  - La palabra del telón y la de la apertura quedan en el mismo lugar al píxel en los 6 casos.
+  - La cifra se probó con 5 títulos de ejemplo: «76 años» no cuenta como cifra.
+  - Se recorrió el camino de reportar hasta la hoja de app.js.
+  - Se probaron la segunda vez del día, «reducir movimiento», los datos lentos y el estilo A.
+  - El contraste mínimo de texto es 6,2:1 (gris sobre papel).
+  - Las 24 pruebas de `tests/` pasan.
+
+  **Dónde:** `informado`, rama `vuelta-002-logo` (`app/index.html`, `app/poster.js`, `app/poster.css`, `app/manifest.webmanifest`, `app/sw.js`, los PNG de `app/` y `vueltas/002-logo/`). **Respaldo:** D-073 y D-064 a D-072. **Deshacer:** revertir el merge en `main`. «Publicar» vuelve a desplegar Pages con la versión anterior, y la caché `informado-v27` se reemplaza al subirla.
+- **22/12 · Nico → Claude · C (decisiones de Nico)** — **Vuelta 002: el símbolo, la palabra y la entrada** (D-070, D-071 y D-072). Están en el lienzo «Informado · Vuelta 002 · Logo y entrada» y en `vueltas/002-logo-entrada.md`. **Dónde:** `informado`, rama `vuelta-002-logo`. **Respaldo:** respuestas de Nico del 21 y 22/12. **Deshacer:** revertir los commits.
+
 ### 21/12/2026
 
 - **21/12 · Nico → Claude · C (decisiones de Nico)** — **Vuelta 001, diseño del slide del tema.** Se anotaron en `DECISIONES.md` las decisiones D-064 a D-069: afuera la semana del tema y «Cómo siguió»; el slide lleva el título, lo último y el sello «Hecho nuevo»; «Leer más» tiene las acciones en una barra abajo y un camino nuevo para reportar; la cifra va como imagen; el campo de imagen va a sangre; las fotos van en duotono de dos tintas. Se sumaron a `PENDIENTES.md` las vueltas del banco de imágenes (punto 4) y del logo y la animación de entrada (punto 5, con `prompt-logo-entrada.md`). Las maquetas están en el lienzo «Informado · Vuelta 001 · El slide del tema». No toca la app. **Dónde:** `informado`, rama `vuelta-001-diseno`. **Respaldo:** respuestas de Nico del 21/12. **Deshacer:** revertir el pull request.

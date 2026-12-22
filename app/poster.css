@@ -28,7 +28,14 @@ html.poster #poster{display:block;position:fixed;inset:0;z-index:30;background:v
 #poster .chico{font-size:14px}
 #poster .marca-g{font-family:var(--gotica);font-weight:400}
 #poster .marca-c{font-family:var(--gotica);font-size:24px;line-height:1}
-#poster .cargando-p{position:absolute;inset:0;display:grid;place-items:center;font-size:48px;color:var(--tinta)}
+#poster .cargando-p{position:absolute;inset:0;display:grid;place-items:center;font-size:48px;color:var(--tinta);--m:48px}
+/* la marca (vuelta 002, D-070 y D-071): «informado» en contornos; --m es el cuerpo de la letra. La «i» y el resto van en
+ * dos capas para que la entrada pueda imprimirlos por separado. */
+#poster .palabra,#entrada .palabra{position:relative;display:block;flex:none;width:calc(var(--m) * 3.925);height:calc(var(--m) * .97)}
+#poster .palabra svg,#entrada .palabra svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;stroke:none}
+#poster .marca-p{--m:24px;display:flex;align-items:center}
+#poster .simbolo{display:flex;width:24px;height:24px}
+#poster .simbolo svg{width:24px;height:24px;stroke:none}
 #poster .doble{height:6px;border-top:3px solid var(--tinta);border-bottom:1px solid var(--tinta)}
 
 /* botones */
@@ -64,7 +71,7 @@ html.poster #poster{display:block;position:fixed;inset:0;z-index:30;background:v
 #poster .ap-arriba{gap:min(32px,3.6dvh)}
 #poster .cabecera{display:flex;flex-direction:column;gap:8px}
 #poster .linea-f{display:flex;justify-content:space-between;gap:12px;padding-bottom:8px;border-bottom:1px solid var(--tinta)}
-#poster .cabecera .marca-g{font-size:64px;font-size:min(64px,17vw,8.4dvh);line-height:1.1;text-align:center}
+#poster .cabecera .marca-m{--m:min(64px,17vw,8.4dvh);height:calc(var(--m) * 1.1);display:flex;align-items:center;justify-content:center}
 #poster .bajada-app{font-family:var(--serif);font-size:16px;line-height:1.4;text-align:center;color:var(--gris)}
 #poster .ap-antes{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta);text-align:left;width:100%}
 #poster .av-t{font-family:var(--serif);font-size:18px;line-height:1.3;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -109,9 +116,6 @@ html.poster #poster{display:block;position:fixed;inset:0;z-index:30;background:v
 
 /* tema (B3) */
 #poster .tm-arriba{gap:16px}
-#poster .heroe{position:relative;height:128px;height:min(128px,15dvh);border-bottom:1px solid var(--tinta);flex:none}
-#poster .heroe .grande{position:absolute;right:0;bottom:0;width:150px;width:min(150px,17.6dvh);height:auto}
-#poster .heroe-t{position:absolute;left:0;bottom:16px;bottom:min(16px,1.9dvh);display:flex;flex-direction:column;gap:8px;max-width:70%}
 #poster .tt-t{font-family:var(--serif);line-height:1.15;font-weight:400;overflow-wrap:anywhere}
 #poster .tt-t strong{font-weight:600}
 #poster .baj{display:flex;flex-direction:column;gap:8px}
@@ -120,6 +124,35 @@ html.poster #poster{display:block;position:fixed;inset:0;z-index:30;background:v
 #poster .ult{display:flex;flex-direction:column;gap:4px;padding-top:12px;border-top:1px solid var(--tinta)}
 #poster .ult p{font-family:var(--serif);font-size:16px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 #poster .tm-acc{display:flex;flex-direction:column;gap:12px;flex:none}
+/* tema (vuelta 001, D-065, maqueta E1): sección y sello, título, lo último; abajo el número del tema y las acciones */
+#poster .tema .tm-arriba{gap:24px;gap:min(24px,2.8dvh);margin-top:24px;margin-top:min(24px,2.8dvh)}
+#poster .tm-sec{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex:none}
+#poster .tm-etis{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+#poster .sello{background:var(--carm);color:var(--papel);padding:4px 8px}
+#poster .tema .tt-t{font-weight:600;line-height:1.1;letter-spacing:-.01em}
+#poster .tema .ult{gap:8px;padding-top:0;border-top:0}
+#poster .tema .ult p{font-size:18px;line-height:1.45;-webkit-line-clamp:4}
+#poster .tema .tm-acc{gap:16px}
+#poster .tm-meta{font-size:14px;line-height:1.4;color:var(--gris)}
+#poster .tm-bot{display:flex;gap:12px}
+#poster .tm-bot .b-prim{width:auto;flex-grow:1}
+#poster .ib{width:52px;height:52px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid var(--tinta)}
+#poster .ib svg{width:20px;height:20px}
+#poster .ib[aria-pressed=true]{background:var(--tinta);color:var(--papel)}
+#poster .ib[aria-pressed=true] svg{fill:currentColor}
+/* la cifra a sangre (D-067 y D-068, maqueta I4): el campo va de borde a borde y desde arriba, con la barra encima */
+#poster .con-campo{--campo:min(320px,38dvh)}
+#poster .campo{position:absolute;left:0;right:0;top:0;height:calc(var(--campo) + env(safe-area-inset-top,0px));overflow:hidden;background:#EFE6D6;z-index:0}
+#poster .campo-f{position:absolute;left:0;top:0;width:100%;height:100%;stroke:none;pointer-events:none}
+#poster .con-campo .segs{z-index:1}
+#poster .cf{position:absolute;left:24px;right:24px;bottom:20px;display:flex;flex-direction:column;gap:8px}
+#poster .cf-n{font-family:var(--serif);font-weight:600;line-height:.9;letter-spacing:-.03em;font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+#poster .cf-u{font-size:.5em;letter-spacing:0}
+#poster .tema.con-cifra{padding-top:calc(var(--campo) - 46px)}
+#poster .tema.con-cifra .tm-arriba{margin-top:0;gap:20px;gap:min(20px,2.4dvh)}
+#poster .tema.con-cifra .tm-sec{align-items:center}
+#poster .tema.con-cifra .tm-etis{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}
+#poster .tema.con-cifra .tt-t{margin-top:-8px}
 
 /* cierre (B4) */
 #poster .fin{padding-top:24px;padding-top:min(24px,2.8dvh)}
@@ -142,7 +175,7 @@ html.poster #poster{display:block;position:fixed;inset:0;z-index:30;background:v
 @media (max-height:700px){
   #poster .cl-3,#poster .fuente{display:none}
   #poster .its .it:not(.lejos):nth-child(n+2){display:none}
-  #poster .ult p{-webkit-line-clamp:2}
+  #poster .ult p,#poster .tema .ult p{-webkit-line-clamp:2}
   #poster .av-t{-webkit-line-clamp:2}
   #poster .op .op-d{font-size:12px}
   #poster .tm-arriba,#poster .td-arriba{gap:12px}
@@ -221,6 +254,32 @@ html.poster #poster{display:block;position:fixed;inset:0;z-index:30;background:v
 #poster .sigue .eti{padding-top:2px}
 #poster .sigue>span:last-child{display:flex;flex-direction:column;gap:4px}
 #poster .sigue small{font-size:14px;color:var(--gris)}
+/* «Leer más» L2 (D-066): la lista solo con títulos y una barra fija abajo */
+#poster .hoja-p.con-pie .h-scroll{padding-bottom:24px}
+#poster .lee2{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-top:1px solid var(--linea)}
+#poster .lee2 .p-t{font-family:var(--serif);font-size:18px;line-height:1.35}
+#poster .lee2 .sale{display:inline-block;vertical-align:-3px;color:var(--gris)}
+#poster .lee2 .sale svg{width:18px;height:18px}
+#poster .lee2+.faltan,#poster .lee2~.faltan{border-top:1px solid var(--linea);padding-top:16px}
+#poster .h-barra{flex:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px 24px calc(16px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--tinta);background:var(--papel)}
+#poster .h-barra button{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:14px;font-weight:600;text-align:center}
+#poster .h-barra svg{width:20px;height:20px}
+#poster .h-barra button[aria-pressed=true] svg{fill:currentColor}
+#poster .h-pie{flex:none;padding:12px 24px calc(24px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--tinta);background:var(--papel)}
+/* reportar (D-066, maquetas E3 y E4) */
+#poster .hoja-p.corta{height:auto;max-height:calc(100% - 56px - env(safe-area-inset-top,0px))}
+#poster .rep-ops{display:flex;flex-direction:column;border-bottom:1px solid var(--tinta)}
+#poster .rep-op{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:12px 0;border-top:1px solid var(--tinta);text-align:left}
+#poster .rep-ops .rep-op:first-child{border-top:0}
+#poster .rep-op>span{display:flex;flex-direction:column;gap:2px}
+#poster .rep-op b{font-size:18px;line-height:1.3;font-weight:600}
+#poster .rep-op small{font-size:14px;line-height:1.4;color:var(--gris)}
+#poster .rep-notas{display:flex;flex-direction:column}
+#poster .rep-n{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--linea);cursor:pointer}
+#poster .rep-notas .rep-n:first-child{border-top:0}
+#poster .rep-n input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--tinta)}
+#poster .rep-n>span{display:flex;flex-direction:column;gap:4px;min-width:0}
+#poster .rep-n .p-t{font-family:var(--serif);font-size:16px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #poster .faltan{font-size:14px;color:var(--gris);padding-top:12px;border-top:1px solid var(--tinta)}
 #poster .aviso-p{display:flex;flex-direction:column;gap:6px;padding:12px 0;border-top:1px solid var(--tinta)}
 #poster .aviso-p .p-tipo{display:flex;align-items:center;gap:8px}
@@ -243,17 +302,48 @@ html.poster .hoja .btn.prim{background:#1C1813;border-color:#1C1813;color:#F4EFE
 html.poster .hoja textarea,html.poster .hoja input[type=text]{font-family:'Public Sans',system-ui,sans-serif}
 html.poster .toast{font-family:'Public Sans',system-ui,sans-serif;background:#1C1813;color:#F4EFE4;bottom:calc(24px + env(safe-area-inset-bottom,0px))}
 
-/* Animación de entrada «Pulso» (pedido de Nico del 6/12), con el estilo B desde el 18/12: sobre papel se dibuja la
- * línea del ícono en tinta, aparece «Informado» en gótica y el papel sube como una persiana cuando la portada
- * ya está lista (poster.js, levantarEntrada). La portada queda quieta debajo (7/12). */
+/* Entrada (vuelta 002, D-072; index.html y poster.js › levantarEntrada). Sobre papel, la cabecera de la apertura tal cual
+ * (la misma fecha, la palabra, el filete y la bajada, en el mismo lugar), así al irse el telón no salta nada.
+ * Primera vez del día (html.gesto): las dos tintas de la «i» se encuentran en el centro (0–0,18 s), la «i» viaja a su
+ * lugar en la palabra (0,16–0,42 s) mientras se imprime «nformado», se abre el filete y aparece la bajada (0,30–0,46 s).
+ * Las otras veces del día y con «reducir movimiento», la cabecera quieta. El viaje lo calcula index.html (--dx, --dy,
+ * --sx, --sy, --ox, --oy) para cada pantalla. Si los datos tardan más de 1 s: «Juntando los diarios de hoy». */
 #entrada{display:none}
-html.entrada #entrada{display:flex;position:fixed;inset:0;z-index:40;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#F4EFE4;border-bottom:1px solid #1C1813;transition:transform .3s cubic-bezier(.7,0,.3,1)}
-#entrada svg{width:168px;height:168px}
-#entrada path{fill:none;stroke:#1C1813;stroke-width:40;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:entrada-linea .5s ease-out forwards}
-#entrada span{font:400 56px/1 'UnifrakturMaguntia','Old English Text MT',Georgia,serif;color:#1C1813;opacity:0;transform:translateY(12px);animation:entrada-marca .25s ease-out .35s forwards}
-html.entrada.sale #entrada{transform:translateY(-100%)}
-@keyframes entrada-linea{to{stroke-dashoffset:0}}
-@keyframes entrada-marca{to{opacity:1;transform:none}}
+#entrada *{box-sizing:border-box}
+html.entrada #entrada{display:block;position:fixed;inset:0;z-index:40;background:#F4EFE4;color:#1C1813;font:400 16px/1.5 'Public Sans',system-ui,sans-serif}
+html.entrada.sale #entrada{opacity:0;transition:opacity .18s linear}
+#entrada .e-pulso{display:none}
+#entrada .e-pant{position:absolute;inset:0;max-width:480px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top,0px)) 24px 0}
+#entrada .e-cab{display:flex;flex-direction:column;gap:8px}
+#entrada .e-linea{display:flex;justify-content:space-between;gap:12px;height:25.8px;padding-bottom:8px;border-bottom:1px solid #1C1813;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+#entrada .e-marca{--m:min(64px,17vw,8.4dvh);height:calc(var(--m) * 1.1);display:flex;align-items:center;justify-content:center}
+#entrada .e-doble{height:6px;border-top:3px solid #1C1813;border-bottom:1px solid #1C1813}
+#entrada .e-bajada{margin:0;font:400 16px/1.4 'Newsreader',Georgia,'Times New Roman',serif;text-align:center;color:#5F574B}
+#entrada .e-viaja{display:none;position:absolute;left:50%;top:50%;width:136px;height:136px;margin:-68px 0 0 -68px}
+#entrada .e-viaja svg{display:block;width:100%;height:100%;overflow:visible}
+#entrada .e-espera{position:absolute;left:0;right:0;top:50%;margin:-10px 0 0;text-align:center;font-size:14px;line-height:1.4;color:#5F574B;opacity:0;transition:opacity .2s linear}
+html.espera #entrada .e-espera{opacity:1}
+#entrada .b-az,#entrada .b-ro,#entrada .b-pis{transform-box:fill-box;transform-origin:center}
+html.gesto #entrada .e-viaja{display:block;transform-origin:var(--ox) var(--oy);animation:e-viaja .44s cubic-bezier(.4,0,.2,1) both}
+html.gesto #entrada .b-az{animation:e-az .18s cubic-bezier(.2,0,0,1) both}
+html.gesto #entrada .b-ro{animation:e-ro .18s cubic-bezier(.2,0,0,1) both}
+html.gesto #entrada .b-pis{animation:e-aparece .1s linear .08s both}
+html.gesto #entrada .i-chica{animation:e-aparece .02s linear .42s both}
+html.gesto #entrada .resto{animation:e-imprime .16s linear .3s both}
+html.gesto #entrada .e-doble{animation:e-filete .14s cubic-bezier(.2,0,0,1) .32s both}
+html.gesto #entrada .e-bajada{animation:e-aparece .14s linear .34s both}
+@keyframes e-viaja{0%,36%{transform:none;opacity:1}95%{transform:translate(var(--dx),var(--dy)) scale(var(--sx),var(--sy));opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(var(--sx),var(--sy));opacity:0}}
+@keyframes e-az{from{transform:translate(-12px,8px);opacity:0}}
+@keyframes e-ro{from{transform:translate(12px,-8px);opacity:0}}
+@keyframes e-aparece{from{opacity:0}}
+@keyframes e-imprime{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes e-filete{from{transform:scaleX(0)}}
+@media (max-height:760px){#entrada .e-bajada{display:none}}
+@media (prefers-reduced-motion:reduce){
+  html.entrada.sale #entrada{transition:none}
+  html.gesto #entrada *{animation:none!important}
+  html.gesto #entrada .e-viaja{display:none}
+}
 
 /* ======================================================================================================
  * Estilo A «Diario» (19/12, pedido de Nico; artefacto «Informado · Estilo: dos versiones» › A · Sistema).
@@ -398,7 +488,14 @@ html.poster.est-a .toast{background:#141414;color:#F2F0EB}
 @media (max-height:660px){
   .est-a #poster .op-a .op-d{display:none}
 }
-/* entrada «Pulso» en el estilo A: misma línea, «INFORMADO» en Archivo condensada */
-html.est-a #entrada{background:#F2F0EB;border-bottom-color:#141414}
-html.est-a #entrada path{stroke:#141414}
-html.est-a #entrada span{font:800 64px/1 'Archivo',system-ui,sans-serif;font-stretch:62%;text-transform:uppercase;color:#141414}
+/* entrada «Pulso» en el estilo A (6/12): la línea se dibuja, aparece «INFORMADO» en Archivo condensada y el papel sube
+ * como una persiana cuando la portada está lista */
+html.est-a.entrada #entrada{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#F2F0EB;border-bottom:1px solid #141414;transition:transform .3s cubic-bezier(.7,0,.3,1)}
+html.est-a.entrada.sale #entrada{transform:translateY(-100%);opacity:1}
+html.est-a #entrada .e-b{display:none}
+html.est-a #entrada .e-pulso{display:flex;flex-direction:column;align-items:center;gap:18px}
+#entrada .e-pulso svg{width:168px;height:168px}
+#entrada .e-pulso path{fill:none;stroke:#141414;stroke-width:40;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:entrada-linea .5s ease-out forwards}
+#entrada .e-pulso span{font:800 64px/1 'Archivo',system-ui,sans-serif;font-stretch:62%;text-transform:uppercase;color:#141414;opacity:0;transform:translateY(12px);animation:entrada-marca .25s ease-out .35s forwards}
+@keyframes entrada-linea{to{stroke-dashoffset:0}}
+@keyframes entrada-marca{to{opacity:1;transform:none}}

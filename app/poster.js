@@ -13,6 +13,11 @@
  * Queda guardado en el celular (localStorage «diseno»). No cambia el diseño actual (G3):
  * usa los mismos datos y las mismas acciones de app.js (guardar, compartir, banderita, búsqueda).
  *
+ * Desde el 22/12 (pedido de Nico: «Nada de prueba solo para mí», D-073) tiene lo decidido en las vueltas 001 y 002:
+ * el slide del tema E1, con el sello «Hecho nuevo» y la cifra a sangre (D-065, D-067, D-068); «Leer más» L2, con la barra
+ * de abajo y «Reportar» en dos pasos (D-064, D-066); la marca nueva (el símbolo en la barra, «informado» en minúsculas,
+ * D-070 y D-071) y la entrada en la que la «i» viaja a la palabra (D-072). El estilo A no cambia.
+ *
  * Pantallas (por dirección, así el botón «atrás» del celular funciona):
  *   #hoy        historias: apertura con el tiempo de lectura, Tu día, los temas de hoy y cierre
  *   #todos      «Todos los temas de hoy» (también «20 min · A fondo»): filtro por sección, «Lo que casi nadie contó» y accesos
@@ -66,6 +71,30 @@
   const NUBE = `<svg class="riso nube" width="132" height="96" viewBox="0 0 132 96" aria-hidden="true">${R('<path d="M28 64a18 18 0 0 1 4-35 26 26 0 0 1 49-6 20 20 0 0 1 27 19 15 15 0 0 1-3 22z"/>', 0.45)}<g filter="url(#p-grano)" style="mix-blend-mode:multiply"><path d="M44 74l-6 14M62 74l-6 14M80 74l-6 14M98 74l-6 14" stroke="${C.azul}" stroke-width="6" stroke-linecap="round" opacity="0.5" fill="none"/><path d="M33 61a18 18 0 0 1 4-35 26 26 0 0 1 49-6" fill="none" stroke="${C.azul}" stroke-width="6" opacity="0.4"/></g></svg>`;
   const ESTRELLA = `<svg class="riso estrella" width="128" height="96" viewBox="0 0 128 104" aria-hidden="true">${R('<circle cx="54" cy="52" r="44"/>', 0.5)}${A('<path d="M78 14l9 22 24 2-18 15 6 23-21-13-21 13 6-23-18-15 24-2z"/>', 0.55)}</svg>`;
   const GRANO = `<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="p-grano"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3"/><feComponentTransfer><feFuncA type="discrete" tableValues="0 1 1 1"/></feComponentTransfer><feComposite in="SourceGraphic" operator="in"/></filter></defs></svg>`;
+
+  // La marca (vuelta 002, D-070 y D-071): «informado» en minúsculas, con el símbolo (la «i» gótica en dos tintas) como
+  // primera letra y «nformado» en UnifrakturMaguntia, en contornos (generados con fontTools desde la letra, licencia OFL).
+  // Unidades de 1000 em, línea de base en 0. A 32 px o menos va en una sola tinta (azul profundo).
+  // Los trazos y el símbolo de 24 salen de los generadores de la vuelta 002 (vueltas/002-logo/).
+  const PROF = '#0A1F4D';
+  const I_A = 'M30 49Q36 46 41 41L50 32Q55 37 61 40L61 77Q61 80 64 78L68 74L71.5 77.5L52 95Q47 90 41 86L41 53Q36 51 30 49Z', I_B = 'M52 7Q60 9 61 16Q59 24 50 28Q43 25 43 19Q45 10 52 7Z';
+  const RESTO = 'M518.2 -176.3Q517.7 -97.7 547.5 -85.4Q550.9 -83 550.9 -78.9Q550.9 -74.7 547.5 -72.8Q503.6 -39.6 476.2 15.6Q473.3 19.5 468.9 19.5Q464.5 19.5 461.6 15.6Q434.2 -39.6 387.4 -72.3Q384.4 -74.2 384.4 -78.6Q384.4 -83 387.9 -85.4Q419.6 -97.7 419.6 -176.3V-338.4Q419.6 -388.2 401 -399.4Q379.6 -413.6 365.9 -389.2Q360.5 -378.9 353.7 -384.3Q346.8 -389.6 354.2 -401.4Q368.3 -423.8 381.3 -447.3Q394.2 -470.7 407.9 -494.1Q415.7 -508.3 429.9 -500L430.3 -499.5Q502.1 -463.4 516.3 -411.1Q517.3 -405.8 521.2 -404.8Q525.1 -403.8 529 -406.7Q555.8 -429.2 584.2 -454.1Q612.5 -479 622.7 -500Q628.1 -512.7 640.3 -499.5Q669.6 -468.8 690.4 -450.7Q711.1 -432.6 760.9 -423.8Q769.7 -421.9 769.9 -416.3Q770.2 -410.6 763.8 -408.7Q751.1 -403.8 741.4 -391.8Q731.6 -379.9 731.6 -352.1V-145.5Q731.6 -95.7 750.2 -84.5Q771.7 -71.3 784.8 -95.2Q790.2 -104.5 797.3 -99.4Q804.4 -94.2 797 -82.5Q782.4 -59.6 769.5 -36.4Q756.5 -13.2 743.3 9.8Q734.5 23.4 721.4 16.1Q632.5 -26.9 632.5 -111.3L633 -361.3Q633 -376 625.7 -380.4H625.2V-381.3L583.7 -415.5Q578.3 -419.4 572.4 -416L521.7 -376.5Q518.2 -374 518.2 -370.6ZM987.5 -493.7H1071.9Q1079.8 -493.7 1079.8 -485.8V-455.6Q1079.8 -447.8 1071.9 -447.8H1012.9Q1009.4 -447.8 1006.8 -444.8Q1004.1 -441.9 1005.1 -439Q1008 -411.6 1003.6 -362.8L954.3 150.9Q952.3 167.5 944.5 167.7Q936.7 168 934.7 149.9Q922.5 0.5 909.8 -148.4Q897.1 -297.4 883 -446.8H826.3Q819 -446.8 818.8 -453.9Q818.5 -460.9 824.4 -461.9Q856.1 -467.3 877.1 -494.6Q898.1 -522 895.2 -565.9Q891.8 -635.3 913.3 -682.4Q934.7 -729.5 999.2 -708.5Q1034.8 -696.3 1064.4 -687.3Q1093.9 -678.2 1106.1 -697.3Q1112 -707.5 1116.9 -706.1Q1121.7 -704.6 1115.4 -687Q1097.8 -631.3 1069.7 -612.1Q1041.7 -592.8 982.6 -621.1Q925.5 -647.5 915.5 -595Q905.4 -542.5 936.7 -526.4Q967 -509.8 976.2 -499Q981.6 -493.7 987.5 -493.7ZM1260.9 8.8Q1253.6 21 1242.8 8.8Q1189.1 -58.1 1079.8 -91.8Q1071 -94.2 1071.2 -99.6Q1071.5 -105 1076.8 -107.4Q1108.1 -118.2 1108.1 -172.4L1106.6 -421.4Q1106.6 -426.8 1105.6 -429.9Q1104.7 -433.1 1106.4 -435.8Q1108.1 -438.5 1113 -439Q1242.8 -449.7 1343.9 -509.8Q1348.3 -512.2 1352 -511.2Q1355.6 -510.3 1356.1 -504.4Q1364.4 -451.7 1407.9 -400.9Q1431.8 -371.6 1447.7 -320.8Q1463.5 -270 1460.1 -236.3Q1455.2 -196.8 1434.2 -165.3Q1413.3 -133.8 1386.4 -107.4Q1354.7 -76.2 1318 -54.7Q1281.4 -33.2 1260.9 8.8ZM1207.7 -427.7 1209.6 -146.5Q1209.6 -139.2 1215.5 -136.2L1301.9 -82.5Q1314.6 -74.2 1325.4 -87.4Q1371.7 -137.2 1367.4 -207Q1366.4 -250.5 1350.5 -284.7Q1334.6 -318.8 1311.2 -345.2Q1273.1 -383.8 1253.1 -440.9Q1252.1 -443.4 1248.7 -445.1Q1245.3 -446.8 1242.4 -445.3Q1227.7 -439.9 1213.1 -436Q1207.7 -434.1 1207.7 -427.7ZM1676.4 -366.2 1675.9 -129.4Q1675.9 -113.8 1683.8 -109.4L1718.9 -88.9Q1730.1 -82 1753.1 -112.8Q1758 -119.1 1765.3 -115.5Q1772.6 -111.8 1765.3 -103Q1714 -45.9 1686.7 9.3Q1678.4 20.5 1668.6 9.3Q1641.3 -22.5 1617.6 -39.1Q1593.9 -55.7 1548 -66.4Q1539.2 -68.8 1539.2 -74.2Q1539.2 -79.6 1545.6 -82Q1578.3 -87.4 1577.8 -138.2V-344.7Q1577.8 -394.5 1559.2 -405.8Q1537.8 -419.9 1524.1 -395.5Q1518.7 -385.3 1511.9 -390.6Q1505.1 -396 1512.4 -407.7Q1526.5 -430.2 1539.5 -453.6Q1552.4 -477.1 1566.1 -500.5Q1574.4 -515.1 1588.1 -505.9Q1659.8 -471.2 1674 -418Q1675.5 -413.1 1679.9 -411.9Q1684.2 -410.6 1687.7 -415L1762.9 -501.5Q1765.8 -504.4 1769.7 -504.2Q1773.6 -503.9 1776 -500L1827.3 -401.9Q1829.3 -397.5 1826.3 -393.6L1767.7 -323.2Q1764.3 -319.8 1760.2 -320.3Q1756 -320.8 1754.6 -324.7L1715 -397.9Q1713.1 -400.9 1708.9 -401.6Q1704.8 -402.3 1701.3 -398.9L1678.4 -371.1Q1676.4 -369.1 1676.4 -366.2ZM2045.6 -383.8 2045.1 -176.8Q2044.6 -97.2 2074.4 -86.4Q2077.8 -83.5 2077.8 -79.6Q2077.8 -75.7 2074.4 -73.2Q2031.4 -41.5 2003.1 14.2Q2000.2 18.6 1995.5 18.6Q1990.9 18.6 1988.4 14.2Q1960.1 -41 1914.2 -72.8Q1911.3 -75.7 1911.3 -79.6Q1911.3 -83.5 1914.7 -86.4Q1947.4 -97.2 1946.5 -176.8V-349.1Q1946.5 -398.9 1927.9 -410.2Q1906.4 -424.3 1892.7 -399.9Q1887.4 -389.6 1880.3 -394.3Q1873.2 -398.9 1881 -412.1Q1895.2 -434.6 1908.1 -458Q1921.1 -481.4 1934.7 -504.9Q1942.6 -519 1956.7 -510.7L1957.2 -510.3Q2027.5 -475.6 2042.2 -424.3Q2043.6 -419.4 2047.5 -418.9Q2051.4 -417.5 2055.3 -419.9Q2079.3 -440.4 2105.9 -464.1Q2132.5 -487.8 2142.7 -504.9Q2150.6 -518.6 2164.2 -510.7Q2234.5 -476.1 2249.7 -426.3Q2251.6 -419.4 2255.5 -419.4Q2259.4 -419.4 2262.4 -422.4Q2288.7 -443.8 2314.4 -467Q2340 -490.2 2350.3 -510.7Q2355.6 -523.4 2367.8 -510.3Q2397.1 -479.5 2418.1 -461.4Q2439.1 -443.4 2488.9 -434.6Q2496.3 -433.1 2496.7 -428.2Q2496.7 -419.9 2491.4 -419.4Q2478.7 -414.6 2468.9 -402.6Q2459.2 -390.6 2459.2 -362.8V-150.4Q2459.2 -100.6 2477.7 -89.4Q2499.2 -76.7 2512.9 -100.1Q2517.7 -109.4 2524.8 -104.2Q2531.9 -99.1 2525.1 -87.4Q2510.4 -64.5 2497.2 -41.3Q2484.1 -18.1 2470.9 4.9Q2462.1 18.6 2448.9 11.2Q2404.5 -10.3 2382.2 -41.5Q2360 -72.8 2360 -116.2L2360.5 -372.1Q2360.5 -386.7 2352.7 -392.1L2311.7 -426.3Q2305.8 -430.2 2300 -426.8Q2268.2 -402.3 2260.9 -396.2Q2253.6 -390.1 2253.6 -382.8L2253.1 -176.8Q2253.1 -96.7 2282.9 -86.4Q2286.3 -83 2286.3 -79.8Q2286.3 -76.7 2282.9 -73.2Q2239.9 -42.5 2211.1 14.2Q2208.2 18.6 2203.3 18.6Q2198.4 18.6 2196.9 14.2Q2169.1 -40 2122.7 -72.8Q2119.3 -75.2 2119.3 -79.1Q2119.3 -83 2122.7 -86.4Q2157.4 -97.2 2155 -176.8L2154.5 -349.1Q2154.5 -385.3 2135.9 -410.2Q2113 -440.4 2089.5 -421.9L2048.5 -390.6L2046.6 -387.7ZM2818 -68.8Q2793.1 -49.8 2763.4 -27.1Q2733.6 -4.4 2708.2 14.6Q2699.4 21.5 2694.3 20.5Q2689.1 19.5 2690.1 11.7Q2690.1 1.5 2659.8 -27.3Q2580.2 -102.1 2583.2 -221.7Q2586.1 -324.2 2678.4 -395Q2706.7 -416.5 2731.4 -440.4Q2756 -464.4 2775.1 -498.5Q2782.9 -513.7 2796.6 -499.5Q2870.8 -415.5 2945 -400.4Q2968.4 -396 2949.9 -381.8Q2926.9 -365.2 2925 -340.8V-339.8L2926.4 -116.7Q2926.4 -94.2 2942.8 -85.9Q2959.2 -77.6 2978.2 -98.6Q2985.5 -106.9 2992.1 -102.8Q2998.7 -98.6 2992.4 -87.9Q2974.8 -61.5 2958.4 -36.1Q2942.1 -10.7 2930.8 16.6L2930.3 17.1Q2923.5 28.3 2913.7 17.1Q2908.4 11.2 2901 9.3Q2845.4 -2.9 2830.7 -64.5Q2829.8 -67.4 2825.9 -70.3Q2821.5 -70.8 2818 -68.8ZM2823.4 -356.4Q2793.1 -364.7 2752.6 -403.3Q2733.1 -426.8 2721.4 -407.7Q2669.6 -330.6 2680.8 -237.3Q2696.5 -104 2774.6 -72.8Q2775.1 -72.8 2775.6 -72.3Q2795.6 -65.9 2823.9 -96.2Q2825.9 -99.1 2825.9 -101.6Q2825.4 -108.9 2825.4 -124.5L2829.8 -348.6Q2829.8 -354.5 2823.4 -356.4ZM3143.7 -680.2Q3105.1 -669.4 3106.1 -634.8Q3106.6 -612.8 3131.3 -594Q3155.9 -575.2 3189.1 -568.8Q3189.6 -568.8 3190.1 -568.4Q3292.6 -530.3 3368.6 -468.8Q3444.5 -407.2 3454.8 -290V-288.6Q3444.5 -200.7 3412.3 -142.1Q3380.1 -83.5 3336.1 -52.7L3335.6 -51.8Q3315.1 -34.2 3287.3 -20.5Q3259.4 -6.8 3238 7.8Q3224.3 17.1 3220.4 7.8Q3193 -57.1 3069.5 -91.3Q3062.2 -92.8 3061.7 -98.6Q3061.2 -104.5 3067.1 -106.9Q3097.8 -118.7 3097.8 -171.9L3096.8 -375Q3096.8 -392.1 3112.5 -391.1Q3161.3 -384.8 3210.1 -424.3Q3213.1 -426.3 3213.1 -431.6Q3212.1 -435.5 3208.2 -437.5Q3189.6 -445.3 3171.1 -452.9Q3152.5 -460.4 3134.9 -469.2Q3089.5 -489.7 3067.8 -522.5Q3046.1 -555.2 3042.2 -587.4V-589.8Q3054.4 -683.1 3135.9 -693.8Q3148.6 -695.8 3149.8 -689Q3151 -682.1 3143.7 -680.2ZM3238.9 -423.8Q3234.5 -425.8 3230.6 -422.9L3207.7 -404.8Q3197.9 -397.5 3197.9 -387.2L3199.9 -146Q3199.9 -138.7 3205.7 -135.7L3311.2 -73.7Q3323.9 -65.9 3334.6 -79.6Q3378.6 -141.6 3368.6 -244.4Q3358.6 -347.2 3283.9 -399.9Q3270.2 -409.2 3238.9 -423.8ZM3661.3 8.8Q3654 21 3643.2 8.8Q3589.5 -58.1 3480.1 -91.8Q3471.4 -94.2 3471.6 -99.6Q3471.8 -105 3477.2 -107.4Q3508.5 -118.2 3508.5 -172.4L3507 -421.4Q3507 -426.8 3506 -429.9Q3505.1 -433.1 3506.8 -435.8Q3508.5 -438.5 3513.4 -439Q3643.2 -449.7 3744.3 -509.8Q3748.7 -512.2 3752.4 -511.2Q3756 -510.3 3756.5 -504.4Q3764.8 -451.7 3808.3 -400.9Q3832.2 -371.6 3848.1 -320.8Q3863.9 -270 3860.5 -236.3Q3855.6 -196.8 3834.6 -165.3Q3813.6 -133.8 3786.8 -107.4Q3755.1 -76.2 3718.4 -54.7Q3681.8 -33.2 3661.3 8.8ZM3608.1 -427.7 3610 -146.5Q3610 -139.2 3615.9 -136.2L3702.3 -82.5Q3715 -74.2 3725.8 -87.4Q3772.1 -137.2 3767.7 -207Q3766.8 -250.5 3750.9 -284.7Q3735 -318.8 3711.6 -345.2Q3673.5 -383.8 3653.5 -440.9Q3652.5 -443.4 3649.1 -445.1Q3645.7 -446.8 3642.7 -445.3Q3628.1 -439.9 3613.4 -436Q3608.1 -434.1 3608.1 -427.7Z';
+  const SIMBOLO24 = '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><defs><clipPath id="kb24"><path d="M29 51L39 43L50 31L64 41L64 75L69 71L74 76L52 96L37 85L37 55Z" fill="#000" transform="translate(12.90 11.46) scale(0.2258) translate(-51.5 -49.5)"/><path d="M51 3L64 15L51 27L38 15Z" fill="#000" transform="translate(12.90 11.46) scale(0.2258) translate(-51.5 -49.5)"/></clipPath></defs><g><g transform="translate(11.10 12.54) scale(0.2258) translate(-51.5 -49.5)"><path d="M29 51L39 43L50 31L64 41L64 75L69 71L74 76L52 96L37 85L37 55Z" fill="#0078BF"/><path d="M51 3L64 15L51 27L38 15Z" fill="#0078BF"/></g><g transform="translate(12.90 11.46) scale(0.2258) translate(-51.5 -49.5)"><path d="M29 51L39 43L50 31L64 41L64 75L69 71L74 76L52 96L37 85L37 55Z" fill="#FF48B0"/><path d="M51 3L64 15L51 27L38 15Z" fill="#FF48B0"/></g></g><g clip-path="url(#kb24)"><g transform="translate(11.10 12.54) scale(0.2258) translate(-51.5 -49.5)"><path d="M29 51L39 43L50 31L64 41L64 75L69 71L74 76L52 96L37 85L37 55Z" fill="#0A1F4D"/><path d="M51 3L64 15L51 27L38 15Z" fill="#0A1F4D"/></g></g></svg>';
+  const iT = (dx, dy) => `translate(${(20 + dx).toFixed(1)} ${dy.toFixed(1)}) scale(6.781 8.4762) translate(-30 -92.5225)`;
+  const iG = (fill, dx = 0, dy = 0) => `<g transform="${iT(dx, dy)}" fill="${fill}"><path d="${I_A}"/><path d="${I_B}"/></g>`;
+  let nMarca = 0;
+  // El tamaño lo pone el CSS (--m, el cuerpo de la letra). «dos»: la «i» en dos tintas, con 1,6 px de corrimiento a 64.
+  function palabra(dos) {
+    const c = 25, id = 'km' + (++nMarca);
+    const i = dos ? `<defs><clipPath id="${id}"><path transform="${iT(c, -c * .6)}" d="${I_A}"/><path transform="${iT(c, -c * .6)}" d="${I_B}"/></clipPath></defs>`
+      + iG(C.azul, -c, c * .6) + iG(C.rosa, c, -c * .6) + `<g clip-path="url(#${id})">${iG(PROF, -c, c * .6)}</g>` : iG(PROF);
+    const vb = 'viewBox="0 -770 3925 970"';
+    return `<span class="palabra" role="img" aria-label="informado"><svg class="i-chica" ${vb} aria-hidden="true">${i}</svg><svg class="resto" ${vb} aria-hidden="true"><path fill="${PROF}" d="${RESTO}"/></svg></span>`;
+  }
+  // La marca chica de los paneles (24 px, una tinta); en el estilo A sigue la palabra en Archivo.
+  const marcaPanel = () => esA() ? '<span class="marca-c">Informado</span>' : `<span class="marca-p">${palabra(false)}</span>`;
+  // En la barra de los slides va el símbolo solo (D-070).
+  const marcaBarra = () => esA() ? '<span class="marca-c">Informado</span>' : `<span class="simbolo" role="img" aria-label="Informado">${SIMBOLO24}</span>`;
 
   // 3, 5 o 10 minutos en la apertura; «20 min · A fondo» abre «Todos los temas de hoy» (maqueta B, 18/12).
   const CANT = {3: 5, 5: 8, 10: 12};
@@ -164,17 +193,21 @@
     return {a, txt: `Alerta ${a.nivel ? a.nivel + ' ' : ''}por ${fen}`, hasta: a.hasta ? ` Hasta las ${horaCorta(a.hasta)}.` : ''};
   }
   const diariosAviso = p => { const v = new Set(); return p.notas.filter(n => !v.has(n.diario) && v.add(n.diario)).map(n => nombreDiario(n.diario)); };
-  // Animación de entrada «Pulso» (6/12, index.html y poster.css): el telón sube cuando la portada ya está
-  // dibujada y la animación tuvo al menos 0,8 s; si los datos tardan, el logo queda quieto hasta que estén.
+  // Entrada (vuelta 002, D-072; index.html y poster.css). Estilo B: la primera vez del día las tintas se encuentran y la «i»
+  // viaja a su lugar en la palabra (0,46 s); las otras veces del día, o con «reducir movimiento», la cabecera quieta.
+  // El telón se va con un fundido de 0,18 s cuando la portada ya está dibujada: la cabecera del telón es la misma que la
+  // de la apertura, así que no salta. Estilo A: sigue «Pulso» (6/12), que sube como persiana después de 0,8 s.
   function levantarEntrada() {
     const html = document.documentElement;
     if (!html.classList.contains('entrada') || st.levantando) return;
     st.levantando = true;
+    const a = html.classList.contains('est-a'), quieto = !a && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const minimo = a ? 800 : html.classList.contains('gesto') ? 460 : 0;
     setTimeout(() => {
       html.classList.add('sale');
       const m = temaColor(); if (m && st.barra) m.setAttribute('content', st.barra);
-      setTimeout(() => { html.classList.remove('entrada', 'sale'); const e = document.getElementById('entrada'); if (e) e.remove(); }, 500);
-    }, Math.max(0, 800 - (performance.now() - (window.entradaDesde || 0))));
+      setTimeout(() => { html.classList.remove('entrada', 'sale', 'gesto', 'espera'); const e = document.getElementById('entrada'); if (e) e.remove(); }, a ? 500 : quieto ? 0 : 200);
+    }, Math.max(0, minimo - (performance.now() - (window.entradaDesde || 0))));
   }
 
   /* ---------- historias ---------- */
@@ -192,9 +225,10 @@
     const sl = SL[st.pos], t = sl.t;
     const segs = Array.from({length: total - 1}, (_, j) => `<span class="${j < st.pos ? 'ya' : ''}"></span>`).join('');
     const arriba = t === 'apertura' || (t === 'fin' && esA()) ? '' : `<div class="segs${total > 20 ? ' muchos' : ''}" aria-hidden="true">${segs}</div>` + (t === 'fin' ? '' :
-      `<div class="p-arriba"><span class="marca-c">Informado</span><button class="p-ib" data-acc="ir" data-a="#todos" aria-label="Cerrar y ver todos los temas de hoy">${I.x}</button></div>`);
+      `<div class="p-arriba">${marcaBarra()}<button class="p-ib" data-acc="ir" data-a="#todos" aria-label="Cerrar y ver todos los temas de hoy">${I.x}</button></div>`);
+    const cf = t === 'tema' && !esA() ? cifraDe(sl.h) : null;
     const cuerpo = (esA() ? {apertura: slAperturaA, servicios: slServicios, tema: slTemaA, fin: slFinA} : {apertura: slApertura, servicios: slServicios, tema: slTema, fin: slFin})[t](sl, segs);
-    base().innerHTML = `<div class="pant hist" data-slide="${t}">${arriba}
+    base().innerHTML = `<div class="pant hist${cf ? ' con-campo' : ''}" data-slide="${t}">${cf ? campoCifra(cf) : ''}${arriba}
       <div class="escena"><button class="tap atras" data-acc="atras" aria-label="Anterior"></button><button class="tap adelante" data-acc="adelante" aria-label="Siguiente"></button>
         ${cuerpo}</div></div>`;
     pintarBarraDelSistema(papel());
@@ -218,7 +252,7 @@
     return `<div class="cont apertura">
       <div class="ap-arriba">
         <header class="cabecera"><div class="eti linea-f"><span>${esc(fechaLarga(D.hoy.fecha))}</span><span>${esc(horaCorta(D.generado))}</span></div>
-          <div class="marca-g">Informado</div><div class="doble" aria-hidden="true"></div>
+          <div class="marca-m">${palabra(true)}</div><div class="doble" aria-hidden="true"></div>
           <p class="bajada-app">El día, en el tiempo que tengas</p></header>
         <button class="ap-antes" data-acc="ir" data-a="#antes">${antes}</button>
         <div class="ap-tiempo"><h1 class="h-pregunta">¿Cuánto tiempo tenés?</h1>
@@ -259,22 +293,58 @@
       </div>
       <button class="b-prim" data-acc="adelante">${n ? `Empezar ${n === 1 ? 'el tema' : `los ${n} temas`}` : 'Seguir'}${I.sigue}</button></div>`;
   }
+  // La hora en que el titulador puso el título que se ve: la del primer título igual, contando hacia atrás en «anteriores».
+  function cambioTitulo(h) {
+    const t = h.tit; if (!t || !t.titulo || !t.generado) return null;
+    let iso = t.generado;
+    // Un cambio de mayúsculas, tildes o signos no es un título nuevo.
+    const igual = x => norm(x).replace(/[^a-z0-9ñ ]/g, '').replace(/\s+/g, ' ').trim() === norm(t.titulo).replace(/[^a-z0-9ñ ]/g, '').replace(/\s+/g, ' ').trim();
+    for (const a of (Array.isArray(t.anteriores) ? t.anteriores : [])) { if (a && a.titulo && igual(a.titulo) && a.generado) iso = a.generado; else break; }
+    return iso;
+  }
+  // La cifra como imagen (D-067): la primera cifra del título que tiene unidad (%, $, US$, millones, grados, km/h, mm).
+  // Sin unidad no cuenta: así no se toman años, fechas, horas ni números de orden. Se muestra tal como la escribió el título.
+  const RE_CIFRA = [
+    [/(^|[\s(«"])((?:US\$|u\$s|\$)\s?\d{1,3}(?:\.\d{3})*(?:,\d+)?|(?:US\$|u\$s|\$)\s?\d+(?:,\d+)?)(\s(?:mil millones|millones|millón|billones|mil)\b)?/i, m => [m[2].replace(/\s/g, ''), m[3] || '']],
+    [/(^|[\s(«"])([−-]?\d+(?:,\d+)?)\s?%/, m => [m[2].replace('-', '−'), ' %']],
+    [/(^|[\s(«"])([−-]?\d+(?:,\d+)?)\s?(°C|°|grados\b)/i, m => [m[2].replace('-', '−'), '°']],
+    [/(^|[\s(«"])(\d+(?:,\d+)?)\s?(km\/h|mm\b|milímetros\b)/i, m => [m[2], ' ' + m[3].toLowerCase()]],
+    [/(^|[\s(«"])(\d{1,3}(?:\.\d{3})*(?:,\d+)?)\s(mil millones|millones|millón)\b/i, m => [m[2], ' ' + m[3].toLowerCase()]],
+  ];
+  function cifraDe(h) {
+    if (!h) return null;
+    const t = String(nombre(h)); let mejor = null;
+    RE_CIFRA.forEach(([re, f]) => { const m = re.exec(t); if (m && (!mejor || m.index < mejor.i)) mejor = {i: m.index, v: f(m)}; });
+    if (!mejor) return null;
+    const [num, uni] = mejor.v;
+    // La referencia: los términos del rótulo automático («PBI · INDEC · recesión»); si no hay, la sección.
+    const ref = h.rotulo ? String(h.rotulo).split(/, | y | e /).slice(0, 3).join(' · ') : h.seccion_nombre;
+    const peso = num.length + uni.length * 0.5, px = Math.max(56, Math.min(128, Math.floor(342 / (peso * 0.56))));
+    return {num, uni, ref, px};
+  }
+  // El campo de imagen a sangre (D-068, maqueta I4): fondo arena, trama de puntos azules y un triángulo rosa a la derecha.
+  function campoCifra(cf) {
+    return `<div class="campo" aria-hidden="true">
+      <svg class="campo-f" viewBox="0 0 390 320" preserveAspectRatio="xMaxYMax slice"><defs><pattern id="trama-c" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="${C.azul}"/></pattern></defs><rect x="214" y="0" width="176" height="320" fill="url(#trama-c)" opacity=".35"/><path d="M214 96L390 266V320H214Z" fill="${C.rosa}" opacity=".35" style="mix-blend-mode:multiply"/></svg>
+      <svg class="campo-f"><filter id="grano-c"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .11  0 0 0 0 .09  0 0 0 0 .07  0 0 0 .32 0"/></filter><rect width="100%" height="100%" filter="url(#grano-c)"/></svg>
+      <div class="cf"><span class="cf-n" style="font-size:min(${cf.px}px,${(cf.px / 3.9).toFixed(1)}vw,${(cf.px / 8.44).toFixed(1)}dvh)">${esc(cf.num)}${cf.uni ? `<span class="cf-u">${esc(cf.uni)}</span>` : ''}</span>
+        <span class="eti">${esc(cf.ref)}</span></div></div>`;
+  }
+  // El tema (D-065, maquetas E1 e I4): sección y sello, título, lo último; abajo, el número del tema y las acciones.
   function slTema(sl) {
-    const h = sl.h, nom = nombre(h), g = guardado(h.id), n = Math.min(CANT[minutos()], agendaHoy().length);
-    const b = bajadaDe(h), u = ultimoEvento(h);
-    const deTit = h.tit && h.tit.generado ? ` · título ${diaAR(h.tit.generado) === D.hoy.fecha ? 'de' : 'del'} ${cuandoCorto(h.tit.generado)}` : '';
-    return `<div class="cont tema">
+    const h = sl.h, nom = nombre(h), g = guardado(h.id), n = Math.min(CANT[minutos()], agendaHoy().length), u = ultimoEvento(h);
+    const cambio = cambioTitulo(h), sello = cambio && diaAR(cambio) === D.hoy.fecha ? `<span class="eti sello">Hecho nuevo · ${esc(horaCorta(cambio))}</span>` : '';
+    const cf = cifraDe(h);
+    return `<div class="cont tema${cf ? ' con-cifra' : ''}">
       <div class="tm-arriba">
-        <div class="heroe">${pictoSec(h.seccion, 150, 128, 'grande')}
-          <div class="heroe-t"><span class="eti">${esc(h.seccion_nombre)} · Tema ${sl.i + 1} de ${n}</span>
-          <span class="fg2 chico">${diarios(h.n_diarios)}${h.tapas ? ` · en tapa de ${h.tapas}` : ''}</span></div></div>
+        <div class="tm-sec"><div class="tm-etis"><span class="eti">${esc(h.seccion_nombre)}</span>${sello}</div>${cf ? '' : pictoSec(h.seccion, 64, 55)}</div>
         <h1 class="tt-t" style="font-size:${tamTitulo(nom)}">${marcasDe(h)}</h1>
-        ${b ? `<div class="baj"><p>${esc(b.txt)}</p><span class="fg2 fuente">Bajada de ${esc(b.diario)}${esc(deTit)}</span></div>` : ''}
-        ${u ? `<div class="ult"><span class="eti"><span class="${u.hoy ? 'carm' : ''}">Lo último · ${esc(cuandoCorto(u.fecha))}</span>${u.diario ? ` · ${esc(u.diario)}` : ''}</span><p>${esc(u.titulo)}</p></div>` : ''}
+        ${u ? `<div class="ult"><span class="eti">Lo último · ${esc(u.hoy ? horaCorta(u.fecha) : cuandoCorto(u.fecha))}${u.diario ? ` · <span class="fg2">${esc(u.diario)}</span>` : ''}</span><p>${esc(u.titulo)}</p></div>` : ''}
       </div>
-      <div class="tm-acc"><button class="b-prim" data-acc="ir" data-a="#tema/${h.id}">Leer más${I.sigue}</button>
-        <div class="dos"><button class="b-sec" data-acc="guardar" data-id="${h.id}" aria-pressed="${g}">${I.guardar}${g ? 'Guardado' : 'Guardar'}</button>
-        <button class="b-sec" data-acc="compartir" data-id="${h.id}">${I.compartir}Compartir</button></div></div></div>`;
+      <div class="tm-acc"><span class="tm-meta">Tema ${sl.i + 1} de ${n} · ${diarios(h.n_diarios)}${h.tapas ? ` · en tapa de ${h.tapas}` : ''}</span>
+        <div class="tm-bot"><button class="b-prim" data-acc="ir" data-a="#tema/${h.id}">Leer más${I.sigue}</button>
+          <button class="ib" data-acc="guardar" data-id="${h.id}" aria-pressed="${g}" aria-label="${g ? 'Guardado. Tocá para quitarlo' : 'Guardar'}">${I.guardar}</button>
+          <button class="ib" data-acc="compartir" data-id="${h.id}" aria-label="Compartir">${I.compartir}</button></div></div></div>`;
   }
   // Cierre: las preguntas se ven, pero todavía no hacen nada (Nico, 18/12): esperan el servicio de feedback.
   function slFin(sl) {
@@ -351,7 +421,7 @@
       ${detalle ? `<span class="p-d">${diarios(h.n_diarios)}${h.hoy ? ` · ${plural(h.hoy, 'nota', 'notas')} hoy` : ''}</span>` : ''}</span></button></li>`;
   }
   function cabPanel(conAtras) {
-    return `<div class="p-cab"><span class="izq">${conAtras ? `<button class="p-ib" data-acc="volver" aria-label="Volver">${I.atras}</button>` : ''}<span class="marca-c">Informado</span></span>
+    return `<div class="p-cab"><span class="izq">${conAtras ? `<button class="p-ib" data-acc="volver" aria-label="Volver">${I.atras}</button>` : ''}${marcaPanel()}</span>
       <button class="p-ib x" data-acc="ir" data-a="#hoy" aria-label="Volver a las historias">${I.x}</button></div>`;
   }
   const tituloPanel = (t, sub) => `<div class="p-tit"><h1>${esc(t)}</h1>${sub ? `<span class="eti fg2">${sub}</span>` : ''}</div>`;
@@ -446,36 +516,46 @@
   }
 
   /* ---------- hojas ---------- */
-  function hojaHTML(etiqueta, cab, titulo, cuerpo) {
-    return `<div class="capa"><button class="velo-p" data-acc="volver" aria-label="Cerrar" tabindex="-1"></button>
-      <div class="hoja-p" role="dialog" aria-modal="true" aria-label="${esc(etiqueta)}">
-      <div class="h-cab"><div><span class="eti">${cab}</span><h2>${esc(titulo)}</h2></div><button class="p-ib" data-acc="volver" aria-label="Cerrar">${I.x}</button></div>
-      <div class="h-scroll">${cuerpo}</div></div></div>`;
+  // pie: una barra fija abajo (D-066). cerrar: la acción de la X y del velo (las hojas de reporte vuelven a «Leer más»).
+  function hojaHTML(etiqueta, cab, titulo, cuerpo, {pie = '', cerrar = 'volver', id = '', clase = ''} = {}) {
+    const ac = `data-acc="${cerrar}"${id ? ` data-id="${esc(id)}"` : ''}`;
+    return `<div class="capa"><button class="velo-p" ${ac} aria-label="Cerrar" tabindex="-1"></button>
+      <div class="hoja-p${clase ? ' ' + clase : ''}${pie ? ' con-pie' : ''}" role="dialog" aria-modal="true" aria-label="${esc(etiqueta)}">
+      <div class="h-cab"><div><span class="eti">${cab}</span><h2>${esc(titulo)}</h2></div><button class="p-ib" ${ac} aria-label="${cerrar === 'volver' ? 'Cerrar' : 'Volver'}">${I.x}</button></div>
+      <div class="h-scroll">${cuerpo}</div>${pie}</div></div>`;
   }
   function hojaTema(id) {
     const h = tema(id);
     if (!h) return hojaGuardada(id);
     if (esA()) return hojaTemaA(h);
-    const s = semanaDe(h, 92), g = guardado(h.id);
-    const notas = porDiario(h), faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !notas.some(n => n.diario === k));
-    const sigue = h.feed.map(d => {
-      const ns = [...new Set(d.eventos.flatMap(x => x.notas))].map(i => NOTA[i]).filter(Boolean);
-      const ds = [...new Set(ns.map(n => nombreDiario(n.diario)))];
-      return `<div class="sigue"><span class="eti${d.dia === D.hoy.fecha ? ' carm' : ''}">${esc(diaCorto(d.dia))}</span><span><span class="p-t">${esc(d.eventos[0].titulo)}</span><small>${esc(y(ds))}</small></span></div>`;
-    }).join('');
+    // «Leer más» L2 (D-064 y D-066): sin la semana ni «Cómo siguió»; la lista solo con títulos y, abajo, una barra fija
+    // con Guardar, Compartir y Reportar. Las notas ya no tienen banderita: se reportan desde «Reportar».
+    const g = guardado(h.id), notas = porDiario(h), faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !notas.some(n => n.diario === k));
+    const barra = `<div class="h-barra"><button data-acc="guardar" data-id="${h.id}" aria-pressed="${g}">${I.guardar}${g ? 'Guardado' : 'Guardar'}</button>
+      <button data-acc="compartir" data-id="${h.id}">${I.compartir}Compartir</button>
+      <button data-acc="reportar" data-id="${h.id}">${I.bandera}Reportar</button></div>`;
     return hojaHTML('Leer más', `${esc(h.seccion_nombre)} · ${diarios(h.n_diarios)}`, nombre(h), `
-      <div class="h-acc"><button class="b-sec" data-acc="guardar" data-id="${h.id}" aria-pressed="${g}">${I.guardar}${g ? 'Guardado' : 'Guardar'}</button>
-        <button class="b-sec" data-acc="compartir" data-id="${h.id}">${I.compartir}Compartir</button>
-        <button class="b-sec" data-acc="reportar-tema" data-id="${h.id}">${I.bandera}Reportar</button></div>
-      <section class="h-sec"><h3 class="eti">La semana del tema</h3>
-        <div class="hbarras" role="img" aria-label="${esc(s.frase)}">${s.barras.map(b => `<span style="height:${b.h}px;background:${b.hoy ? C.carmesi : C.azul}"></span>`).join('')}</div>
-        <div class="hletras eti">${s.barras.map(b => `<span class="${b.hoy ? 'carm' : 'fg2'}">${b.hoy ? 'Hoy' : b.l}</span>`).join('')}</div>
-        <span class="hfrase">${esc(s.frase)}</span></section>
       <section class="h-sec"><h3 class="eti">Leé la nota en cada diario</h3>
-        ${notas.map(n => `<div class="lee"><a href="${esc(n.url)}" target="_blank" rel="noopener"><span><span class="eti">${esc(nombreDiario(n.diario))} · ${esc(diaCorto(diaAR(n.fecha)))} ${esc(horaCorta(n.fecha))}</span><span class="p-t">${esc(n.titulo)}</span></span>${I.sale}</a>
-          <button class="p-flag" data-acc="reportar-nota" data-id="${esc(n.id)}" aria-label="Reportar un error con esta nota">${I.bandera}</button></div>`).join('')}
-        ${faltan.length ? `<p class="faltan">No lo cubrieron: ${esc(y(faltan.map(nombreDiario)))}.</p>` : ''}</section>
-      <section class="h-sec"><h3 class="eti">Cómo siguió</h3>${sigue}</section>`);
+        ${notas.map(n => `<a class="lee2" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="eti">${esc(nombreDiario(n.diario))} <span class="fg2">· ${esc(diaCorto(diaAR(n.fecha)).toLowerCase())} ${esc(horaCorta(n.fecha))}</span></span>
+          <span class="p-t">${esc(n.titulo)} <span class="sale">${I.sale}</span></span></a>`).join('')}
+        ${faltan.length ? `<p class="faltan">${faltan.length === 1 ? 'No lo cubrió' : 'No lo cubrieron'}: ${esc(y(faltan.map(nombreDiario)))}.</p>` : ''}</section>`, {pie: barra});
+  }
+  // Reportar (D-066, maquetas E3 y E4): primero qué está mal; si es una nota, cuál. Después sigue la hoja de app.js.
+  function hojaReportar(id) {
+    const h = tema(id); if (!h) return hojaTema(id);
+    const fila = (acc, t, d) => `<button class="rep-op" data-acc="${acc}" data-id="${h.id}"><span><b>${t}</b><small>${d}</small></span>${I.chevron}</button>`;
+    return hojaHTML('Reportar un error', 'Reportar un error', '¿Qué está mal?', `
+      <div class="rep-ops">${fila('rep-titulo', 'El título', 'Dice algo que no pasó, toma una reacción, no se entiende')}
+        ${fila('rep-tema', 'El tema', 'Mezcla asuntos, debería unirse con otro, no es un tema')}
+        ${fila('rep-nota', 'Una nota', 'No pertenece a este tema, es de servicio, está repetida')}</div>
+      <p class="p-expl">${esNico() ? 'Modo Nico: se abre GitHub con el error ya escrito.' : 'El reporte queda guardado en tu celular hasta que se lo mandes a Nico.'}</p>`, {cerrar: 'rep-volver', id: h.id, clase: 'corta'});
+  }
+  function hojaQueNota(id) {
+    const h = tema(id); if (!h) return hojaTema(id);
+    return hojaHTML('Reportar una nota', 'Reportar · Una nota', '¿Qué nota?', `
+      <div class="rep-notas" role="radiogroup" aria-label="Elegí la nota">${porDiario(h).map(n => `<label class="rep-n"><input type="radio" name="rep-nota" value="${esc(n.id)}">
+        <span><span class="eti">${esc(nombreDiario(n.diario))}</span><span class="p-t">${esc(n.titulo)}</span></span></label>`).join('')}</div>`,
+      {pie: `<div class="h-pie"><button class="b-prim" data-acc="rep-seguir" data-id="${h.id}">Seguir${I.sigue}</button></div>`, cerrar: 'rep-volver', id: h.id});
   }
   // «Leer más» del estilo A: las dos pantallas «a fondo» de la maqueta (A4 y A5) en una hoja.
   function hojaTemaA(h) {
@@ -587,7 +667,7 @@
       } else {
         pintarFondo(false);
         capa().innerHTML = vista === 'tema' ? hojaTema(arg) : hojaAvisos();
-        const b = capa().querySelector('.h-cab .p-ib'); if (b) b.focus({preventScroll: true});
+        enfocarHoja();
       }
       levantarEntrada();
       return true;
@@ -598,6 +678,7 @@
       return false;
     }
   }
+  function enfocarHoja() { const b = capa().querySelector('.h-cab .p-ib'); if (b) b.focus({preventScroll: true}); }
   // Navegación: se recuerda de dónde se vino para que «volver» y la X hagan lo mismo que el botón atrás.
   function ir(a) { if (location.hash === a) { render(...(a.slice(1) || 'hoy').split('/')); return; } st.pila.push(location.hash || '#hoy'); location.hash = a; }
   function volver() {
@@ -624,6 +705,10 @@
     if (acc === 'quitar-guardado') { const g = guardadas(); delete g.temas[id]; guardar('guardadas', g); toast('Tema quitado de Guardadas'); st.sucio = true; volver(); return; }
     if (acc === 'compartir') { const h = tema(id); if (h) compartirContenido('Informado · ' + nombre(h), textoTema(h)); return; }
     if (acc === 'reportar-tema') { abrirReporte('tema', id); return; }
+    // Reportar desde «Leer más» (D-066): las hojas de reporte reemplazan a «Leer más» y su X vuelve a ella.
+    if (acc === 'reportar' || acc === 'rep-volver' || acc === 'rep-nota') { capa().innerHTML = {reportar: hojaReportar, 'rep-volver': hojaTema, 'rep-nota': hojaQueNota}[acc](id); enfocarHoja(); return; }
+    if (acc === 'rep-titulo' || acc === 'rep-tema') { capa().innerHTML = hojaTema(id); abrirReporte(acc === 'rep-titulo' ? 'titulo' : 'tema', id); return; }
+    if (acc === 'rep-seguir') { const r = capa().querySelector('input[name=rep-nota]:checked'); if (!r) { toast('Elegí una nota'); return; } capa().innerHTML = hojaTema(id); abrirReporte('nota', r.value); return; }
     if (acc === 'reportar-nota') { abrirReporte('nota', id); return; }
     if (acc === 'reportar-aviso') { abrirReporte('aviso', id); return; }
     if (acc === 'enviar-reportes') { abrirEnvio(); return; }
@@ -662,7 +747,7 @@
   function error() {
     if (!activo()) return;
     asegurarRaiz();
-    base().innerHTML = `<div class="pant p-panel"><div class="p-cab"><span class="izq"><span class="marca-c">Informado</span></span></div><div class="p-scroll"><p class="vacio-p">No se pudieron cargar los datos. Revisá la conexión y volvé a abrir la app.</p></div></div>`;
+    base().innerHTML = `<div class="pant p-panel"><div class="p-cab"><span class="izq">${marcaPanel()}</span></div><div class="p-scroll"><p class="vacio-p">No se pudieron cargar los datos. Revisá la conexión y volvé a abrir la app.</p></div></div>`;
     levantarEntrada();
   }
 
@@ -675,7 +760,7 @@
     const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0] || {}).type;
     const enlace = nav === 'navigate' && /^#tema\//.test(location.hash);
     if (!enlace && location.hash !== '#hoy') history.replaceState(null, '', location.pathname + location.search + '#hoy');
-    aplicarEstilo(); fuentes(); asegurarRaiz(); base().innerHTML = `<div class="cargando-p ${esA() ? 'marca-a' : 'marca-g'}">Informado</div>`;
+    aplicarEstilo(); fuentes(); asegurarRaiz(); base().innerHTML = esA() ? '<div class="cargando-p marca-a">Informado</div>' : `<div class="cargando-p">${palabra(true)}</div>`;
     setTimeout(levantarEntrada, 8000); // por las dudas: nunca queda tapada más de 8 s
   }
   // Si el diseño Póster no está prendido, la animación no se muestra (index.html solo la prende con el Póster).
