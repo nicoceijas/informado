@@ -129,11 +129,10 @@
   const ahora = () => horaCorta(new Date().toISOString());
   function tema(id) { return H[id] || DE_TEMA[id] || null; }
 
-  // Los temas de hoy, en el mismo orden que la pantalla Hoy del diseño actual.
+  // Los temas de hoy, en el orden de hoy.historias, que ya viene ordenado por vigencia (D-080): el Póster no reordena.
   function agendaHoy() {
     const vistos = new Set();
-    return (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id))
-      .sort((a, b) => b.hoy - a.hoy || a.puesto - b.puesto).slice(0, 12);
+    return (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id)).slice(0, 12);
   }
   // En los nombres automáticos («Lula, cumbre y Mercosur») cada término va en negrita; los títulos del titulador, tal cual.
   function marcas(txt) {
@@ -450,7 +449,7 @@
   }
   function pintarGuardadas() {
     const g = guardadas(), temas = Object.values(g.temas).sort((a, b) => b.guardado.localeCompare(a.guardado)), notas = Object.values(g.notas);
-    const fila = t => { const h = tema(t.id); return h ? filaTema(h, '') : `<li><button class="p-fila sin-n" data-acc="ir" data-a="#tema/${esc(t.id)}"><span class="c"><span class="eti">${esc(t.seccion_nombre || '')}</span><span class="r">${esc(t.titulo)}</span><span class="p-d">Ya no está en la semana actual</span></span></button></li>`; };
+    const fila = t => { const h = tema(t.id); return h ? filaTema(h, '') : `<li><button class="p-fila sin-n" data-acc="ir" data-a="#tema/${esc(t.id)}"><span class="c"><span class="eti">${esc(t.seccion_nombre || '')}</span><span class="r">${esc(t.titulo)}</span><span class="p-d">Ya no está entre los temas actuales</span></span></button></li>`; };
     pantallaPanel(true, `<section class="p-sec">${tituloPanel('Guardadas', plural(temas.length, 'tema', 'temas'))}
       ${temas.length ? `<ol class="lista">${temas.map(fila).join('')}</ol>` : '<p class="vacio-p">Todavía no guardaste temas. Tocá «Guardar» en un tema o en «Leer más».</p>'}</section>
       ${notas.length ? `<section class="p-sec"><h2>Notas guardadas</h2><div class="lista">${notas.map(n => `<a class="nota-f" href="${esc(n.url)}" target="_blank" rel="noopener"><span><span class="eti">${esc(nombreDiario(n.diario))}</span><span class="p-t">${esc(n.titulo)}</span></span>${I.sale}</a>`).join('')}</div></section>` : ''}
@@ -460,7 +459,7 @@
     const ws = norm(texto).split(/\s+/).filter(w => w.length > 2);
     if (!ws.length) return '';
     const hits = HS.filter(h => { const t = norm(nombre(h) + ' ' + h.feed.map(d => d.eventos.map(e => e.titulo).join(' ')).join(' ')); return ws.every(w => t.includes(w)); }).slice(0, 12);
-    return hits.length ? `<ol class="lista">${hits.map(h => filaTema(h, '')).join('')}</ol>` : '<p class="vacio-p">Ningún tema de la semana tiene esas palabras.</p>';
+    return hits.length ? `<ol class="lista">${hits.map(h => filaTema(h, '')).join('')}</ol>` : '<p class="vacio-p">Ninguno de los temas actuales tiene esas palabras.</p>';
   }
   function resultadosNotas() {
     if (st.buscandoNotas) return '<p class="vacio-p">Buscando…</p>';

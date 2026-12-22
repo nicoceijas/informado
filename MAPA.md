@@ -49,7 +49,7 @@ La app lee servicios directo de la rama `publicado` y usa la copia de Pages como
 - **Juez:** `agrupador/editor.py`. Proveedor en la variable `EDITOR_PROVEEDOR` de `procesar.yml` (`groq`; también `cloudflare` y `google`). Modelo en `GROQ_MODELO` (`qwen/qwen3.8-27b`). Si un lote falla en Groq, va a Gemma en Cloudflare (salvo con `EDITOR_SIN_RESPALDO=1`, que se usa solo en las mediciones). Pausa de 20 s entre lotes (`EDITOR_PAUSA`) y tope de 15 pedidos por vuelta (`EDITOR_TOPE_PEDIDOS`). Pregunta solo por las notas de las historias visibles de la vuelta anterior (`EDITOR_SOLO_IDS`). Reusa una respuesta guardada para dos grupos que comparten al menos la mitad de sus notas (`EDITOR_REUSO=0.5`, 20/12).
 - **Fichas del hecho:** `agrupador/fichas.py`, con Gemma en Cloudflare: las notas de los últimos 8 días, hasta 600 neuronas por vuelta.
 - **Memoria:** `estado/editor_cache.json` (hasta 20.000 respuestas) y `estado/fichas.json`, en la rama `publicado`. «Procesar» las lee de la publicación anterior y las vuelve a publicar.
-- **Parámetros:** `PARAMS` de `agrupador/agrupar.py` (variante 24a).
+- **Parámetros:** `PARAMS` de `agrupador/agrupar.py` (variante 24a). Desde el 22/12 (vuelta 004, D-080, en prueba): `ventana_temas_dias` (3: los temas se arman con los últimos 3 días; la búsqueda y los avisos siguen con 7) y `vigencia` (1: Hoy se ordena por la vigencia de `agrupador/vigencia.py`; 0, por las notas del día de calendario, como antes). La app, `cadena.py`, el titulador y el paso «Notas de las historias visibles» de `procesar.yml` toman las 12 primeras de `hoy.historias` sin reordenar.
 - **Volver atrás:** `EDITOR_PROVEEDOR: cloudflare` (juez en Gemma) o `"editor": 0` en `PARAMS` (solo palabras).
 
 ## Titulador
@@ -91,8 +91,9 @@ Se lanzan a mano o con un push, y no cambian la app. Gastan cupo de Cloudflare o
 |---|---|---|
 | `informado/config/fuentes.yaml` | Diarios, feeds, portadas, `excluir_titulos`, `excluir_secciones`, `servicio_sin_tema`, `clima_argentina` y `clima_exterior` | Recolector (el de `informado-recolector` la lee de acá hasta el paso 5) y agrupador |
 | `informado/config/temas.yaml` | Palabras de cada sección, `palabras_otros` y `secciones_otros` | Clasificador (el de procesamiento la lee de acá hasta el paso 5) |
-| `agrupador/agrupar.py` (procesamiento) | `PARAMS` (variante 24a: unión por promedio, fichas y juez), `OTRA_CORTE`, `NO_AFECTA`, `AFECTA_TRANSITO` y `SERVICIOS` | Agrupador y avisos |
+| `agrupador/agrupar.py` (procesamiento) | `PARAMS` (variante 24a: unión por promedio, fichas y juez; desde el 22/12, `ventana_temas_dias` y `vigencia`), `OTRA_CORTE`, `NO_AFECTA`, `AFECTA_TRANSITO` y `SERVICIOS` | Agrupador y avisos |
 | `agrupador/historias.py` (procesamiento) | `NO_ROTULO` | Rótulos |
+| `agrupador/vigencia.py` (procesamiento, 22/12) | `VIDA_MEDIA_H` (24), `FACTOR_ACONTECIDO` (0,5), `MIN_DIARIOS_FECHA` (3) y `ENTRA_H` (48) | Orden de Hoy |
 | `informado-servicios/config/servicios.yaml` | Calendario del INDEC | Inflación |
 
 ## Alarmas

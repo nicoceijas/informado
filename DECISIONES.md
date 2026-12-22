@@ -21,6 +21,18 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-080 · 22/12/2026 · Informado habla de ahora: temas de 3 días y lo que ya aconteció pesa menos
+**Pregunta:** cómo se ordena Hoy. Hasta ahora, por cantidad de notas del día de calendario: mide volumen, no vigencia. El 21/12 a las 23:11 la despedida de Tevez, que ya había pasado, estaba 2.ª, y el Presupuesto, que se votaba al día siguiente, 20.ª; a medianoche la cuenta vuelve a cero (el 22/12 a las 00:12, Hoy tenía 4 temas).
+**Opciones:** dejar el orden por volumen; ordenar por vigencia con la ventana de 7 días; ordenar por vigencia y armar los temas con 3 días; lo mismo con 4 días (Nico, en el chat: casi igual que 3).
+**Criterio:** Informado habla de ahora mismo, de lo que pasa en un rato y del futuro; lo que ya pasó, si importa, vuelve en forma de otra cosa. Por eso la herramienta le resta peso a lo que ya aconteció, en el cálculo del orden y no en la pantalla. Los 7 días venían de la vista de la semana, que ya se decidió sacar (11/12), y chocaban con otra regla: el agrupador no une notas con más de 72 horas de diferencia. Con 3 días, los dos números son el mismo. En las pruebas de Nico (sin IA, cinco momentos), las notas de tapa que quedan entre los 12 primeros temas pasan de 60 a 92 de 193.
+**Decisión:** (chat del Proyecto, 22/12, Nico)
+- **Los temas se arman con los últimos 3 días**, no con 7. La búsqueda y los avisos de «Antes de salir» siguen mirando 7 días.
+- **Lo que ya aconteció pesa menos (la vigencia):** de cada diario cuenta una nota por día, la que más pesa (0,25 + jerarquía); cada 24 horas una nota pesa la mitad; si al menos 3 diarios nombran una fecha que ya pasó y ninguna fecha de hoy o futura llega a 3, la historia pesa la mitad. Hoy se ordena por vigencia y entran las historias con alguna nota en las últimas 48 horas. Sin premio para los hechos futuros.
+- **Esta vuelta va antes que la de diseño.** Cambia el orden de D-063: primero la vuelta 004, después se cierra la de diseño.
+- Reemplaza dos reglas de vigencia del 11/12 (`ARQUITECTURA.md`, sección 6): medir con las últimas 24 horas (ahora el peso baja de a poco) y no contar las notas de un hecho que ya pasó (ahora el tema entero pesa la mitad). Las demás siguen pendientes.
+**Estado:** en prueba.
+**Relacionado:** vuelta 004 (`vueltas/004-informado-habla-de-ahora.md`), D-063.
+
 ### D-079 · 22/12/2026 · Sin antetítulo
 **Pregunta:** si el slide del tema lleva arriba del título una línea fija con el hecho central (pedido de Nico del 2/12).
 **Opciones:** el hecho central, el rótulo automático del tema o ninguna línea.

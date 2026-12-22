@@ -321,3 +321,15 @@ def test_consumir_titulos(tmp_path, monkeypatch):
     assert correr(bueno) == "igual"
     assert correr({**bueno, "generado": "2026-12-04T21:00:00+00:00"}).startswith("rechazado")
     assert correr({k: v for k, v in bueno.items() if k != "titulos"}).startswith("rechazado")
+
+
+def test_cadena_toma_las_12_primeras_de_hoy_sin_reordenar():
+    # 22/12 (D-080): hoy.historias ya viene ordenado por vigencia; la cadena, como la app, no reordena.
+    from informado import cadena as c
+    temas = [{"id": f"t{k}", "notas": [{"id": f"n{k}", "diario": "perfil" if k == 12 else "clarin"}]} for k in range(13)]
+    # t12 es la 13.ª de hoy.historias, aunque tenga más notas de hoy y mejor puesto que todas.
+    historias = [{"id": f"t{k}", "temas": [f"t{k}"], "hoy": k, "puesto": 13 - k} for k in range(13)]
+    actual = {"temas": temas, "historias": historias, "hoy": {"historias": [f"t{k}" for k in range(13)]},
+              "semana": {"propuestos": []}}
+    v = c.visibilidad(actual, [])
+    assert v["en_hoy"] == 12 and v["por_diario"]["clarin"]["hoy"] == 12 and v["por_diario"]["perfil"]["hoy"] == 0
