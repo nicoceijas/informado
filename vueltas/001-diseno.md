@@ -35,8 +35,7 @@
 - **Resultado:** <números>
 - **Decisión:** seguir · cambiar · abandonar · pasar a producción → entrada en `DECISIONES.md`, si hubo decisión
 - **Costo real:** <tiempo y cupo usados>
-- **Errores:** <qué falló, quién lo cometió (la IA, Nico o el sistema) y qué control lo habría evitado (D-056)>
+- **Errores** (qué falló, quién lo cometió y qué control lo habría evitado, D-056):
   - 21/12 · la IA · Le dijo a Nico que había anotado una decisión (la cifra) sin haberla escrito. Control: anotar y commitear antes de decir que algo está anotado.
   - 21/12 · la IA · Puso a ojo alturas distintas al campo de imagen según el contenido (300 y 320 px). Control: revisar cada maqueta contra las medidas del sistema antes de mostrarla.
-- **Errores (plantilla):** <qué falló, quién lo cometió (la IA, Nico o el sistema) y qué control lo habría evitado (D-056)>
 - **Registro:** <entradas de `BITACORA.md` y pull requests>
