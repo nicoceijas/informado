@@ -14,6 +14,7 @@
 ## Vuelta abierta
 
 - **Vuelta 001 · Diseño: el slide de cada tema** (D-063, `vueltas/001-diseno.md`). Nico aprobó la ficha el 21/12. Va hasta el 26/12 y no usa cupo de modelos. El 21/12 se contaron los casos de H y del antetítulo (`vueltas/001-diseno-casos.md`), y faltan las maquetas.
+- **Vuelta 002 · Diseño: el logo y la animación de entrada** (`vueltas/002-logo-entrada.md`, rama `vuelta-002-logo`). Nico aprobó la ficha el 21/12. Va hasta el 28/12 y no usa cupo de modelos. Son tres direcciones que salen de la gótica y la imprenta, sin la línea de pulso.
 - Las pruebas del núcleo se cierran con lo que hay, en otra sesión de Nico.
 
 ## Lo próximo
