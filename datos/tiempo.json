@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-22T04:03:46-03:00",
+ "actualizado": "2026-12-22T12:58:21-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 21.6,
-   "estado": "Tormentas con granizo",
-   "hora": "2026-12-22T04:00:00-03:00",
+   "temp": 28.9,
+   "estado": "Despejado",
+   "hora": "2026-12-22T12:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 21.4,
-   "max": 27.8,
-   "fuente_minmax": "Open-Meteo",
+   "min": 18.9,
+   "max": 31.6,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-23",
-     "estado": "Llovizna",
-     "min": 23.2,
-     "max": 30.8,
-     "lluvia": 71
+     "estado": "Chaparrones",
+     "min": 23.8,
+     "max": 31.9,
+     "lluvia": 65
     },
     {
      "fecha": "2026-12-24",
-     "estado": "Tormentas",
-     "min": 22.2,
-     "max": 28.0,
-     "lluvia": 41
+     "estado": "Tormentas con granizo",
+     "min": 22.1,
+     "max": 27.8,
+     "lluvia": 43
     },
     {
      "fecha": "2026-12-25",
      "estado": "Tormentas",
-     "min": 20.9,
-     "max": 27.7,
-     "lluvia": 65
+     "min": 21.3,
+     "max": 27.6,
+     "lluvia": 63
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,43 +41,40 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 20.8,
-   "estado": "Llovizna",
-   "hora": "2026-12-22T04:00:00-03:00",
+   "temp": 32.9,
+   "estado": "Parcialmente nublado",
+   "hora": "2026-12-22T12:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 20.6,
-   "max": 30.8,
-   "fuente_minmax": "Open-Meteo",
+   "min": 18.9,
+   "max": 30.1,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-23",
-     "estado": "Tormentas",
-     "min": 22.3,
-     "max": 31.7,
-     "lluvia": 51
+     "estado": "Llovizna",
+     "min": 22.4,
+     "max": 32.2,
+     "lluvia": 69
     },
     {
      "fecha": "2026-12-24",
-     "estado": "Tormentas",
-     "min": 21.1,
-     "max": 32.6,
-     "lluvia": 44
+     "estado": "Tormentas con granizo",
+     "min": 21.4,
+     "max": 31.3,
+     "lluvia": 37
     },
     {
      "fecha": "2026-12-25",
      "estado": "Chaparrones",
-     "min": 18.4,
+     "min": 20.1,
      "max": 28.6,
-     "lluvia": 57
+     "lluvia": 59
     }
    ],
    "fuente_pronostico": "Open-Meteo",
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [],
- "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  22/DIC/2026 00Hs.        21.8        12 |  19         1.4 \r\n  22/DIC/2026 03Hs.        19.7       205 |   5         0.0 \r\n  22/DIC/2026 06Hs.        19.8         9 |   6         0.0 \r\n  22/DIC/2026 09Hs.        24.2        55 |   6         0.0 \r\n  22/DIC/2026 12Hs.        26.6        91 |   9         0.0 \r\n  22/DIC/2026 15Hs.        31.7        28 |  11         0.0 \r\n  22/DIC/2026 18Hs.        25.3       358 |  22         0.7 \r\n  22/DIC/2026 21Hs.        18.8       179 |   9        20.0 \r\n  23/DIC/2026 00H"
- }
+ "errores": []
 }
