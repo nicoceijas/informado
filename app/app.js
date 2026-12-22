@@ -1,7 +1,7 @@
 /* Informado · app del celular. Sin dependencias.
  * Lee datos/actual.json (generado cada 2 h por GitHub Actions).
  * Pantallas: Hoy (clima, «Antes de salir» y la agenda de las 24 horas), Semana (historias de 7 días) y Guardadas.
- * Lo que hace el usuario (sacar, sumar, unir, renombrar, fijar, guardar, reportes sin enviar) vive en este dispositivo (localStorage).
+ * Lo que hace el usuario (sacar, sumar, renombrar, fijar, guardar, reportes sin enviar) vive en este dispositivo (localStorage).
  * Diseño G3 aprobado por Nico el 27/11 (paleta propia, líneas negras, caja «Antes de salir», botón de compartir).
  */
 'use strict';
@@ -10,7 +10,7 @@ const DIAS_CORTOS = ['D','L','M','M','J','V','S'];
 const DIAS_LARGOS = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 let D = null;            // datos del servidor
 let NOTA = {};           // notas por id
-let HS = [];             // historias (con las uniones del usuario aplicadas), por puesto
+let HS = [];             // historias, por puesto
 let H = {};              // historias por id
 let DE_TEMA = {};        // id de tema -> historia que lo contiene
 let TEMA_DE_NOTA = {};   // id de nota -> id de tema
@@ -49,7 +49,7 @@ async function cargarServicios(repintar = true) {
 }
 setInterval(() => { cargarTiempo(); cargarServicios(); }, 5 * 60000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && D) { cargarTiempo(); cargarServicios(); } });
-const ui = {filtro: null, filtroHoy: null, vistaTema: 'historia', afuera: false, renombrando: false, uniendo: false};
+const ui = {filtro: null, filtroHoy: null, vistaTema: 'historia', afuera: false, renombrando: false};
 const app = document.getElementById('app');
 
 /* ---------- utilidades ---------- */
@@ -77,7 +77,6 @@ const ICONO = {
   clima: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.3 2A3 3 0 0 0 7 18z"/></svg>',
   pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l-1 6 4 4H6l4-4z"/><path d="M12 13v8"/></svg>',
   lapiz: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/></svg>',
-  unir: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h8M8 17h8M18 7v10"/><circle cx="6" cy="7" r="2"/><circle cx="6" cy="17" r="2"/></svg>',
   diario: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>',
   tapa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
   info: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg>',
@@ -89,7 +88,6 @@ const ICONO = {
 const claveCur = () => 'cur:' + D.semana.hasta;
 function cur() { return leer(claveCur(), {quitados: [], sumados: [], propios: [], confirmada: null}); }
 function setCur(c) { guardar(claveCur(), c); }
-const uniones = () => leer('uniones', []);            // [[idTemaA, idTemaB], …]
 const nombres = () => leer('nombres', {});            // idTema -> nombre puesto por el usuario
 const fijadas = () => leer('fijadas', {});            // idNota -> fecha
 const guardadas = () => leer('guardadas', {notas: {}, temas: {}});
@@ -201,34 +199,13 @@ function vistaTitulos() {
   <p class="aviso">Solo se ve en modo Nico. Las marcas quedan en este celular hasta que las enviás; se vuelve a pedir la marca cuando el título se rehace. Todos los títulos generados, con el rótulo al lado, quedan en <a class="link" href="https://github.com/nicoceijas/informado-titulos/tree/main/registro" target="_blank" rel="noopener">el registro ↗</a>.</p>`;
 }
 
-/* ---------- historias con las uniones del usuario ---------- */
+/* ---------- historias ---------- */
 function prepararHistorias() {
   NOTA = {}; TEMA_DE_NOTA = {};
   D.temas.forEach(t => t.notas.forEach(n => { NOTA[n.id] = n; TEMA_DE_NOTA[n.id] = t.id; }));
-  const base = D.historias.map(h => ({...h, mano: false}));
-  const padre = base.map((_, i) => i);
-  const raiz = i => { while (padre[i] !== i) { padre[i] = padre[padre[i]]; i = padre[i]; } return i; };
-  const indice = {};
-  base.forEach((h, i) => h.temas.forEach(t => { indice[t] = i; }));
-  uniones().forEach(([a, b]) => { if (indice[a] !== undefined && indice[b] !== undefined) padre[raiz(indice[a])] = raiz(indice[b]); });
-  const grupos = {};
-  base.forEach((h, i) => (grupos[raiz(i)] = grupos[raiz(i)] || []).push(h));
-  HS = Object.values(grupos).map(g => g.length === 1 ? g[0] : fusionar(g)).sort((a, b) => a.puesto - b.puesto);
+  HS = D.historias.map(h => ({...h})).sort((a, b) => a.puesto - b.puesto);
   H = {}; DE_TEMA = {};
   HS.forEach(h => { H[h.id] = h; h.temas.forEach(t => { DE_TEMA[t] = h; }); });
-}
-function fusionar(g) {
-  g.sort((a, b) => a.puesto - b.puesto);
-  const p = g[0], dias = {};
-  g.forEach(h => h.feed.forEach(d => { (dias[d.dia] = dias[d.dia] || []).push(...d.eventos); }));
-  const feed = Object.keys(dias).sort().reverse().map(dia => ({dia, eventos: dias[dia].sort((a, b) => b.fecha.localeCompare(a.fecha))}));
-  const diarios = new Set();
-  g.forEach(h => h.temas.forEach(t => { const tm = D.temas.find(x => x.id === t); if (tm) tm.diarios.forEach(d => diarios.add(d)); }));
-  const porDia = p.dias.map((_, k) => g.reduce((s, h) => s + h.dias[k], 0));
-  return {...p, mano: true, temas: g.flatMap(h => h.temas), feed, ultimo: feed[0].eventos[0].titulo,
-    n_diarios: diarios.size, n_notas: g.reduce((s, h) => s + h.n_notas, 0), dias: porDia, n_dias: porDia.filter(Boolean).length,
-    hoy: g.reduce((s, h) => s + h.hoy, 0), desde: g.map(h => h.desde).sort()[0],
-    convergencia: Math.max(...g.map(h => h.convergencia)), jerarquia: Math.max(...g.map(h => h.jerarquia)), tapas: Math.max(...g.map(h => h.tapas))};
 }
 
 /* ---------- piezas ---------- */
@@ -248,7 +225,7 @@ const banderaTitulo = h => `<button class="ib" data-reportar-titulo="${h.id}" ar
 const num = h => `<span class="num" aria-label="Puesto ${h.puesto} de la semana">${h.puesto}</span>`;
 const ultimaFecha = h => (h.feed[0] && h.feed[0].eventos[0] && h.feed[0].eventos[0].fecha) || D.generado;
 function filaHistoria(h, {hora = false, conHoy = false, conNum = true, barras = true, bajada = null, boton = ''} = {}) {
-  return `<div class="fila"><a href="#tema/${h.id}"><span class="sup">${conNum ? num(h) : ''}${hora ? `<span>${esc(horaCorta(ultimaFecha(h)))}</span>` : ''}${cap(h)}${h.mano ? '<span class="mano">Unido a mano</span>' : ''}</span>
+  return `<div class="fila"><a href="#tema/${h.id}"><span class="sup">${conNum ? num(h) : ''}${hora ? `<span>${esc(horaCorta(ultimaFecha(h)))}</span>` : ''}${cap(h)}</span>
     <span class="rot">${esc(nombre(h))}</span>${lineaAuto(h)}<span class="baj">${esc(bajada ?? h.ultimo)}</span>${senales(h, conHoy)}${barras ? barritas(h) : ''}</a>
     ${boton}<span class="acc-fila">${boton ? '' : flecha()}${banderaTitulo(h)}</span></div>`;
 }
@@ -474,7 +451,6 @@ function vistaHistoria(id) {
     ? `<div class="renombrar"><input id="nuevo-nombre" type="text" value="${esc(nombre(h))}" aria-label="Nombre del tema"><button class="btn" data-guardar-nombre>Listo</button></div>
        <p class="meta" style="margin:0 0 6px">El nombre queda en este celular. Automático: «${esc(h.titulo)}»${nombre(h) !== h.titulo ? ' · <button class="como" data-nombre-auto style="padding:0">volver al automático</button>' : ''}</p>`
     : `<div class="tt"><h1>${esc(nombre(h))}</h1><button class="lapiz" data-renombrar aria-label="Cambiar el nombre del tema">${ICONO.lapiz}</button><button class="compartir" data-compartir-tema="${h.id}" aria-label="Compartir este tema">${ICONO.compartir}</button><button class="flag" data-reportar-titulo="${h.id}" aria-label="Reportar un error en el nombre de este tema">${ICONO.bandera}</button></div>${lineaAuto(h, 'p')}${marcasHTML(h)}`;
-  const opciones = ui.uniendo ? HS.filter(x => x.id !== h.id).slice(0, 40) : [];
   const porDiario = {}; notas.forEach(n => { (porDiario[n.diario] = porDiario[n.diario] || []).push(n); });
   const faltan = Object.keys(D.diarios).filter(k => D.diarios[k].activo !== false && !porDiario[k]);
   const cuerpo = ui.vistaTema === 'diarios'
@@ -483,26 +459,17 @@ function vistaHistoria(id) {
     : h.feed.map(dia => { const ns = [...new Set(dia.eventos.flatMap(e => e.notas))].map(i => NOTA[i]).filter(Boolean).sort((a, b) => b.fecha.localeCompare(a.fecha));
         return `<div class="dia">${esc(etiquetaDia(dia.dia))}<span>${plural(ns.length, 'nota', 'notas')}</span></div><div class="caja">${ns.map(n => notaHistoria(n, false)).join('')}</div>`; }).join('');
   app.innerHTML = `<a class="volver" href="javascript:history.back()">${ICONO.atras}Volver</a>
-  <div>${cap(h)}${h.mano ? ` <span class="mano">Unido a mano · ${h.temas.length} temas</span> <button class="como" data-separar style="padding:0 4px">deshacer</button>` : ''}</div>
+  <div>${cap(h)}</div>
   ${titulo}
   <p class="bj"><small>Lo último</small>${esc(h.ultimo)}</p>${senales(h, true)}
   <div class="acciones"><button class="btn${g ? ' on' : ''}" data-guardar-tema="${h.id}">${ICONO.guardar}${g ? 'Guardado' : 'Guardar'}</button>
-    <button class="btn${ui.uniendo ? ' on' : ''}" data-unir>${ICONO.unir}Unir con otro tema</button>
     <button class="btn" data-semana="${h.id}">${enSemana(h, c) ? `${ICONO.menos}Sacar de mi semana` : `${ICONO.mas}Sumar a mi semana`}</button></div>
-  ${ui.uniendo ? `<section class="unir"><b style="font-size:14px">¿Con qué tema lo unís?</b><input id="buscar-union" type="text" placeholder="Buscar un tema…" autocomplete="off">
-    <div id="opciones-union">${opcionesUnion(opciones, '')}</div></section>` : ''}
   <div class="panel"><h3>Notas por día</h3><div class="grande">${h.dias.map(v => `<div><small>${v || ''}</small><i class="${v ? '' : 'z'}" style="height:${v ? Math.max(4, Math.round(90 * v / m)) : 2}px"></i></div>`).join('')}</div>
     <div class="dias7">${d.map((x, k) => k === 6 ? '<b>Hoy</b>' : `<span>${letra(x)}</span>`).join('')}</div></div>
   <div class="panel"><h3>Quién lo cubrió</h3>${grillaHTML(h)}</div>
   ${pins.length ? `<div class="dia">Fijadas por vos<span></span></div><div class="caja">${pins.map(n => notaHistoria(n, true)).join('')}</div>` : ''}
   <div class="tabs" role="tablist"><button role="tab" data-v="historia" aria-selected="${ui.vistaTema !== 'diarios'}">La historia</button><button role="tab" data-v="diarios" aria-selected="${ui.vistaTema === 'diarios'}">Qué dijo cada diario</button></div>${cuerpo}
   <button class="reportar" data-reportar-tema="${h.id}">${ICONO.bandera}Reportar un error en este tema</button>`;
-}
-function opcionesUnion(lista, texto) {
-  const ws = norm(texto).split(/\s+/).filter(w => w.length > 2);
-  const hits = (ws.length ? HS.filter(x => x.id !== location.hash.split('/')[1] && ws.every(w => norm(nombre(x) + ' ' + x.ultimo + ' ' + x.titulo).includes(w))) : lista).slice(0, 12);
-  return hits.length ? hits.map(x => `<button class="opcion" data-unir-con="${x.id}">${esc(nombre(x))}<small>Nº ${x.puesto} · ${esc(x.seccion_nombre)} · ${esc(x.ultimo).slice(0, 80)}</small></button>`).join('')
-    : '<p class="meta">No hay temas con esas palabras.</p>';
 }
 function vistaGuardado(id) {
   const t = guardadas().temas[id];
@@ -898,17 +865,16 @@ function enviarSemana() {
   const linea = id => { const h = H[id] || DE_TEMA[id]; return h ? `- ${nombre(h)} (Nº ${h.puesto}, ${h.seccion}, id ${h.id})` : `- id ${id}`; };
   const propuestos = listaPropuestos();
   const confirmados = propuestos.filter(i => { const h = DE_TEMA[i]; return h && enSemana(h, c); });
-  const misUniones = uniones(), misNombres = nombres();
+  const misNombres = nombres();
   const cuerpo = [
     `Semana del ${D.semana.desde} al ${D.semana.hasta} · datos generados ${D.generado}`, '',
     `### Confirmados (${confirmados.length} de ${propuestos.length})`, ...confirmados.map(linea), '',
     `### Sacados (${c.quitados.length})`, ...c.quitados.map(linea), '',
     `### Sumados (${c.sumados.length})`, ...c.sumados.map(linea), '',
     `### Temas propios (${c.propios.length})`, ...c.propios.map(p => `- ${p}`), '',
-    `### Uniones hechas a mano (${misUniones.length})`, ...misUniones.map(([a, b]) => `- ${linea(a).slice(2)} + ${linea(b).slice(2)}`), '',
     '### Comentarios', '(opcional: escribí acá lo que quieras)', '',
     '<!-- datos para el calibrador -->', '```json',
-    JSON.stringify({semana: D.semana.hasta, orden: ordenSemana(), propuestos, quitados: c.quitados, sumados: c.sumados, propios: c.propios, uniones: misUniones, nombres: misNombres, confirmada: new Date().toISOString()}), '```',
+    JSON.stringify({semana: D.semana.hasta, orden: ordenSemana(), propuestos, quitados: c.quitados, sumados: c.sumados, propios: c.propios, nombres: misNombres, confirmada: new Date().toISOString()}), '```',
   ].join('\n');
   c.confirmada = new Date().toISOString(); setCur(c);
   const url = `https://github.com/${REPO}/issues/new?labels=curaduria&title=${encodeURIComponent('Curaduría semana ' + D.semana.hasta)}&body=${encodeURIComponent(cuerpo)}`;
@@ -949,13 +915,6 @@ app.addEventListener('click', e => {
     if (v && v !== h.titulo) n[h.id] = v;
     guardar('nombres', n); ui.renombrando = false; toast(v ? 'Nombre guardado' : 'Vuelve el nombre automático'); recargar(); return;
   }
-  if ('unir' in ds) { ui.uniendo = !ui.uniendo; render(); const i = document.getElementById('buscar-union'); if (i) i.focus(); return; }
-  if (ds.unirCon) {
-    const h = H[location.hash.split('/')[1]], otro = H[ds.unirCon];
-    if (h && otro) { guardar('uniones', uniones().concat([[h.id, otro.id]])); ui.uniendo = false; toast('Temas unidos'); prepararHistorias(); location.hash = '#tema/' + DE_TEMA[h.id].id; render(); }
-    return;
-  }
-  if ('separar' in ds) { const h = H[location.hash.split('/')[1]]; guardar('uniones', uniones().filter(([a, b]) => !h.temas.includes(a) && !h.temas.includes(b))); toast('Unión deshecha'); prepararHistorias(); location.hash = '#tema/' + DE_TEMA[h.temas[0]].id; render(); return; }
   if (ds.reportarAviso) { e.preventDefault(); abrirReporte('aviso', ds.reportarAviso); return; }
   if (ds.reportarNota) { abrirReporte('nota', ds.reportarNota); return; }
   if (ds.reportarTema) { abrirReporte('tema', ds.reportarTema); return; }
@@ -983,7 +942,6 @@ app.addEventListener('change', async e => {
 });
 app.addEventListener('input', e => {
   if (e.target.id === 'nuevo-tema') sugerirTemas(e.target.value);
-  if (e.target.id === 'buscar-union') document.getElementById('opciones-union').innerHTML = opcionesUnion(HS.filter(x => x.id !== location.hash.split('/')[1]).slice(0, 40), e.target.value);
 });
 app.addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.id === 'nuevo-tema') { const b = app.querySelector('[data-propio-nuevo]'); if (b) b.click(); }
@@ -995,7 +953,7 @@ function render() {
   const [vista, arg] = (location.hash.slice(1) || 'hoy').split('/');
   // Diseño «Póster» en prueba (4/12, poster.js): si está prendido en este celular, dibuja él.
   if (window.Poster && Poster.activo() && Poster.render(vista, arg)) return;
-  if (vista !== 'tema') { ui.renombrando = false; ui.uniendo = false; }
+  if (vista !== 'tema') ui.renombrando = false;
   const nav = {hoy: 'hoy', antes: 'hoy', semana: 'semana', proximos: 'semana', tema: 'semana', buscar: 'semana', guardadas: 'guardadas', reportes: 'guardadas', titulos: 'guardadas'}[vista] || 'hoy';
   document.querySelectorAll('.barra a').forEach(a => { if (a.dataset.vista === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   // Direcciones viejas (Temas, Armá, modo lectura) llevan a la Semana.
@@ -1011,7 +969,7 @@ function render() {
   else vistaHoy();
   actualizarPildora();
 }
-window.addEventListener('hashchange', () => { ui.renombrando = false; ui.uniendo = false; cerrarHoja(); render(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { ui.renombrando = false; cerrarHoja(); render(); window.scrollTo(0, 0); });
 
 async function iniciar() {
   // Modo Nico por enlace: …/informado/?soy=nico lo prende y ?soy=otro lo apaga (también: 5 toques en «Guardadas»).

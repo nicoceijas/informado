@@ -35,7 +35,6 @@ h3::after{content:"";flex:1;height:2px;background:var(--tinta)}
 .fila .sup{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13.5px;color:var(--mute);margin-bottom:5px}
 .num{display:inline-grid;place-items:center;min-width:26px;height:26px;background:var(--tinta);color:var(--bg);font:800 13px Montserrat;padding:0 6px}
 .sec{display:inline-block;font:700 11.5px/1.6 Montserrat;text-transform:uppercase;letter-spacing:.05em;padding:0 7px;background:var(--s,var(--s-otros));color:var(--t,var(--t-otros))}
-.mano{display:inline-block;font:700 11.5px/1.6 Montserrat;padding:0 7px;border:1px solid var(--tinta)}
 .fila .rot{display:block;font:700 18.5px/1.25 Montserrat;text-wrap:balance}
 .fila .baj{display:block;color:var(--mute);font-size:15px;line-height:1.45;margin-top:3px}
 .senales{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:13.5px;color:var(--mute);margin-top:8px}
@@ -198,10 +197,6 @@ body.con-pildora .toast{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 .reportar{display:inline-flex;align-items:center;gap:8px;border:0;background:none;color:var(--fg);font:600 14.5px Montserrat;margin:18px 0 0;min-height:44px;padding:0}
 .renombrar{display:flex;gap:8px;margin:8px 0}
 .renombrar input{flex:1;min-width:0;border:2px solid var(--tinta);background:var(--sup);color:var(--fg);font:700 18px Montserrat;padding:10px}
-.unir{border:2px solid var(--tinta);background:var(--sup);padding:14px;margin-top:12px;display:grid;gap:8px}
-.unir input{border:2px solid var(--tinta);background:var(--bg);color:var(--fg);font:500 16px Montserrat;padding:10px}
-.unir .opcion{text-align:left;border:0;border-top:1px solid var(--tinta);background:none;padding:10px 0;font:700 15px Montserrat}
-.unir .opcion small{display:block;font-weight:400;color:var(--mute);font-size:13px}
 .ind a{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 14px;border-top:1px solid var(--tinta);text-decoration:none}
 .ind a:first-child{border-top:0}
 .ind b{font:800 20px Montserrat;font-variant-numeric:tabular-nums;white-space:nowrap}
