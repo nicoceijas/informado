@@ -20,7 +20,7 @@
  *
  * Pantallas (por dirección, así el botón «atrás» del celular funciona):
  *   #hoy        historias: apertura con el tiempo de lectura, Tu día, los temas de hoy y cierre
- *   #todos      «Todos los temas de hoy» (también «20 min · A fondo»): filtro por sección, «Lo que casi nadie contó» y accesos
+ *   #todos      «Todos los temas de hoy» (también «20 min · A fondo»): filtro por sección y accesos
  *   #semana · #guardadas · #buscar · #ajustes   vistas de lista
  *   #tema/ID    hoja «Leer más» encima de lo que se estaba viendo
  *   #antes      hoja «Antes de salir» (avisos de hoy y mañana, lo que viene, alerta del SMN y los números)
@@ -128,19 +128,12 @@
   const estadoCorto = s => String(s).replace(/ (\d+)\/\d+$/, ' $1');
   const ahora = () => horaCorta(new Date().toISOString());
   function tema(id) { return H[id] || DE_TEMA[id] || null; }
-  let TEMA_ID = null;
-  const temaDatos = id => { if (!TEMA_ID) { TEMA_ID = {}; D.temas.forEach(t => { TEMA_ID[t.id] = t; }); } return TEMA_ID[id]; };
 
   // Los temas de hoy, en el mismo orden que la pantalla Hoy del diseño actual.
   function agendaHoy() {
     const vistos = new Set();
     return (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id))
       .sort((a, b) => b.hoy - a.hoy || a.puesto - b.puesto).slice(0, 12);
-  }
-  // «Lo que casi nadie contó»: temas de hoy que publicaron solo 2 diarios y que no están entre los de hoy.
-  function pocoHoy() {
-    const ag = new Set(agendaHoy().map(h => h.id));
-    return (D.hoy.temas || []).map(temaDatos).filter(t => t && t.diarios.length === 2 && !(DE_TEMA[t.id] && ag.has(DE_TEMA[t.id].id)));
   }
   // En los nombres automáticos («Lula, cumbre y Mercosur») cada término va en negrita; los títulos del titulador, tal cual.
   function marcas(txt) {
@@ -429,16 +422,10 @@
     base().innerHTML = `<div class="pant p-panel">${cabPanel(conAtras)}<div class="p-scroll">${html}</div></div>`;
     pintarBarraDelSistema(papel());
   }
-  function itemPoco(t) {
-    const h = DE_TEMA[t.id];
-    const cab = `<span class="eti">${esc(D.secciones[t.seccion] || t.seccion_nombre || '')}</span><span class="p-t">${esc(t.titulo)}</span>`;
-    return h ? `<li><button data-acc="ir" data-a="#tema/${h.id}">${cab}</button></li>`
-      : `<li><a href="${esc((t.notas[0] || {}).url || '#')}" target="_blank" rel="noopener">${cab}</a></li>`;
-  }
   function pintarTodos() {
     const ag = agendaHoy(), secs = Object.keys(D.secciones).filter(s => ag.some(h => h.seccion === s));
     if (st.filtro && !secs.includes(st.filtro)) st.filtro = null;
-    const l = ag.filter(h => !st.filtro || h.seccion === st.filtro), poco = pocoHoy().slice(0, 6);
+    const l = ag.filter(h => !st.filtro || h.seccion === st.filtro);
     const filtros = [['', 'Todo'], ...secs.map(s => [s, D.secciones[s]])].map(([k, n]) => `<button class="ch" data-acc="filtro" data-f="${k}" aria-pressed="${(st.filtro || '') === k}">${esc(n)}</button>`).join('');
     const reps = esNico() ? recibidos().filter(r => r.estado === 'nuevo').length + pendientes().length : pendientes().length;
     const nc = avisosCerca().length;
@@ -446,8 +433,6 @@
       <section class="p-sec">${tituloPanel('Todos los temas de hoy', `${esc(fechaMedia(D.hoy.fecha))} · ${plural(l.length, 'tema', 'temas')} · actualizado ${esc(horaCorta(D.generado))}`)}
         ${secs.length > 1 ? `<div class="filtros" role="group" aria-label="Filtrar por sección">${filtros}</div>` : ''}
         ${l.length ? `<ol class="lista">${l.map(h => filaTema(h, String(ag.indexOf(h) + 1).padStart(2, '0'), false)).join('')}</ol>` : '<p class="vacio-p">Todavía no hay temas cubiertos por dos o más diarios hoy.</p>'}</section>
-      ${poco.length ? `<section class="p-sec doble-arriba"><h2>Lo que casi nadie contó</h2><p class="p-expl">Temas de hoy que publicaron solo 2 de los ${activos()} diarios.</p>
-        <ul class="poco">${poco.map(itemPoco).join('')}</ul></section>` : ''}
       <nav class="accesos" aria-label="Más secciones">${[
         ['#antes', 'Antes de salir', nc ? `Hoy y mañana: ${plural(nc, 'aviso', 'avisos')}` : 'Hoy y mañana: nada anunciado'],
         ['#guardadas', 'Guardadas', 'Temas y notas que guardaste'],
