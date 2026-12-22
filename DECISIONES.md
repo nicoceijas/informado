@@ -21,6 +21,13 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-069 · 21/12/2026 · Las fotos van teñidas con dos tintas
+**Pregunta:** qué mapa de color se usa para las fotos del campo de imagen (lámina B0 del lienzo).
+**Opciones:** solo azul; dos tintas (azul profundo, azul, rosa y papel); rosa suave.
+**Decisión:** «Definitivamente es 2 tintas» (Nico). El banco de imágenes queda para otra vuelta (`PENDIENTES.md`, punto 4).
+**Estado:** vigente.
+**Relacionado:** D-068, vuelta 001.
+
 ### D-068 · 21/12/2026 · El campo de imagen va a sangre
 **Pregunta:** si el campo de imagen del slide del tema va con márgenes (I2, I3) o a sangre (I4, I5).
 **Decisión:** a sangre: va de borde a borde y desde arriba de todo, con la barra de progreso encima, sobre una capa oscura (Nico: «I4 e I5 están bien»). El pie de foto va dentro de la foto, para que no corra el texto. Fundamento: Müller-Brockmann (las ilustraciones a sangre, combinadas con texto con márgenes, hacen la página más generosa) y Refactoring UI, p. 202 (contraste parejo para el texto sobre una imagen).

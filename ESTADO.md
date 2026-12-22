@@ -22,8 +22,9 @@ Lo primero de `PENDIENTES.md`:
 1. Vuelta de diseño.
 2. Cerrar las pruebas del núcleo con lo que hay.
 3. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
-4. Cuenta de Cloudflare para pruebas (la crea Nico).
-5. Nico usa la app un tiempo para evaluar si cumple con `PRODUCTO.md`.
+4. Vuelta del banco de imágenes en duotono de dos tintas.
+5. Vuelta del logo y la animación de entrada (`prompt-logo-entrada.md`).
+6. Cuenta de Cloudflare para pruebas (la crea Nico).
 
 ## Alarmas y reportes
 

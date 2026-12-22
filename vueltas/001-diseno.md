@@ -4,11 +4,11 @@
 
 ## Al abrir (se escribe antes de empezar)
 
-- **Riesgo que baja:** que el slide de un tema no deje entender de un vistazo de qué se trata y qué hay de nuevo. Si pasa eso, el período de uso de Nico (D-063, punto 11 de `PENDIENTES.md`) mide un diseño con huecos conocidos y no si Informado cumple con `PRODUCTO.md` («me siento informado»). Los cuatro puntos que D-053 pasó a esta vuelta son de ese slide:
+- **Riesgo que baja:** que el slide de un tema no deje entender de un vistazo de qué se trata y qué hay de nuevo. Si pasa eso, el período de uso de Nico (D-063, punto 13 de `PENDIENTES.md`) mide un diseño con huecos conocidos y no si Informado cumple con `PRODUCTO.md` («me siento informado»). Los cuatro puntos que D-053 pasó a esta vuelta son de ese slide:
   - **H:** la nota que se muestra debajo del título («Lo último»). Hoy es el hecho más nuevo, aunque sea una pregunta o un *clickbait* («¿Y si sale bien?»).
   - **Antetítulo:** el hecho central, fijo arriba del título, que puede ir cambiando (pedido de Nico del 2/12).
   - **Fusionar temas:** el botón «Unir con otro tema» existe solo en el G3; el Póster no lo tiene. Hay que decidir si queda, dónde, o si alcanza con el motivo «Debería unirse con otro tema» de la banderita.
-  - **O:** temas armados con epígrafes de fotos o títulos cortos sin bajada. El arreglo de fondo es del agrupador y va con «Temas sin hecho» (punto 13). En esta vuelta solo entra cómo se ven en el recorrido.
+  - **O:** temas armados con epígrafes de fotos o títulos cortos sin bajada. El arreglo de fondo es del agrupador y va con «Temas sin hecho» (punto 15). En esta vuelta solo entra cómo se ven en el recorrido.
 - **Por qué ahora:** D-063 pone el diseño primero, y el uso de Nico viene después. Es lo que más se ve y lo más barato: no gasta cupo de modelos.
 - **Apetito:** hasta el 26/12, unas dos sesiones de trabajo · cupo: ninguna neurona de Cloudflare ni pedido a Groq (maquetas y app con los datos ya publicados), solo los tokens de las sesiones de Claude Code · si se pasa, se para y se decide.
   - **Límite:** lo que necesite un dato que hoy no se publica se diseña y se decide en esta vuelta, pero no se implementa. Traer ese dato toca `informado-procesamiento` o el titulador, que lleva su evaluación (`CLAUDE.md` §3), y es otra vuelta. *Corrección del 21/12:* el hecho central sí se publica, en `titulos.json` (`hecho_central`), y la app ya lo descarga.
