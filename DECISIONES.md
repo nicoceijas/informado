@@ -21,6 +21,14 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-076 · 22/12/2026 · Afuera «Fusionar temas»
+**Pregunta:** qué queda de «Unir con otro tema», el botón del G3 que juntaba dos temas en el celular del usuario (punto de la vuelta 001).
+**Opciones:** sacarlo y dejar solo la banderita, dejarlo solo en modo Nico o llevarlo al Póster para todos.
+**Decisión:** «Fusionar temas se va» (Nico). No pasa al Póster y sale también del G3. Queda el motivo «Debería unirse con otro tema» de la banderita, que avisa del error en lugar de taparlo en un solo celular.
+- **Efecto:** las fusiones que alguien haya guardado dejan de aplicarse, y esos temas se ven separados. En el Póster se aplicaban sin que se pudieran deshacer desde ahí.
+**Estado:** vigente.
+**Relacionado:** vuelta 001, D-053.
+
 ### D-075 · 22/12/2026 · Afuera «Lo que casi nadie contó»
 **Pregunta:** qué hacer con el bloque de «Todos los temas de hoy» que listaba hasta 6 temas publicados por solo 2 diarios.
 **Opciones:** solo eliminarlo. Nico no pidió alternativas.

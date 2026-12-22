@@ -11,7 +11,6 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
    - **H:** la nota que se muestra debajo del nombre del tema.
    - **O:** temas armados con epígrafes de fotos.
    - El antetítulo con el hecho central, fijo arriba del título.
-   - Qué queda de «Fusionar temas».
 2. **Cerrar las pruebas del núcleo con lo que hay** (D-063, otra sesión de Nico): la medición del día hábil (`prompt-medir-dia.md`), la regla de títulos con otro día y los reportes del 18/12, entre ellos si el paro de la CGT y el de ATE del 21/12 son una historia o dos (#41 a #47).
 3. **Método de trabajo** (D-050 a D-063): esta reorganización de documentos y el repo privado del método (D-059, hecho: `nicoceijas/metodo`). Después: las skills `/vuelta` y `/cierre` (D-060) y pasar a GitHub los documentos que hoy viven solo en el Proyecto de claude.ai: el borrador de `ESTADO.md`, `DISENO.md`, `HIPOTESIS.md`, `NUEVAS-FUNCIONES.md` y `memoria-agrupador.md` (D-058).
 

@@ -1,6 +1,6 @@
 # Vuelta 003 · Diseño: afuera «Lo que casi nadie contó»
 
-**Abierta el:** 22/12/2026 (pedido de Nico) · **Nivel:** C (`CLAUDE.md` §4) · **Estado:** abierta, falta que Nico la vea y mergee
+**Abierta el:** 22/12/2026 (pedido de Nico) · **Nivel:** C (`CLAUDE.md` §4) · **Estado:** cerrada el 22/12/2026
 
 ## Al abrir
 
@@ -15,7 +15,7 @@
 ## Al cerrar
 
 - **Resultado:** el bloque no aparece en ninguno de los 6 casos probados (estilos A y B, en 360×640, 390×844 y 412×915). Los 12 temas, el filtro y los 4 accesos siguen igual, sin errores de JavaScript. Las 24 pruebas de `tests/` pasan.
-- **Decisión:** D-075. Pasa a producción cuando Nico mergee.
+- **Decisión:** D-075. Pasó a producción el 22/12, cuando Nico mergeó el pull request #94.
 - **Costo real:** una sesión, sin cupo de modelos.
 - **Errores:** ninguno hasta ahora.
-- **Registro:** `BITACORA.md` del 22/12.
+- **Registro:** `BITACORA.md` del 22/12 y pull request #94.
