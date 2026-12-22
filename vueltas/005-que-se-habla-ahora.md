@@ -51,4 +51,4 @@
   - Cuando dos historias se fusionaban en la hora siguiente, la medida 1 le daba todo el crédito a una sola (Claude). Se vio revisando a mano una historia con 0, y se corrigió antes de medir las variantes. El control que lo habría evitado: revisar a mano un caso raro de cada medida antes de compararlas.
   - Una comprobación de la memoria del *stemmer* pasó una ruta relativa y perdió los ids anteriores (Claude). Se repitió con las mismas entradas y salió idéntica.
   - El prompt da posiciones de la corrida publicada, con juez: sin IA, los casos caen en otros puestos (la CGT 18.ª en lugar de 4.ª). No es un error, pero los casos se miden sobre otros grupos.
-- **Registro:** `BITACORA.md` del 22/12 · `informado-procesamiento`, rama `vuelta-005-medicion` (pull request contra `pruebas-nucleo`) · `informado`, rama `vuelta-005-que-se-habla-ahora`.
+- **Registro:** `BITACORA.md` del 22/12 · `informado-procesamiento`, rama `vuelta-005-medicion` (`informado-procesamiento#9`, contra `pruebas-nucleo`) · `informado`, rama `vuelta-005-que-se-habla-ahora` (#100).
