@@ -24,7 +24,7 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 ### D-066 · 21/12/2026 · «Leer más»: acciones en una barra abajo y la lista solo con títulos
 **Pregunta:** cómo queda «Leer más» sin la semana ni «Cómo siguió» (D-064).
 **Opciones:** L1 (acciones de texto arriba y cada nota con su bajada y su banderita) o L2 (Guardar, Compartir y Reportar en una barra fija abajo y la lista solo con títulos).
-**Decisión:** L2 (Nico). Como las notas ya no tienen banderita, para reportar una nota se toca «Reportar» en la barra, se elige qué está mal (el título, el tema o una nota) y, si es una nota, cuál. Maquetas E3 y E4, para que Nico las revise.
+**Decisión:** L2 (Nico). Como las notas ya no tienen banderita, para reportar una nota se toca «Reportar» en la barra, se elige qué está mal (el título, el tema o una nota) y, si es una nota, cuál. Maquetas E3 y E4: «Muy útil» (Nico, 21/12).
 **Estado:** vigente.
 **Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
 
@@ -39,6 +39,8 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 - Debajo del título va lo último (T2), sin bajada.
 - El sello va solo cuando el hecho es nuevo («Hecho nuevo · hora»). El de «Sigue · desde el …» no sirve.
 - Guardar y Compartir van como íconos al lado de «Leer más».
+- El sello sale desde que cambia el título hasta el final del día, con la hora del cambio (Nico, 21/12).
+- El estilo A no se trabaja: «No trabajemos sobre algo que no estamos usando» (Nico, 21/12).
 - En la maqueta E1, la etiqueta de lo último pasó de «Lo nuevo», en carmesí, a «Lo último», en tinta, para que el carmesí quede solo en el sello. Falta que Nico lo vea.
 **Estado:** vigente.
 **Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
