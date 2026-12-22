@@ -1,6 +1,6 @@
 # Informado · Arquitectura
 
-**Aprobado por Nico el 11/12/2026. Actualizado el 20/12** con el núcleo del agrupador (sección 6: freno por sección y por país, significado como filtro, juez de historias y memoria del juez por notas; `informado-procesamiento` #7), el 18/12 con la frecuencia por franjas horarias (sección 1) y, el 17/12, con lo que entró a producción entre el 15 y el 17/12: el juez LLM del agrupador (Qwen en Groq, con Gemma en Cloudflare de respaldo), las fichas del hecho, la memoria del juez en la rama `publicado`, la regla de títulos por hecho nuevo con el tope de 12 historias de Hoy, y los servicios de modelos con sus cupos. El detalle de las pruebas está en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`). Nico revisa los cambios.
+**Aprobado por Nico el 11/12/2026. Actualizado el 22/12** con la vigencia y la ventana de 3 días de los temas (sección 6, vuelta 004, D-080, en prueba), **el 20/12** con el núcleo del agrupador (sección 6: freno por sección y por país, significado como filtro, juez de historias y memoria del juez por notas; `informado-procesamiento` #7), el 18/12 con la frecuencia por franjas horarias (sección 1) y, el 17/12, con lo que entró a producción entre el 15 y el 17/12: el juez LLM del agrupador (Qwen en Groq, con Gemma en Cloudflare de respaldo), las fichas del hecho, la memoria del juez en la rama `publicado`, la regla de títulos por hecho nuevo con el tope de 12 historias de Hoy, y los servicios de modelos con sus cupos. El detalle de las pruebas está en `evaluacion/temas/ITERACIONES.md` de `informado-procesamiento` (rama `iteracion-temas`). Nico revisa los cambios.
 
 Este documento describe **adónde va el sistema** y marca qué está hecho (✅) y qué falta (⏳). Para cada pieza dice qué hace, dónde corre y por qué. Hay otros documentos para lo demás:
 - **Detalle técnico de lo que corre hoy** (workflows, relojes, claves, comandos): `MAPA.md`.
@@ -229,14 +229,33 @@ Estas definiciones no son estructurales: responden a lo que hacía falta para un
 
 ### Cuándo un tema está vigente
 
-`PRODUCTO.md` pide que un tema valga por si sigue vigente, no por cuánto se habló de él. Es lo más difícil que se le pidió al agrupador. ✅ La ventana de 24 horas está en producción desde el 17/12, con 100 % de vigencia bien en la evaluación. ⏳ Falta lo demás de esta sección: la fecha del hecho, la fusión por el hecho y la memoria de 30 días. La fecha que sale de las fichas es inconsistente y todavía no se usa. Desde el 11/12, el titulador titula el hecho vigente de cada tema.
+`PRODUCTO.md` pide que un tema valga por si sigue vigente, no por cuánto se habló de él. Es lo más difícil que se le pidió al agrupador. ✅ La ventana de 24 horas está en producción desde el 17/12, con 100 % de vigencia bien en la evaluación. ⏳ **En prueba desde el 22/12 (vuelta 004, D-080):** los temas se arman con 3 días y Hoy se ordena por vigencia, con lo que ya aconteció pesando menos; entra a producción cuando Nico mergee los dos pull requests. ⏳ Falta lo demás de esta sección: la fecha futura sin notas nuevas, las postergaciones, la fusión por el hecho y la memoria de 30 días. La fecha que sale de las fichas es inconsistente y todavía no se usa. Desde el 11/12, el titulador titula el hecho vigente de cada tema.
 
-**Semana de calendario o 7 días móviles:** la pregunta quedó cerrada (Nico, 11/12), porque la vista de la semana sale. Los temas se miden con la ventana de 24 horas que avanza, y la memoria es de 30 días.
+**Informado habla de ahora (Nico, 22/12, D-080):** de ahora mismo, de lo que pasa en un rato y del futuro. Lo que ya pasó, si importa, vuelve en forma de otra cosa. Por eso la herramienta le resta peso a los temas que ya acontecieron, en el cálculo del orden y no en la pantalla.
 
-- **Regla de base (idea de Nico, 11/12):** un tema se mide con sus notas de las **últimas 24 horas**, como si fuera nuevo. La ventana se va corriendo y no se reinicia a la medianoche. El agrupador ya hace algo parecido con el día de calendario (`puntaje_hoy`).
-- **Las notas de un hecho que ya pasó no cuentan** en esas 24 horas. La previa de un partido que ya se jugó no sostiene el tema.
+**Semana de calendario o 7 días móviles:** la pregunta quedó cerrada (Nico, 11/12), porque la vista de la semana sale. Desde el 22/12 (D-080), **los temas se arman con las notas de los últimos 3 días** (`ventana_temas_dias`), igual que el límite de 72 horas entre dos notas de un tema: los 7 días venían de la vista de la semana. La búsqueda y los avisos de «Antes de salir» siguen mirando 7 días. La memoria es de 30 días.
+
+```mermaid
+flowchart TD
+  A[Recolector: notas y lugar en tapa] --> B[Clasificador: sección]
+  B --> C[Agrupador: temas de los últimos 3 días]
+  C --> D[Vigencia de cada historia]
+  D --> E[hoy.historias, ordenado por vigencia]
+  E --> F[Titulador: titula las 12 primeras]
+  E --> G[App: muestra 5, 8 o 12]
+  F --> G
+  E -. las 12 visibles de la vuelta anterior .-> C
+```
+
+- **Regla de base: la vigencia (Nico, 22/12, D-080; reemplaza la de las últimas 24 horas del 11/12).** Cada historia tiene una vigencia que se calcula sin IA (`agrupador/vigencia.py` de `informado-procesamiento`):
+  1. **Presencia.** De cada diario cuenta una sola nota por día, la que más pesa: 0,25 más su jerarquía (lugar en la portada o edición impresa). Publicar mucho no suma.
+  2. **Antigüedad.** Cada 24 horas, la nota pesa la mitad. El peso baja de a poco: no hay corte a las 24 horas ni a la medianoche.
+  3. **Acontecido.** Si al menos 3 diarios nombran una fecha que ya pasó, y ninguna fecha de hoy o futura llega a 3 diarios, la vigencia de toda la historia se multiplica por 0,5.
+
+  Hoy se ordena por vigencia, de mayor a menor, con el puesto de desempate. **Entran las historias con alguna nota en las últimas 48 horas.** No hay premio para los hechos futuros.
+- **Un hecho que ya pasó pesa la mitad** (D-080; reemplaza la regla del 11/12 «las notas de un hecho que ya pasó no cuentan en esas 24 horas»). Es el tema entero el que pesa la mitad, no sus notas: el descuento no saca a nadie de la lista, porque un tema activo puede nombrar una fecha vieja.
 - **Un hecho con fecha futura sigue vigente hasta esa fecha**, aunque no tenga notas en las últimas 24 horas. Vigente no quiere decir mostrado: la vigencia lo mantiene como candidato, y entra entre los 12 temas mientras tenga relevancia en la agenda. Puede salir y volver a entrar.
-- **Un tema sin hecho con fecha** (la inflación, el debate de una reforma) **vence a las 24 horas sin notas nuevas.**
+- **Un tema sin hecho con fecha** (la inflación, el debate de una reforma) **vence a las 24 horas sin notas nuevas.** Desde el 22/12 (D-080), el límite de entrada a Hoy es de 48 horas sin notas nuevas.
 - **Postergaciones:** la fecha del hecho la da la nota más nueva que lo menciona. Si el hecho se cae, esa nota pasa a ser el nuevo hecho del tema.
 - **Fusión por el hecho:** dos temas con los mismos protagonistas y la misma fecha del hecho son uno solo. Es la regla que hoy une los temas de un mismo partido de fútbol, aplicada a todos. Cuando el hecho pasó, las notas que lo anticipaban quedan en la evolución del tema.
 - **La fecha del hecho se averigua primero con reglas:** se leen las fechas como ya hacen los avisos («mañana», «el jueves», «2 de diciembre») y se aplican reglas por tipo de hecho (sesión, partido, paro). Se suma un modelo solo si la medición muestra que las reglas no alcanzan.
