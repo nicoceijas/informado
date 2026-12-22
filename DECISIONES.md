@@ -21,6 +21,28 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-066 · 21/12/2026 · «Leer más»: acciones en una barra abajo y la lista solo con títulos
+**Pregunta:** cómo queda «Leer más» sin la semana ni «Cómo siguió» (D-064).
+**Opciones:** L1 (acciones de texto arriba y cada nota con su bajada y su banderita) o L2 (Guardar, Compartir y Reportar en una barra fija abajo y la lista solo con títulos).
+**Decisión:** L2 (Nico). Como las notas ya no tienen banderita, para reportar una nota se toca «Reportar» en la barra, se elige qué está mal (el título, el tema o una nota) y, si es una nota, cuál. Maquetas E3 y E4, para que Nico las revise.
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
+### D-065 · 21/12/2026 · El slide del tema: título y lo último, sello solo si el hecho es nuevo, acciones al lado
+**Pregunta:** qué lleva el slide del tema debajo y arriba del título, y cómo se ven las acciones.
+**Opciones:**
+- Debajo del título: bajada (T1), lo último (T2) o las dos, como hoy (T0).
+- Arriba del título: un sello que dice si el hecho es nuevo o desde cuándo sigue el tema.
+- Acciones: botones con texto o íconos al lado de «Leer más».
+**Criterio:** stories de no más de unos 280 caracteres por pantalla (Google y AMP); una sola acción principal (Refactoring UI, p. 60); el carmesí solo para lo nuevo (estilo B).
+**Decisión (Nico):**
+- Debajo del título va lo último (T2), sin bajada.
+- El sello va solo cuando el hecho es nuevo («Hecho nuevo · hora»). El de «Sigue · desde el …» no sirve.
+- Guardar y Compartir van como íconos al lado de «Leer más».
+- En la maqueta E1, la etiqueta de lo último pasó de «Lo nuevo», en carmesí, a «Lo último», en tinta, para que el carmesí quede solo en el sello. Falta que Nico lo vea.
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
 ### D-064 · 21/12/2026 · Afuera la semana del tema y «Cómo siguió»
 **Pregunta:** qué queda en «Leer más» del Póster.
 **Decisión:** «El desarrollo de la nota durante la semana, ya sea en su versión de gráfico de barras como en el acumulado que explica cómo fue evolucionando el tema, no sirve para Informado» (Nico, con capturas de «La semana del tema» y «Cómo siguió»). Salen de las maquetas de la vuelta 001. En la app siguen hasta que Nico apruebe el cambio.
