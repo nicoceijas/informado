@@ -62,7 +62,7 @@ Un tema no vale por cuánto se habló de él, sino por si **sigue vigente**.
 - **El recorrido de slides habla siempre del presente o del futuro.** Lo que ya pasó entra solo si es parte de algo que tiene valor para el presente o el futuro del usuario.
 - **Las notas que anticipan un hecho vencen cuando el hecho ocurre.** Por ejemplo, quiénes van a arbitrar las semifinales o el poroteo antes de una sesión en Diputados. Una nota vencida **se funde en el tema del resultado**: la de los árbitros pasa al tema del partido, la del poroteo al de la votación. Si no hay tema del resultado, **deja de mostrarse**.
 - **Que un hecho se caiga también es un hecho.** Si la sesión se levanta o el partido se posterga, la nota que lo cuenta sigue el desarrollo natural del tema.
-- **No hay una vista del pasado.** En lugar de la vista de la semana, se muestra **la evolución de cada tema vigente**. Lo pasado de un tema que ya no está vigente deja de verse.
+- **No hay una vista del pasado.** Lo pasado de un tema que ya no está vigente deja de verse.
 - **Memoria: 30 días.** Un tema que deja de mostrarse queda guardado, sin verse, durante 30 días desde su última nota. Si en ese tiempo aparece una nota nueva conectada con él, el tema revive con toda su historia. El plazo se puede cambiar más adelante.
 
 ## Dos niveles

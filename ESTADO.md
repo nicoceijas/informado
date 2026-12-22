@@ -25,7 +25,7 @@ Lo primero de `PENDIENTES.md`:
 3. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
 4. Vuelta del banco de imágenes en duotono de dos tintas.
 5. Cuenta de Cloudflare para pruebas (la crea Nico).
-6. Para decidir: «Leer más» sin la evolución del tema frente a `PRODUCTO.md`, y los dos criterios de D-073 (el sello y la cifra).
+6. Para decidir: los dos criterios de D-073 (el sello y la cifra).
 
 ## Alarmas y reportes
 
