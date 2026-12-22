@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:27:10+00:00",
+ "actualizado": "2026-12-22T21:41:50+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -28,10 +28,10 @@
   "LA PAMPA: LIMAY MAHUIDA - PUELEN.",
   "BUENOS AIRES: GRAL J MADARIAGA - GRAL LAVALLE - MAIPU - PARTIDO DE LA COSTA - PINAMAR."
  ],
- "avisos_leidos": 284,
+ "avisos_leidos": 183,
  "control": {
-  "vigentes": 266,
-  "amba_cualquier_vigencia": 12,
+  "vigentes": 174,
+  "amba_cualquier_vigencia": 6,
   "eventos": [
    [
     "TORMENTAS FUERTES",
