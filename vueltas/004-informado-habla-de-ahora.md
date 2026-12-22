@@ -5,7 +5,7 @@
 ## Al abrir
 
 - **Riesgo que baja:** que Hoy ordene por volumen y no por vigencia. El 21/12 a las 23:11, la despedida de Tevez, que ya había pasado, estaba 2.ª, y el Presupuesto, que se votaba al día siguiente, 20.ª. A medianoche la cuenta vuelve a cero: el 22/12 a las 00:12, Hoy tenía 4 temas.
-- **Por qué ahora:** Informado habla de ahora, de lo que pasa en un rato y del futuro (`PRODUCTO.md`). Es un problema de lo que se muestra, no de cómo se ve, y por eso va antes que la vuelta de diseño (D-079, que cambia el orden de D-063).
+- **Por qué ahora:** Informado habla de ahora, de lo que pasa en un rato y del futuro (`PRODUCTO.md`). Es un problema de lo que se muestra, no de cómo se ve, y por eso va antes que la vuelta de diseño (D-080, que cambia el orden de D-063).
 - **Apetito:** una sesión · cupo: ninguna neurona de Cloudflare ni pedido a Groq. Las mediciones corren sin IA (`PARAMS_EXTRA` sin juez, editor, fichas ni significado), y la corrida «como producción» usa la memoria del juez de la rama `publicado` sin claves, así que no hace pedidos nuevos. Si se pasa, se para y se decide.
 - **Dos cambios, cada uno en su commit de `informado-procesamiento`:**
   1. **Ventana de 3 días** (`PARAMS["ventana_temas_dias"]`, antes 7 fijos): los temas se arman con las notas de los últimos 3 días, igual que el límite de 72 horas entre notas (`ventana_horas`). La búsqueda (`notas_semana.json`) y los avisos de «Antes de salir» siguen mirando 7 días.
@@ -26,7 +26,7 @@
 ## Al cerrar
 
 - **Resultado:** <números>
-- **Decisión:** <seguir · cambiar · abandonar · pasar a producción> → D-079
+- **Decisión:** <seguir · cambiar · abandonar · pasar a producción> → D-080
 - **Costo real:** <tiempo y cupo usados>
 - **Errores:** <qué falló, quién lo cometió y qué control lo habría evitado (D-056)>
 - **Registro:** <entradas de `BITACORA.md` y pull requests>

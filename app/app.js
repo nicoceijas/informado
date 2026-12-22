@@ -344,8 +344,8 @@ function regla24() {
 /* ---------- Hoy ---------- */
 function vistaHoy() {
   const vistos = new Set();
-  // En el orden de hoy.historias, que ya viene ordenado por vigencia (D-079): la app no reordena.
-  const agenda = (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id)).slice(0, 12);
+  const agenda = (D.hoy.historias || []).map(id => DE_TEMA[id]).filter(h => h && !vistos.has(h.id) && vistos.add(h.id))
+    .sort((a, b) => b.hoy - a.hoy || a.puesto - b.puesto).slice(0, 12);
   const secs = Object.keys(D.secciones).filter(s => agenda.some(h => h.seccion === s));
   if (ui.filtroHoy && !secs.includes(ui.filtroHoy)) ui.filtroHoy = null;
   const l = agenda.filter(h => !ui.filtroHoy || h.seccion === ui.filtroHoy);

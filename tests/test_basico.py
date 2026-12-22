@@ -324,7 +324,7 @@ def test_consumir_titulos(tmp_path, monkeypatch):
 
 
 def test_cadena_toma_las_12_primeras_de_hoy_sin_reordenar():
-    # 22/12 (D-079): hoy.historias ya viene ordenado por vigencia; la cadena, como la app, no reordena.
+    # 22/12 (D-080): hoy.historias ya viene ordenado por vigencia; la cadena, como la app, no reordena.
     from informado import cadena as c
     temas = [{"id": f"t{k}", "notas": [{"id": f"n{k}", "diario": "perfil" if k == 12 else "clarin"}]} for k in range(13)]
     # t12 es la 13.ª de hoy.historias, aunque tenga más notas de hoy y mejor puesto que todas.
