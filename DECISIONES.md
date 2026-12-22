@@ -21,6 +21,13 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-064 · 21/12/2026 · Afuera la semana del tema y «Cómo siguió»
+**Pregunta:** qué queda en «Leer más» del Póster.
+**Decisión:** «El desarrollo de la nota durante la semana, ya sea en su versión de gráfico de barras como en el acumulado que explica cómo fue evolucionando el tema, no sirve para Informado» (Nico, con capturas de «La semana del tema» y «Cómo siguió»). Salen de las maquetas de la vuelta 001. En la app siguen hasta que Nico apruebe el cambio.
+**Choca con:** `PRODUCTO.md`, «Vigencia», que dice que en lugar de la vista de la semana se muestra la evolución de cada tema vigente. Cambiar ese documento lo decide Nico.
+**Estado:** vigente.
+**Relacionado:** vuelta 001 (`vueltas/001-diseno.md`).
+
 ### D-063 · 21/12/2026 · Ahora, diseño: se cierra el sprint del núcleo con lo que hay
 **Pregunta:** si el núcleo (agrupar y titular) y el diseño van en paralelo o primero uno.
 **Opciones:** núcleo primero, como dice `PRODUCTO.md` (18/12); los dos en paralelo; diseño primero.

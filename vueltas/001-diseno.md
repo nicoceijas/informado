@@ -26,6 +26,7 @@
   - **H:** la línea de base tiene 3 slides mal y 4 flojos de 36. Saltear el servicio sin dato los deja en 0 mal. Los filtros sobre todas las notas son peores, porque traen notas que mezcló el agrupador.
   - **Antetítulo:** el hecho central repite el título en los 36 slides.
   - **O:** no aparece en ninguno de los 36 slides.
+- **Reorientación de Nico (21/12):** la vuelta trabaja diseño, maquetado, UX y UI, y no contenido, salvo que haya un fundamento de diseño. De los casos contados quedan solo dos fundamentos: el hecho central repite el título, y la segunda línea a veces llega floja o falta. Los fundamentos tienen que estar alineados con `recursos/libros-ux` o con material nuevo que se suma. Nico decidió sacar la semana del tema y «Cómo siguió» (D-064). Maquetas: lienzo «Informado · Vuelta 001 · El slide del tema».
 - **Quién la ve antes que otros usuarios:** Nico (D-057). Lo elegido entra primero como opción a prueba (como `?diseno=poster` en su momento) y pasa a ser lo de todos cuando Nico lo usó y lo aprueba.
 - **Queda afuera:** elegir entre A y B (Nico los sigue probando), qué es «A fondo», qué queda en «Leer más», sacar el G3, el sello «Hecho nuevo», las palabras clave en negrita y las preguntas del cierre (necesitan el servicio de *feedback*). Si alguno pesa más que el slide del tema, es otra vuelta.
 
