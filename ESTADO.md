@@ -13,7 +13,7 @@
 
 ## Vuelta abierta
 
-- **Vuelta 004 · Informado habla de ahora** (`vueltas/004-informado-habla-de-ahora.md`, D-080, en prueba): los temas se arman con 3 días y Hoy se ordena por vigencia, con lo que ya aconteció pesando menos. Va antes que el cierre de la vuelta de diseño. Dos pull requests, uno en `informado` (el Póster y `cadena.py` respetan el orden) y otro en `informado-procesamiento`; los mergea Nico.
+- **Vuelta 004 · Informado habla de ahora** (`vueltas/004-informado-habla-de-ahora.md`, D-080, en prueba): los temas se arman con 3 días y Hoy se ordena por vigencia, con lo que ya aconteció pesando menos. Va antes que el cierre de la vuelta de diseño. Nico mergeó los dos pull requests el 22/12 a las 12:35 (`informado#98` e `informado-procesamiento#8`). Desde la publicación de las 12:37 la app muestra el orden nuevo. Ahora Nico la usa para ver si cumple.
 - **Vuelta 001 · Diseño: el slide de cada tema** (`vueltas/001-diseno.md`): las decisiones D-064 a D-068 están en la app desde el 22/12 (D-073). «Lo último» saltea las notas de servicio del tiempo (D-077). Falta la prueba del vistazo, que Nico hace en los próximos días usando la app. El antetítulo se descartó (D-079). Las fotos en duotono (D-069) esperan el banco de imágenes.
 - **Vuelta 002 · Logo y animación de entrada** (`vueltas/002-logo-entrada.md`): se cerró el 22/12 y pasó a producción (D-070 a D-073).
 - **Vuelta 003 · Afuera «Lo que casi nadie contó»** (`vueltas/003-sin-lo-que-casi-nadie-conto.md`, D-075): se cerró el 22/12 y pasó a producción. Para Nico es la última vuelta de diseño antes de volver a arquitectura.
