@@ -13,6 +13,7 @@
 
 ## Vuelta abierta
 
+- **Vuelta 004 · Informado habla de ahora** (`vueltas/004-informado-habla-de-ahora.md`, D-079, en prueba): los temas se arman con 3 días y Hoy se ordena por vigencia, con lo que ya aconteció pesando menos. Va antes que el cierre de la vuelta de diseño. Dos pull requests, uno en `informado` (la app respeta el orden) y otro en `informado-procesamiento`; los mergea Nico.
 - **Vuelta 001 · Diseño: el slide de cada tema** (`vueltas/001-diseno.md`): las decisiones D-064 a D-068 están en la app desde el 22/12 (D-073). «Lo último» saltea las notas de servicio del tiempo (D-077). Falta la prueba del vistazo, que Nico hace en los próximos días usando la app, y decidir el antetítulo. Las fotos en duotono (D-069) esperan el banco de imágenes.
 - **Vuelta 002 · Logo y animación de entrada** (`vueltas/002-logo-entrada.md`): se cerró el 22/12 y pasó a producción (D-070 a D-073).
 - **Vuelta 003 · Afuera «Lo que casi nadie contó»** (`vueltas/003-sin-lo-que-casi-nadie-conto.md`, D-075): se cerró el 22/12 y pasó a producción. Para Nico es la última vuelta de diseño antes de volver a arquitectura.
@@ -21,12 +22,13 @@
 ## Lo próximo
 
 Lo primero de `PENDIENTES.md`:
-1. Cerrar la vuelta de diseño: la prueba del vistazo y el antetítulo.
-2. Cerrar las pruebas del núcleo con lo que hay.
-3. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
-4. Vuelta del banco de imágenes en duotono de dos tintas.
-5. Cuenta de Cloudflare para pruebas (la crea Nico).
-6. Para decidir: los dos criterios de D-073 (el sello y la cifra).
+1. La vuelta 004: temas de 3 días y orden por vigencia (D-079).
+2. Cerrar la vuelta de diseño: la prueba del vistazo y el antetítulo.
+3. Cerrar las pruebas del núcleo con lo que hay.
+4. Método de trabajo: skills `/vuelta` y `/cierre` (el repo privado `nicoceijas/metodo` ya está).
+5. Vuelta del banco de imágenes en duotono de dos tintas.
+6. Cuenta de Cloudflare para pruebas (la crea Nico).
+7. Para decidir: los dos criterios de D-073 (el sello y la cifra).
 
 ## Alarmas y reportes
 
