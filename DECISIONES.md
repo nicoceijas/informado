@@ -21,6 +21,13 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-068 · 21/12/2026 · El campo de imagen va a sangre
+**Pregunta:** si el campo de imagen del slide del tema va con márgenes (I2, I3) o a sangre (I4, I5).
+**Decisión:** a sangre: va de borde a borde y desde arriba de todo, con la barra de progreso encima, sobre una capa oscura (Nico: «I4 e I5 están bien»). El pie de foto va dentro de la foto, para que no corra el texto. Fundamento: Müller-Brockmann (las ilustraciones a sangre, combinadas con texto con márgenes, hacen la página más generosa) y Refactoring UI, p. 202 (contraste parejo para el texto sobre una imagen).
+**Sigue en prueba:** un banco de imágenes propio en duotono de dos tintas (pedido de Nico), con 3 fotos de dominio público (`vueltas/001-diseno-casos.md`, «Banco de imágenes»).
+**Estado:** vigente.
+**Relacionado:** vuelta 001, lienzo «Informado · Vuelta 001 · El slide del tema».
+
 ### D-067 · 21/12/2026 · La cifra como imagen
 **Pregunta:** qué va en el campo de imagen del slide del tema cuando el título tiene un número.
 **Decisión:** la cifra en grande, con su referencia debajo (maqueta I2): «El slide del número me pareció bien» (Nico). Siguen abiertos el campo a sangre o con márgenes (I4 o I2) y el banco de imágenes en duotono.

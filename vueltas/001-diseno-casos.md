@@ -55,3 +55,19 @@ Es del titulador, que rehace el título solo con un hecho nuevo (punto 2 de `PEN
 ## O · temas sin hecho
 
 En los 36 slides no hay ningún tema armado con epígrafes. Hay un explicador, el 20 · 11 («Auge y caída de la convertibilidad»).
+
+## Banco de imágenes · prueba del 21/12
+
+Tres fotos de Wikimedia Commons, todas cosas o lugares, sin personas reconocibles:
+
+| Para | Archivo | Autor | Licencia |
+|---|---|---|---|
+| Aeropuertos y vuelos | [N825MH (aircraft) taxiing at Schiphol towards runway 36L pic3.JPG](https://commons.wikimedia.org/wiki/File:N825MH_(aircraft)_taxiing_at_Schiphol_towards_runway_36L_pic3.JPG) | Alf van Beem | Dominio público |
+| Clima | [Rain on a blue umbrella.jpg](https://commons.wikimedia.org/wiki/File:Rain_on_a_blue_umbrella.jpg) | CorraleH | CC0 |
+| Congreso y leyes | [Edificio del Congreso en Buenos Aires 2004.JPG](https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_en_Buenos_Aires_2004.JPG) | Aastrup | Dominio público |
+
+**Cómo se tiñen.** Cada gris de la foto pasa a un color, de oscuro a claro: azul profundo `#0A1F4D`, azul `#0078BF`, rosa `#FF48B0` y papel `#F4EFE4`. El color queda guardado en el archivo, y cada foto pesa entre 75 y 165 KB.
+
+**Lo que no sirvió:** teñir en el navegador superponiendo capas de color con modos de mezcla. El resultado era bordó y opaco.
+
+**Para tener en cuenta:** el avión muestra la marca de la aerolínea.
