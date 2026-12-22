@@ -21,6 +21,16 @@ Qué se decidió y **por qué**. La bitácora (`BITACORA.md`) dice qué se hizo,
 
 ## Decisiones
 
+### D-075 · 22/12/2026 · Afuera «Lo que casi nadie contó»
+**Pregunta:** qué hacer con el bloque de «Todos los temas de hoy» que listaba hasta 6 temas publicados por solo 2 diarios.
+**Opciones:** solo eliminarlo. Nico no pidió alternativas.
+**Criterio:** es la inversa de los 12 temas de hoy, y eso no informa. Informado muestra de qué se está hablando (`PRODUCTO.md`, «Qué es»).
+**Decisión:** «Quiero eliminar por completo, no tiene sentido, no se usa, no sirve, no informa todo el segmento que habla de lo que nadie habló» (Nico). Sale en los estilos A y B, con el código y el CSS que solo usaba ese bloque. Los temas con pocos diarios se siguen encontrando con «Buscar».
+- **No entra:** «Lo que quedó afuera», del G3. Es otra lista (los temas que siguen a los 12 de la semana) y ya estaba decidido que sale con el G3.
+- **Lo que sigue:** Nico quiere que esta sea la última vuelta de diseño antes de volver a arquitectura y a otros segmentos.
+**Estado:** vigente.
+**Relacionado:** vuelta 003. Cambia lo decidido el 18/12, cuando el bloque pasó de los slides al panel (`BITACORA.md`).
+
 ### D-074 · 22/12/2026 · `PRODUCTO.md` ya no pide mostrar la evolución de cada tema
 **Pregunta:** qué hacer con el choque entre D-064 (afuera la semana del tema y «Cómo siguió») y `PRODUCTO.md`, «Vigencia», que decía «en lugar de la vista de la semana, se muestra la evolución de cada tema vigente».
 **Opciones:** cambiar `PRODUCTO.md` o traer de vuelta la evolución del tema de otra forma.

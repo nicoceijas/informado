@@ -7,7 +7,7 @@ Lo que hay que hacer o decidir, en una sola lista y en orden. El orden se rehace
 
 ## En curso
 
-1. **Vuelta de diseño** (D-063): desde el 22/12, la app de todos tiene lo decidido en las vueltas 001 y 002 (D-073). Falta la prueba del vistazo de la vuelta 001, con Nico usando la app. El Póster es el diseño por defecto desde el 21/12, con los estilos A y B. Quedan por trabajar:
+1. **Vuelta de diseño** (D-063): desde el 22/12, la app de todos tiene lo decidido en las vueltas 001 y 002 (D-073). Falta la prueba del vistazo de la vuelta 001, con Nico usando la app. El Póster es el diseño por defecto desde el 21/12, con los estilos A y B. El 22/12 Nico pidió que la vuelta 003 (D-075) sea la última de diseño antes de volver a arquitectura: falta que decida si los puntos de abajo se hacen antes o quedan para después.
    - **H:** la nota que se muestra debajo del nombre del tema.
    - **O:** temas armados con epígrafes de fotos.
    - El antetítulo con el hecho central, fijo arriba del título.
