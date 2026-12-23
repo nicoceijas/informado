@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-22T18:51:07-03:00",
+ "actualizado": "2026-12-22T23:21:19-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 25.3,
+   "temp": 23.0,
    "estado": "Chaparrones",
-   "hora": "2026-12-22T18:45:00-03:00",
+   "hora": "2026-12-22T23:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.9,
-   "max": 31.6,
-   "fuente_minmax": "SMN",
+   "min": 22.9,
+   "max": 30.3,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-23",
-     "estado": "Chaparrones",
-     "min": 23.8,
-     "max": 31.9,
-     "lluvia": 65
+     "estado": "Tormentas",
+     "min": 21.6,
+     "max": 28.0,
+     "lluvia": 76
     },
     {
      "fecha": "2026-12-24",
-     "estado": "Tormentas con granizo",
-     "min": 22.1,
-     "max": 27.8,
-     "lluvia": 43
+     "estado": "Llovizna",
+     "min": 24.3,
+     "max": 29.8,
+     "lluvia": 42
     },
     {
      "fecha": "2026-12-25",
      "estado": "Tormentas",
-     "min": 21.3,
-     "max": 27.6,
-     "lluvia": 63
+     "min": 21.2,
+     "max": 27.0,
+     "lluvia": 59
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 25.7,
-   "estado": "Chaparrones",
-   "hora": "2026-12-22T18:45:00-03:00",
+   "temp": 22.1,
+   "estado": "Lluvia débil",
+   "hora": "2026-12-22T23:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 18.9,
-   "max": 30.1,
-   "fuente_minmax": "SMN",
+   "min": 21.3,
+   "max": 33.7,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-23",
-     "estado": "Llovizna",
-     "min": 22.4,
-     "max": 32.2,
-     "lluvia": 69
+     "estado": "Tormentas",
+     "min": 21.1,
+     "max": 31.2,
+     "lluvia": 67
     },
     {
      "fecha": "2026-12-24",
-     "estado": "Tormentas con granizo",
-     "min": 21.4,
-     "max": 31.3,
-     "lluvia": 37
+     "estado": "Nublado",
+     "min": 23.0,
+     "max": 32.2,
+     "lluvia": 45
     },
     {
      "fecha": "2026-12-25",
-     "estado": "Chaparrones",
-     "min": 20.1,
-     "max": 28.6,
+     "estado": "Chaparrones fuertes",
+     "min": 20.0,
+     "max": 28.2,
      "lluvia": 59
     }
    ],
