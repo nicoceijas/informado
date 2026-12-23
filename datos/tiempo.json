@@ -1,38 +1,38 @@
 {
- "actualizado": "2026-12-22T23:59:22-03:00",
+ "actualizado": "2026-12-23T08:29:00-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 23.1,
-   "estado": "Chaparrones",
-   "hora": "2026-12-22T23:45:00-03:00",
+   "temp": 24.2,
+   "estado": "Llovizna",
+   "hora": "2026-12-23T08:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 22.9,
-   "max": 30.3,
-   "fuente_minmax": "Open-Meteo",
+   "min": 19.6,
+   "max": 23.2,
+   "fuente_minmax": "SMN",
    "pronostico": [
-    {
-     "fecha": "2026-12-23",
-     "estado": "Tormentas",
-     "min": 21.6,
-     "max": 28.0,
-     "lluvia": 82
-    },
     {
      "fecha": "2026-12-24",
      "estado": "Llovizna",
-     "min": 24.3,
-     "max": 29.8,
+     "min": 24.0,
+     "max": 32.1,
      "lluvia": 46
     },
     {
      "fecha": "2026-12-25",
-     "estado": "Tormentas",
-     "min": 21.2,
-     "max": 27.0,
+     "estado": "Tormentas con granizo",
+     "min": 21.6,
+     "max": 28.4,
      "lluvia": 63
+    },
+    {
+     "fecha": "2026-12-26",
+     "estado": "Nublado",
+     "min": 18.7,
+     "max": 28.4,
+     "lluvia": 35
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,35 +41,35 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 22.1,
-   "estado": "Lluvia débil",
-   "hora": "2026-12-22T23:45:00-03:00",
+   "temp": 22.0,
+   "estado": "Llovizna",
+   "hora": "2026-12-23T08:15:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 21.3,
-   "max": 33.7,
-   "fuente_minmax": "Open-Meteo",
+   "min": 19.8,
+   "max": 22.6,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
-     "fecha": "2026-12-23",
-     "estado": "Tormentas",
-     "min": 21.1,
-     "max": 31.2,
-     "lluvia": 73
-    },
-    {
      "fecha": "2026-12-24",
-     "estado": "Nublado",
-     "min": 23.0,
-     "max": 32.2,
+     "estado": "Llovizna",
+     "min": 22.7,
+     "max": 33.7,
      "lluvia": 47
     },
     {
      "fecha": "2026-12-25",
-     "estado": "Chaparrones fuertes",
+     "estado": "Tormentas",
      "min": 20.0,
-     "max": 28.2,
+     "max": 30.6,
      "lluvia": 57
+    },
+    {
+     "fecha": "2026-12-26",
+     "estado": "Mayormente despejado",
+     "min": 17.4,
+     "max": 28.9,
+     "lluvia": 35
     }
    ],
    "fuente_pronostico": "Open-Meteo",

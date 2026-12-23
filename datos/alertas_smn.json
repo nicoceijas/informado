@@ -1,125 +1,109 @@
 {
- "actualizado": "2026-12-23T02:56:29+00:00",
+ "actualizado": "2026-12-23T11:27:43+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
- "amba": [
-  {
-   "evento": "Tormentas",
-   "titular": "Tormentas",
-   "nivel": "amarilla",
-   "desde": "2026-12-22T23:25:09-03:00",
-   "hasta": "2026-12-23T08:59:59-03:00",
-   "zonas": [
-    "Ciudad de Buenos Aires",
-    "zona sur (Quilmes)",
-    "zona sur (Lomas de Zamora)",
-    "zona oeste (La Matanza)",
-    "zona oeste (Morón)",
-    "zona oeste (Pilar)",
-    "La Plata",
-    "zona norte (Tigre)",
-    "zona norte (San Isidro)"
-   ]
-  }
- ],
+ "amba": [],
  "zonas_vistas": [
-  "BUENOS AIRES: ADOLFO ALSINA - GUAMINI - PELLEGRINI - PUAN - SALLIQUELO - TRENQUE LAUQUEN - TRES LOMAS. LA PAMPA: ATREUCO - CATRILO - CONHELO - GUATRACHE - QUEMU QUEMU - SANTA ROSA - TOAY - UTRACAN.",
-  "BUENOS AIRES: DAIREAUX - GRAL LAMADRID - OLAVARRIA.",
-  "SANTA FE: CASTELLANOS - LA CAPITAL - LAS COLONIAS - SAN JERONIMO - SAN MARTIN. CORDOBA: SAN JUSTO.",
-  "CORDOBA: CALAMUCHITA - RIO CUARTO - SAN JAVIER - TERCERO ARRIBA. SAN LUIS: CHACABUCO - JUNIN - LDOR GRAL SAN MARTIN.",
-  "BUENOS AIRES: AYACUCHO - AZUL - OLAVARRIA - RAUCH - TANDIL - TAPALQUE.",
-  "CORDOBA: RIO PRIMERO - RIO SEGUNDO - SAN JUSTO - SANTA MARIA.",
-  "SANTA FE: BELGRANO - CASEROS - IRIONDO - SAN LORENZO. CORDOBA: MARCOS JUAREZ - UNION.",
-  "CORDOBA: COLON - ISCHILIN - RIO PRIMERO - RIO SEGUNDO - SAN JUSTO - TOTORAL.",
-  "CORDOBA: GRAL SAN MARTIN - JUAREZ CELMAN - MARCOS JUAREZ - UNION.",
-  "BUENOS AIRES: GRAL BELGRANO - LAS FLORES - LOBOS - ROQUE PEREZ - S.  M.  DEL MONTE.",
-  "SANTA FE: CASTELLANOS - LAS COLONIAS - SAN MARTIN. CORDOBA: SAN JUSTO.",
-  "SAN LUIS: AYACUCHO - BELGRANO - CHACABUCO - CNEL PRINGLES - GRAL PEDERNERA - JUAN M.  DE PUEYRREDON - LDOR GRAL SAN MARTIN."
+  "SANTA FE: BELGRANO - IRIONDO - SAN MARTIN. CORDOBA: GRAL SAN MARTIN - JUAREZ CELMAN - MARCOS JUAREZ - RIO CUARTO - TERCERO ARRIBA - UNION.",
+  "CORRIENTES: CURUZU CUATIA - MERCEDES - MONTE CASEROS - PASO DE LOS LIBRES - SAUCE. ENTRE RIOS: CONCORDIA - FEDERACION - FEDERAL - S.  J.  DE FELICIANO.",
+  "ENTRE RIOS: GUALEGUAY - ISLAS DEL IBICUY. BUENOS AIRES: ARRECIFES - BARADERO - PERGAMINO - RAMALLO - SAN NICOLAS - SAN PEDRO.",
+  "SANTA FE: BELGRANO - GARAY - IRIONDO - LA CAPITAL - LAS COLONIAS - SAN JERONIMO - SAN LORENZO - SAN MARTIN. ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - CONCORDIA - DIAMANTE - LA PAZ - NOGOYA - PARANA - SAN SALVADOR - TALA - VICTORIA - VILLAGUAY.",
+  "MENDOZA: RIVADAVIA - SAN CARLOS - TUNUYAN - TUPUNGATO.",
+  "San Fernando Del Valle De Catamarca y alrededores",
+  "Cordillera Catamarca y alrededores",
+  "Tinogasta y alrededores",
+  "Antofagasta De La Sierra y alrededores",
+  "Ischigualasto y alrededores",
+  "Jachal y alrededores",
+  "Cordillera San Juan Norte y alrededores",
+  "La Rioja y alrededores",
+  "Chilecito y alrededores",
+  "Cordillera La Rioja y alrededores",
+  "Corrientes y alrededores",
+  "Ituzaingo y alrededores",
+  "Obera y alrededores",
+  "Posadas y alrededores",
+  "Caucete y alrededores",
+  "Calingasta y alrededores",
+  "San Juan y alrededores",
+  "Cordillera San Juan Sur y alrededores",
+  "San Martin y alrededores",
+  "Quines y alrededores",
+  "Chamical y alrededores",
+  "Chepes y alrededores",
+  "Bernardo De Irigoyen y alrededores",
+  "Reconquista y alrededores",
+  "Goya y alrededores",
+  "Cordillera Jujuy y alrededores",
+  "Iruya y alrededores",
+  "La Quiaca y alrededores",
+  "Humahuaca y alrededores",
+  "Susques y alrededores",
+  "Taco Pozo y alrededores",
+  "Ingeniero Juarez y alrededores",
+  "Las Lomitas y alrededores",
+  "Rivadavia y alrededores",
+  "Cachi y alrededores",
+  "Cordillera Salta y alrededores",
+  "Metan y alrededores",
+  "San Antonio De Los Cobres y alrededores",
+  "Salta y alrededores",
+  "San Salvador De Jujuy y alrededores",
+  "Tartagal y alrededores",
+  "Iguazu y alrededores",
+  "San Miguel De Tucuman y alrededores",
+  "Santa Maria y alrededores",
+  "Cumbres Calchaquies y alrededores",
+  "Resistencia y alrededores",
+  "Monte Quemado y alrededores",
+  "Rio Hondo y alrededores",
+  "Santiago Del Estero y alrededores",
+  "Formosa y alrededores"
  ],
- "avisos_leidos": 280,
+ "avisos_leidos": 184,
  "control": {
-  "vigentes": 278,
-  "amba_cualquier_vigencia": 6,
+  "vigentes": 184,
+  "amba_cualquier_vigencia": 0,
   "eventos": [
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -37.7,
-     -65.0,
-     -36.0,
-     -62.2
+     -33.2,
+     -64.2,
+     -32.1,
+     -61.4
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -37.4,
-     -61.8,
-     -36.7,
-     -61.0
-    ]
-   ],
-   [
-    "TORMENTAS SEVERAS",
-    "naranja",
-    [
-     -32.2,
-     -62.3,
      -31.3,
-     -60.8
+     -58.9,
+     -29.6,
+     -57.4
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -32.6,
-     -65.5,
-     -31.9,
-     -64.1
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -37.4,
+     -34.1,
      -60.5,
-     -36.3,
-     -58.9
+     -33.3,
+     -59.1
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -31.9,
-     -64.3,
+     -32.7,
+     -62.1,
      -31.4,
-     -62.9
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -33.4,
-     -62.7,
-     -32.4,
-     -61.1
-    ]
-   ],
-   [
-    "TORMENTAS SEVERAS",
-    "naranja",
-    [
-     -31.4,
-     -64.4,
-     -30.6,
-     -62.8
+     -58.1
     ]
    ],
    [
@@ -127,59 +111,39 @@
     "naranja",
     [
      -33.9,
-     -63.8,
-     -32.9,
-     -62.3
+     -69.3,
+     -33.4,
+     -68.5
     ]
    ],
    [
-    "TORMENTAS FUERTES",
-    "naranja",
+    "Lluvias",
+    "amarilla",
     [
-     -35.9,
-     -59.4,
-     -35.2,
-     -58.6
+     -39.3,
+     -71.4,
+     -36.1,
+     -70.0
     ]
    ],
    [
-    "TORMENTAS FUERTES",
-    "naranja",
+    "Viento",
+    "amarilla",
     [
-     -32.2,
-     -62.9,
-     -31.0,
-     -61.2
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
+     -34.6,
+     -70.0,
      -33.3,
-     -66.7,
-     -32.4,
-     -65.3
+     -69.4
     ]
    ],
    [
-    "Lluvias",
+    "Viento",
     "amarilla",
     [
-     -52.2,
-     -72.3,
-     -49.1,
-     -67.8
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -42.0,
-     -71.9,
-     -40.9,
-     -70.9
+     -36.7,
+     -70.6,
+     -34.3,
+     -69.6
     ]
    ],
    [
@@ -196,29 +160,29 @@
     "Lluvias",
     "amarilla",
     [
-     -42.9,
-     -72.2,
-     -42.0,
-     -71.0
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -40.6,
-     -71.8,
-     -39.3,
+     -41.1,
+     -72.0,
+     -40.4,
      -70.9
     ]
    ],
    [
+    "Viento",
+    "amarilla",
+    [
+     -32.6,
+     -70.6,
+     -30.3,
+     -69.5
+    ]
+   ],
+   [
     "Lluvias",
     "amarilla",
     [
-     -44.7,
+     -42.9,
      -72.2,
-     -42.5,
+     -42.0,
      -71.0
     ]
    ],
@@ -236,20 +200,120 @@
     "Lluvias",
     "amarilla",
     [
-     -42.9,
-     -72.2,
-     -42.0,
-     -71.0
+     -40.6,
+     -71.8,
+     -39.3,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -34.6,
+     -70.0,
+     -33.3,
+     -69.4
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -30.7,
+     -70.0,
+     -28.4,
+     -69.2
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -33.4,
+     -70.2,
+     -32.1,
+     -69.3
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -46.0,
+     -72.1,
+     -44.7,
+     -70.8
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -32.6,
+     -70.6,
+     -30.3,
+     -69.5
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -36.7,
+     -70.6,
+     -34.3,
+     -69.6
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -30.7,
+     -70.0,
+     -28.4,
+     -69.2
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -33.4,
+     -70.2,
+     -32.1,
+     -69.3
     ]
    ],
    [
     "Lluvias",
     "amarilla",
     [
-     -44.7,
-     -72.2,
-     -42.5,
-     -71.0
+     -40.6,
+     -71.8,
+     -39.3,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -28.7,
+     -69.6,
+     -27.7,
+     -68.3
+    ]
+   ],
+   [
+    "Lluvias",
+    "amarilla",
+    [
+     -41.1,
+     -72.0,
+     -40.4,
+     -70.9
     ]
    ],
    [
@@ -273,43 +337,133 @@
     ]
    ],
    [
+    "Viento Zonda",
+    "amarilla",
+    [
+     -33.2,
+     -69.5,
+     -32.0,
+     -68.8
+    ]
+   ],
+   [
+    "Viento Zonda",
+    "amarilla",
+    [
+     -33.2,
+     -69.5,
+     -32.0,
+     -68.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -34.0,
+     -59.6,
+     -31.7,
+     -58.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -32.7,
+     -60.8,
+     -30.3,
+     -58.5
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -32.5,
+     -61.5,
+     -30.7,
+     -59.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -33.1,
+     -62.2,
+     -30.6,
+     -60.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -33.9,
+     -63.6,
+     -32.0,
+     -61.8
+    ]
+   ],
+   [
+    "Viento Zonda",
+    "amarilla",
+    [
+     -32.3,
+     -69.9,
+     -30.5,
+     -68.5
+    ]
+   ],
+   [
     "Lluvias",
     "amarilla",
     [
-     -41.1,
-     -72.0,
-     -40.4,
+     -42.0,
+     -71.9,
+     -40.9,
      -70.9
     ]
    ],
    [
-    "Viento Zonda",
+    "Viento",
     "amarilla",
     [
-     -33.2,
-     -69.5,
-     -32.0,
-     -68.8
+     -44.7,
+     -72.2,
+     -42.5,
+     -71.0
     ]
    ],
    [
-    "Viento Zonda",
+    "Lluvias",
     "amarilla",
     [
-     -33.2,
-     -69.5,
-     -32.0,
-     -68.8
+     -42.9,
+     -72.2,
+     -42.0,
+     -71.0
     ]
    ],
    [
-    "Viento Zonda",
+    "Lluvias",
     "amarilla",
     [
-     -37.6,
-     -70.0,
-     -34.9,
-     -68.3
+     -42.9,
+     -72.2,
+     -42.0,
+     -71.0
+    ]
+   ],
+   [
+    "Lluvias",
+    "amarilla",
+    [
+     -44.7,
+     -72.2,
+     -42.5,
+     -71.0
     ]
    ],
    [
@@ -326,16 +480,6 @@
     "Viento Zonda",
     "amarilla",
     [
-     -32.3,
-     -69.9,
-     -30.5,
-     -68.5
-    ]
-   ],
-   [
-    "Viento Zonda",
-    "amarilla",
-    [
      -36.0,
      -69.8,
      -34.1,
@@ -344,226 +488,6 @@
    ],
    [
     "Lluvias",
-    "amarilla",
-    [
-     -39.3,
-     -71.4,
-     -36.1,
-     -70.0
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -35.6,
-     -62.3,
-     -33.5,
-     -59.7
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -34.2,
-     -60.5,
-     -33.3,
-     -59.2
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -34.5,
-     -59.8,
-     -33.8,
-     -58.7
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -34.0,
-     -59.6,
-     -31.7,
-     -58.0
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -31.5,
-     -64.3,
-     -31.3,
-     -64.1
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -32.6,
-     -64.7,
-     -31.4,
-     -63.9
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -34.4,
-     -62.9,
-     -32.9,
-     -61.1
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -52.4,
-     -69.5,
-     -50.8,
-     -68.4
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -50.8,
-     -69.3,
-     -49.5,
-     -67.7
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -54.5,
-     -68.6,
-     -52.7,
-     -66.3
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -41.1,
-     -72.0,
-     -40.4,
-     -70.9
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -42.0,
-     -71.9,
-     -40.9,
-     -70.9
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -55.1,
-     -68.6,
-     -54.5,
-     -65.1
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -55.0,
-     -68.6,
-     -53.3,
-     -65.3
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -40.6,
-     -71.8,
-     -39.3,
-     -70.9
-    ]
-   ],
-   [
-    "Viento Zonda",
-    "amarilla",
-    [
-     -32.3,
-     -69.9,
-     -30.5,
-     -68.5
-    ]
-   ],
-   [
-    "Lluvias",
-    "amarilla",
-    [
-     -42.9,
-     -72.2,
-     -42.0,
-     -71.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -40.6,
-     -71.2,
-     -38.5,
-     -69.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -42.9,
-     -72.2,
-     -42.0,
-     -71.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -44.7,
-     -72.2,
-     -42.5,
-     -71.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -72.1,
-     -44.7,
-     -70.8
-    ]
-   ],
-   [
-    "Viento",
     "amarilla",
     [
      -42.0,
@@ -586,20 +510,10 @@
     "Viento",
     "amarilla",
     [
-     -40.6,
-     -71.2,
-     -38.5,
-     -69.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -71.3,
-     -44.7,
-     -69.6
+     -42.0,
+     -71.1,
+     -39.0,
+     -66.8
     ]
    ],
    [
@@ -613,13 +527,43 @@
     ]
    ],
    [
-    "Tormentas",
-    "naranja",
+    "Viento",
+    "amarilla",
     [
-     -31.4,
-     -66.5,
-     -29.8,
-     -65.4
+     -40.6,
+     -71.2,
+     -38.5,
+     -69.3
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -42.0,
+     -71.9,
+     -40.9,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -42.9,
+     -72.2,
+     -42.0,
+     -71.0
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -44.7,
+     -69.9,
+     -42.0,
+     -67.0
     ]
    ],
    [
@@ -636,70 +580,10 @@
     "Viento",
     "amarilla",
     [
-     -40.6,
-     -71.2,
-     -38.5,
-     -69.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -71.3,
      -44.7,
-     -69.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -40.6,
-     -71.8,
-     -39.3,
-     -70.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -39.1,
-     -70.9,
-     -36.7,
-     -69.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -69.7,
-     -44.6,
-     -66.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -41.1,
-     -72.0,
-     -40.4,
-     -70.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -44.7,
-     -69.9,
+     -71.5,
      -42.0,
-     -67.0
+     -69.4
     ]
    ],
    [
@@ -726,26 +610,6 @@
     "Viento",
     "amarilla",
     [
-     -39.1,
-     -70.9,
-     -36.7,
-     -69.2
-    ]
-   ],
-   [
-    "Tormentas",
-    "naranja",
-    [
-     -31.4,
-     -64.4,
-     -30.4,
-     -63.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -40.6,
      -71.8,
      -39.3,
@@ -756,30 +620,10 @@
     "Viento",
     "amarilla",
     [
-     -39.3,
-     -71.4,
-     -36.1,
-     -70.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -40.6,
-     -71.8,
-     -39.3,
-     -70.9
-    ]
-   ],
-   [
-    "Viento Zonda",
-    "amarilla",
-    [
-     -33.2,
-     -69.5,
-     -32.0,
-     -68.8
+     -71.2,
+     -38.5,
+     -69.3
     ]
    ],
    [
@@ -816,20 +660,30 @@
     "Viento",
     "amarilla",
     [
-     -44.7,
-     -69.9,
-     -42.0,
-     -67.0
+     -49.1,
+     -72.5,
+     -46.0,
+     -70.9
     ]
    ],
    [
     "Viento",
     "amarilla",
     [
-     -49.1,
-     -72.5,
-     -46.0,
+     -41.1,
+     -72.0,
+     -40.4,
      -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -39.8,
+     -70.0,
+     -37.2,
+     -68.0
     ]
    ],
    [
@@ -841,8 +695,178 @@
      -44.6,
      -66.6
     ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -39.1,
+     -70.9,
+     -36.7,
+     -69.2
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -40.6,
+     -71.2,
+     -38.5,
+     -69.3
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -39.1,
+     -70.9,
+     -36.7,
+     -69.2
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -46.0,
+     -69.7,
+     -44.6,
+     -66.6
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -46.0,
+     -71.3,
+     -44.7,
+     -69.6
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -40.6,
+     -71.8,
+     -39.3,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -42.0,
+     -71.9,
+     -40.9,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -39.3,
+     -71.4,
+     -36.1,
+     -70.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -31.9,
+     -59.3,
+     -30.2,
+     -57.8
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -44.7,
+     -69.9,
+     -42.0,
+     -67.0
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -41.1,
+     -72.0,
+     -40.4,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -39.3,
+     -71.4,
+     -36.1,
+     -70.0
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -40.6,
+     -71.8,
+     -39.3,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -46.0,
+     -71.3,
+     -44.7,
+     -69.6
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -44.7,
+     -72.2,
+     -42.5,
+     -71.0
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -46.0,
+     -72.1,
+     -44.7,
+     -70.8
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -46.0,
+     -67.8,
+     -45.1,
+     -66.4
+    ]
    ]
   ],
-  "enlaces_en_indice": 344
+  "enlaces_en_indice": 186
  }
 }
