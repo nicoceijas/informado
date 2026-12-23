@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T11:27:43+00:00",
+ "actualizado": "2026-12-23T11:50:51+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -51,19 +51,11 @@
   "Salta y alrededores",
   "San Salvador De Jujuy y alrededores",
   "Tartagal y alrededores",
-  "Iguazu y alrededores",
-  "San Miguel De Tucuman y alrededores",
-  "Santa Maria y alrededores",
-  "Cumbres Calchaquies y alrededores",
-  "Resistencia y alrededores",
-  "Monte Quemado y alrededores",
-  "Rio Hondo y alrededores",
-  "Santiago Del Estero y alrededores",
-  "Formosa y alrededores"
+  "Iguazu y alrededores"
  ],
- "avisos_leidos": 184,
+ "avisos_leidos": 180,
  "control": {
-  "vigentes": 184,
+  "vigentes": 180,
   "amba_cualquier_vigencia": 0,
   "eventos": [
    [
