@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T02:17:41+00:00",
+ "actualizado": "2026-12-23T02:56:29+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -24,41 +24,72 @@
   }
  ],
  "zonas_vistas": [
-  "SAN LUIS: AYACUCHO - BELGRANO - CHACABUCO - CNEL PRINGLES - GRAL PEDERNERA - JUAN M.  DE PUEYRREDON - LDOR GRAL SAN MARTIN.",
-  "SANTA FE: CASTELLANOS - LAS COLONIAS - SAN MARTIN. CORDOBA: SAN JUSTO.",
-  "CORDOBA: RIO PRIMERO - RIO SEGUNDO - SAN JUSTO - SANTA MARIA.",
   "BUENOS AIRES: ADOLFO ALSINA - GUAMINI - PELLEGRINI - PUAN - SALLIQUELO - TRENQUE LAUQUEN - TRES LOMAS. LA PAMPA: ATREUCO - CATRILO - CONHELO - GUATRACHE - QUEMU QUEMU - SANTA ROSA - TOAY - UTRACAN.",
-  "BUENOS AIRES: GRAL BELGRANO - LAS FLORES - LOBOS - ROQUE PEREZ - S.  M.  DEL MONTE.",
+  "BUENOS AIRES: DAIREAUX - GRAL LAMADRID - OLAVARRIA.",
+  "SANTA FE: CASTELLANOS - LA CAPITAL - LAS COLONIAS - SAN JERONIMO - SAN MARTIN. CORDOBA: SAN JUSTO.",
+  "CORDOBA: CALAMUCHITA - RIO CUARTO - SAN JAVIER - TERCERO ARRIBA. SAN LUIS: CHACABUCO - JUNIN - LDOR GRAL SAN MARTIN.",
+  "BUENOS AIRES: AYACUCHO - AZUL - OLAVARRIA - RAUCH - TANDIL - TAPALQUE.",
+  "CORDOBA: RIO PRIMERO - RIO SEGUNDO - SAN JUSTO - SANTA MARIA.",
+  "SANTA FE: BELGRANO - CASEROS - IRIONDO - SAN LORENZO. CORDOBA: MARCOS JUAREZ - UNION.",
   "CORDOBA: COLON - ISCHILIN - RIO PRIMERO - RIO SEGUNDO - SAN JUSTO - TOTORAL.",
   "CORDOBA: GRAL SAN MARTIN - JUAREZ CELMAN - MARCOS JUAREZ - UNION.",
-  "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ - ROSARIO - SAN LORENZO. ENTRE RIOS: GUALEGUAY - VICTORIA. BUENOS AIRES: COLON - PERGAMINO - SAN NICOLAS.",
-  "BUENOS AIRES: 25 DE MAYO - ALBERTI - BRAGADO - CHACABUCO - CHIVILCOY - GRAL VIAMONTE - JUNIN.",
-  "SALTA: CAFAYATE - GUACHIPAS - LA CANDELARIA - R.  DE LA FRONTERA. SANTIAGO DEL ESTERO: JIMENEZ - PELLEGRINI. TUCUMAN: BURRUYACU - CRUZ ALTA - LULES - S.  M.  DE TUCUMAN - TAFI DEL VALLE - TAFI VIEJO - TRANCAS - YERBA BUENA.",
-  "LA PAMPA: ATREUCO - LOVENTUE - SANTA ROSA - TOAY - UTRACAN."
+  "BUENOS AIRES: GRAL BELGRANO - LAS FLORES - LOBOS - ROQUE PEREZ - S.  M.  DEL MONTE.",
+  "SANTA FE: CASTELLANOS - LAS COLONIAS - SAN MARTIN. CORDOBA: SAN JUSTO.",
+  "SAN LUIS: AYACUCHO - BELGRANO - CHACABUCO - CNEL PRINGLES - GRAL PEDERNERA - JUAN M.  DE PUEYRREDON - LDOR GRAL SAN MARTIN."
  ],
- "avisos_leidos": 192,
+ "avisos_leidos": 280,
  "control": {
-  "vigentes": 191,
+  "vigentes": 278,
   "amba_cualquier_vigencia": 6,
   "eventos": [
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -33.3,
-     -66.7,
-     -32.4,
-     -65.3
+     -37.7,
+     -65.0,
+     -36.0,
+     -62.2
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
+     -37.4,
+     -61.8,
+     -36.7,
+     -61.0
+    ]
+   ],
+   [
+    "TORMENTAS SEVERAS",
+    "naranja",
+    [
      -32.2,
-     -62.9,
-     -31.0,
-     -61.2
+     -62.3,
+     -31.3,
+     -60.8
+    ]
+   ],
+   [
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -32.6,
+     -65.5,
+     -31.9,
+     -64.1
+    ]
+   ],
+   [
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -37.4,
+     -60.5,
+     -36.3,
+     -58.9
     ]
    ],
    [
@@ -75,20 +106,10 @@
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -37.7,
-     -65.0,
-     -36.0,
-     -62.2
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -35.9,
-     -59.4,
-     -35.2,
-     -58.6
+     -33.4,
+     -62.7,
+     -32.4,
+     -61.1
     ]
    ],
    [
@@ -115,40 +136,30 @@
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -33.9,
-     -62.0,
-     -32.7,
-     -59.9
+     -35.9,
+     -59.4,
+     -35.2,
+     -58.6
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -35.3,
-     -60.9,
-     -34.6,
-     -59.9
+     -32.2,
+     -62.9,
+     -31.0,
+     -61.2
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -27.2,
-     -66.1,
-     -25.8,
-     -63.9
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -37.7,
-     -65.7,
-     -36.3,
-     -64.0
+     -33.3,
+     -66.7,
+     -32.4,
+     -65.3
     ]
    ],
    [
@@ -245,6 +256,16 @@
     "Viento Zonda",
     "amarilla",
     [
+     -37.6,
+     -70.0,
+     -34.9,
+     -68.3
+    ]
+   ],
+   [
+    "Viento Zonda",
+    "amarilla",
+    [
      -32.3,
      -69.9,
      -30.5,
@@ -259,16 +280,6 @@
      -72.0,
      -40.4,
      -70.9
-    ]
-   ],
-   [
-    "Viento Zonda",
-    "amarilla",
-    [
-     -37.6,
-     -70.0,
-     -34.9,
-     -68.3
     ]
    ],
    [
@@ -525,6 +536,16 @@
     "Viento",
     "amarilla",
     [
+     -42.9,
+     -72.2,
+     -42.0,
+     -71.0
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
      -44.7,
      -72.2,
      -42.5,
@@ -542,26 +563,6 @@
     ]
    ],
    [
-    "Tormentas",
-    "naranja",
-    [
-     -31.4,
-     -66.5,
-     -29.8,
-     -65.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -42.9,
-     -72.2,
-     -42.0,
-     -71.0
-    ]
-   ],
-   [
     "Viento",
     "amarilla",
     [
@@ -569,6 +570,26 @@
      -71.9,
      -40.9,
      -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -42.0,
+     -71.1,
+     -39.0,
+     -66.8
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -40.6,
+     -71.2,
+     -38.5,
+     -69.3
     ]
    ],
    [
@@ -592,13 +613,13 @@
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -42.0,
-     -71.1,
-     -39.0,
-     -66.8
+     -31.4,
+     -66.5,
+     -29.8,
+     -65.4
     ]
    ],
    [
@@ -615,10 +636,10 @@
     "Viento",
     "amarilla",
     [
-     -41.1,
-     -72.0,
-     -40.4,
-     -70.9
+     -40.6,
+     -71.2,
+     -38.5,
+     -69.3
     ]
    ],
    [
@@ -645,40 +666,10 @@
     "Viento",
     "amarilla",
     [
-     -42.0,
-     -71.1,
-     -39.0,
-     -66.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -40.6,
-     -71.2,
-     -38.5,
-     -69.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -39.1,
      -70.9,
      -36.7,
      -69.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -44.7,
-     -69.9,
-     -42.0,
-     -67.0
     ]
    ],
    [
@@ -695,10 +686,20 @@
     "Viento",
     "amarilla",
     [
-     -40.6,
-     -71.2,
-     -38.5,
-     -69.3
+     -41.1,
+     -72.0,
+     -40.4,
+     -70.9
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -44.7,
+     -69.9,
+     -42.0,
+     -67.0
     ]
    ],
    [
@@ -709,6 +710,26 @@
      -66.6,
      -42.8,
      -64.3
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -49.2,
+     -71.8,
+     -46.0,
+     -69.7
+    ]
+   ],
+   [
+    "Viento",
+    "amarilla",
+    [
+     -39.1,
+     -70.9,
+     -36.7,
+     -69.2
     ]
    ],
    [
@@ -745,20 +766,10 @@
     "Viento",
     "amarilla",
     [
-     -39.1,
-     -70.9,
-     -36.7,
-     -69.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
+     -40.6,
+     -71.8,
      -39.3,
-     -71.4,
-     -36.1,
-     -70.0
+     -70.9
     ]
    ],
    [
@@ -785,10 +796,10 @@
     "Viento",
     "amarilla",
     [
-     -40.6,
-     -71.8,
      -39.3,
-     -70.9
+     -71.4,
+     -36.1,
+     -70.0
     ]
    ],
    [
@@ -806,9 +817,9 @@
     "amarilla",
     [
      -44.7,
-     -71.5,
+     -69.9,
      -42.0,
-     -69.4
+     -67.0
     ]
    ],
    [
@@ -830,18 +841,8 @@
      -44.6,
      -66.6
     ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -49.2,
-     -71.8,
-     -46.0,
-     -69.7
-    ]
    ]
   ],
-  "enlaces_en_indice": 343
+  "enlaces_en_indice": 344
  }
 }
