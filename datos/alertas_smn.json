@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:15:39+00:00",
+ "actualizado": "2026-12-24T17:27:45+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -7,9 +7,9 @@
  "zonas_vistas": [
   "SANTA FE: LA CAPITAL. ENTRE RIOS: DIAMANTE - NOGOYA - PARANA - TALA - VILLAGUAY."
  ],
- "avisos_leidos": 249,
+ "avisos_leidos": 181,
  "control": {
-  "vigentes": 249,
+  "vigentes": 181,
   "amba_cualquier_vigencia": 0,
   "eventos": [
    [
