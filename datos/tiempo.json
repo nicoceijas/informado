@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-25T04:02:28-03:00",
+ "actualizado": "2026-12-25T10:47:53-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 24.8,
-   "estado": "Despejado",
-   "hora": "2026-12-25T04:00:00-03:00",
+   "temp": 27.8,
+   "estado": "Llovizna",
+   "hora": "2026-12-25T10:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 21.6,
-   "max": 29.2,
-   "fuente_minmax": "Open-Meteo",
+   "min": 18.4,
+   "max": 24.4,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-26",
-     "estado": "Nublado",
-     "min": 19.7,
-     "max": 28.1,
-     "lluvia": 82
+     "estado": "Llovizna",
+     "min": 18.8,
+     "max": 29.0,
+     "lluvia": 76
     },
     {
      "fecha": "2026-12-27",
-     "estado": "Nublado",
-     "min": 17.4,
-     "max": 26.4,
-     "lluvia": 4
+     "estado": "Mayormente despejado",
+     "min": 17.7,
+     "max": 26.5,
+     "lluvia": 2
     },
     {
      "fecha": "2026-12-28",
      "estado": "Despejado",
-     "min": 19.0,
-     "max": 27.5,
+     "min": 19.5,
+     "max": 28.3,
      "lluvia": 0
     }
    ],
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 22.4,
-   "estado": "Despejado",
-   "hora": "2026-12-25T04:00:00-03:00",
+   "temp": 29.2,
+   "estado": "Mayormente despejado",
+   "hora": "2026-12-25T10:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 21.0,
-   "max": 30.8,
-   "fuente_minmax": "Open-Meteo",
+   "min": 19.6,
+   "max": 24.7,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-26",
      "estado": "Llovizna",
-     "min": 18.6,
-     "max": 28.1,
-     "lluvia": 88
+     "min": 17.9,
+     "max": 28.6,
+     "lluvia": 76
     },
     {
      "fecha": "2026-12-27",
-     "estado": "Nublado",
-     "min": 16.3,
-     "max": 27.2,
-     "lluvia": 2
+     "estado": "Parcialmente nublado",
+     "min": 16.1,
+     "max": 27.6,
+     "lluvia": 0
     },
     {
      "fecha": "2026-12-28",
      "estado": "Despejado",
      "min": 16.9,
-     "max": 28.0,
+     "max": 28.9,
      "lluvia": 0
     }
    ],
@@ -76,8 +76,5 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [],
- "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  25/DIC/2026 00Hs.        20.2         7 |   4         0.0 \r\n  25/DIC/2026 03Hs.        20.0       116 |   5         0.0 \r\n  25/DIC/2026 06Hs.        19.9        82 |   7         0.0 \r\n  25/DIC/2026 09Hs.        24.2        73 |  11         0.0 \r\n  25/DIC/2026 12Hs.        25.8        61 |  16         0.7 \r\n  25/DIC/2026 15Hs.        22.6        60 |  15         1.4 \r\n  25/DIC/2026 18Hs.        21.5        75 |  10         2.2 \r\n  25/DIC/2026 21Hs.        20.9       160 |  10         1.1 \r\n  26/DIC/2026 00H"
- }
+ "errores": []
 }
