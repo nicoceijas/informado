@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-25T02:58:23-03:00",
+ "actualizado": "2026-12-25T04:02:28-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 24.3,
+   "temp": 24.8,
    "estado": "Despejado",
-   "hora": "2026-12-25T02:45:00-03:00",
+   "hora": "2026-12-25T04:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 21.6,
@@ -41,9 +41,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 22.3,
+   "temp": 22.4,
    "estado": "Despejado",
-   "hora": "2026-12-25T02:45:00-03:00",
+   "hora": "2026-12-25T04:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 21.0,
@@ -76,5 +76,8 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [],
+ "muestra": {
+  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  25/DIC/2026 00Hs.        20.2         7 |   4         0.0 \r\n  25/DIC/2026 03Hs.        20.0       116 |   5         0.0 \r\n  25/DIC/2026 06Hs.        19.9        82 |   7         0.0 \r\n  25/DIC/2026 09Hs.        24.2        73 |  11         0.0 \r\n  25/DIC/2026 12Hs.        25.8        61 |  16         0.7 \r\n  25/DIC/2026 15Hs.        22.6        60 |  15         1.4 \r\n  25/DIC/2026 18Hs.        21.5        75 |  10         2.2 \r\n  25/DIC/2026 21Hs.        20.9       160 |  10         1.1 \r\n  26/DIC/2026 00H"
+ }
 }
