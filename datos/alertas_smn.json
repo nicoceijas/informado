@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T23:58:52+00:00",
+ "actualizado": "2026-12-26T02:39:35+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -11,171 +11,155 @@
    "desde": "2026-12-25T22:52:09-03:00",
    "hasta": "2026-12-26T02:59:59-03:00",
    "zonas": [
-    "zona sur (Quilmes)",
-    "zona sur (Lomas de Zamora)",
-    "zona oeste (La Matanza)",
-    "zona oeste (Morón)",
-    "zona oeste (Pilar)",
     "zona norte (Tigre)",
     "zona norte (San Isidro)",
-    "La Plata",
-    "Ciudad de Buenos Aires"
-   ]
-  },
-  {
-   "evento": "TORMENTAS FUERTES",
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "nivel": "naranja",
-   "desde": "2026-12-25T23:06:00-03:00",
-   "hasta": "2026-12-26T00:06:00-03:00",
-   "zonas": [
-    "ENTRE RIOS: ISLAS DEL IBICUY. BUENOS AIRES: CAMPANA - ESCOBAR - SAN FERNANDO - TIGRE - ZARATE. RIO DE LA PLATA: RIO DE LA PLATA INTERIOR."
+    "zona oeste (Morón)",
+    "zona oeste (Pilar)",
+    "zona oeste (La Matanza)",
+    "zona sur (Quilmes)",
+    "zona sur (Lomas de Zamora)",
+    "Ciudad de Buenos Aires",
+    "La Plata"
    ]
   }
  ],
  "zonas_vistas": [
-  "BUENOS AIRES: CARLOS CASARES - CARLOS TEJEDOR - DAIREAUX - FLORENTINO AMEGHINO - GRAL VILLEGAS - HIPOLITO YRIGOYEN - LINCOLN - PEHUAJO - PELLEGRINI - RIVADAVIA - TRENQUE LAUQUEN - TRES LOMAS.",
-  "CORDOBA: GRAL ROCA. SAN LUIS: GDOR DUPUY. BUENOS AIRES: GRAL VILLEGAS - PELLEGRINI - RIVADAVIA. LA PAMPA: CHAPALEUFU - MARACO - PARERA - QUEMU QUEMU - REALICO - TRENEL.",
-  "CORDOBA: CALAMUCHITA - COLON - CORDOBA - PUNILLA - RIO PRIMERO - RIO SEGUNDO - SAN ALBERTO - SANTA MARIA - TERCERO ARRIBA.",
-  "ENTRE RIOS: ISLAS DEL IBICUY. BUENOS AIRES: CAMPANA - ESCOBAR - SAN FERNANDO - TIGRE - ZARATE. RIO DE LA PLATA: RIO DE LA PLATA INTERIOR."
+  "LA RIOJA: CHAMICAL - CHILECITO - GRAL A.  V.  PENALOZA - INDEPENDENCIA - LA RIOJA.",
+  "LA RIOJA: CHAMICAL - GRAL A.  V.  PENALOZA - GRAL BELGRANO - GRAL JUAN F.  QUIROGA - GRAL OCAMPO - INDEPENDENCIA - LA RIOJA. CORDOBA: CRUZ DEL EJE - MINAS.",
+  "CORDOBA: CRUZ DEL EJE - MINAS - POCHO - PUNILLA.",
+  "ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - GUALEGUAY - GUALEGUAYCHU - ISLAS DEL IBICUY - NOGOYA - TALA.",
+  "SANTA FE: CASTELLANOS - SAN MARTIN. CORDOBA: RIO PRIMERO - RIO SEGUNDO - SAN JUSTO.",
+  "BUENOS AIRES: 25 DE MAYO - 9 DE JULIO - BRAGADO - CARLOS CASARES.",
+  "SAN LUIS: GRAL PEDERNERA - JUAN M.  DE PUEYRREDON.",
+  "ENTRE RIOS: GUALEGUAY - NOGOYA - VICTORIA."
  ],
- "avisos_leidos": 268,
+ "avisos_leidos": 300,
  "control": {
-  "vigentes": 268,
-  "amba_cualquier_vigencia": 9,
+  "vigentes": 300,
+  "amba_cualquier_vigencia": 12,
   "eventos": [
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -36.5,
-     -63.3,
-     -35.0,
-     -61.2
+     -30.2,
+     -67.2,
+     -29.6,
+     -65.6
     ]
    ],
    [
     "TORMENTAS FUERTES",
     "naranja",
     [
-     -36.4,
-     -66.4,
-     -34.7,
-     -63.1
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -32.1,
-     -65.3,
-     -31.3,
-     -63.3
-    ]
-   ],
-   [
-    "TORMENTAS FUERTES",
-    "naranja",
-    [
-     -34.4,
-     -59.0,
-     -33.8,
-     -58.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -39.9,
-     -62.9,
-     -38.4,
-     -60.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -41.0,
-     -63.0,
-     -39.6,
-     -62.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -38.3,
-     -62.3,
-     -37.7,
-     -61.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
+     -31.0,
+     -67.2,
      -30.1,
-     -66.4,
-     -27.6,
-     -64.8
+     -65.2
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "TORMENTAS FUERTES",
+    "naranja",
     [
-     -40.8,
-     -63.4,
-     -36.9,
-     -60.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -36.0,
-     -69.8,
-     -34.1,
-     -66.5
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.3,
-     -68.9,
-     -32.1,
-     -66.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.6,
-     -64.7,
      -31.4,
-     -63.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -28.0,
-     -66.0,
-     -26.1,
+     -65.7,
+     -30.4,
      -64.5
     ]
    ],
    [
-    "Viento",
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -33.5,
+     -59.9,
+     -32.1,
+     -58.1
+    ]
+   ],
+   [
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -32.1,
+     -63.7,
+     -30.6,
+     -61.4
+    ]
+   ],
+   [
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -35.9,
+     -61.5,
+     -35.1,
+     -60.2
+    ]
+   ],
+   [
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -34.6,
+     -66.6,
+     -33.6,
+     -65.1
+    ]
+   ],
+   [
+    "TORMENTAS FUERTES",
+    "naranja",
+    [
+     -33.0,
+     -60.4,
+     -32.5,
+     -59.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -23.3,
+     -65.4,
+     -22.1,
+     -64.7
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -23.9,
+     -66.5,
+     -21.8,
+     -65.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -24.2,
+     -66.0,
+     -22.6,
+     -65.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -23.3,
+     -65.4,
+     -22.1,
+     -64.7
+    ]
+   ],
+   [
+    "Tormentas",
     "amarilla",
     [
      -30.2,
@@ -185,78 +169,128 @@
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -32.8,
-     -64.3,
-     -30.5,
-     -62.8
+     -23.9,
+     -66.5,
+     -21.8,
+     -65.2
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -28.3,
-     -65.2,
-     -26.5,
-     -63.7
+     -24.2,
+     -66.0,
+     -22.6,
+     -65.0
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -29.8,
-     -65.2,
-     -27.1,
-     -63.3
+     -24.6,
+     -65.8,
+     -23.2,
+     -64.2
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -35.0,
-     -65.1,
-     -33.8,
-     -62.5
+     -27.8,
+     -66.5,
+     -26.3,
+     -65.6
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -30.5,
-     -63.8,
-     -27.7,
-     -61.7
+     -27.2,
+     -66.2,
+     -26.3,
+     -65.8
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -39.3,
-     -64.5,
-     -37.7,
-     -63.4
+     -30.1,
+     -66.4,
+     -27.6,
+     -64.8
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -31.4,
-     -64.4,
-     -30.4,
-     -63.6
+     -24.2,
+     -67.1,
+     -23.0,
+     -66.1
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
+    [
+     -23.9,
+     -66.5,
+     -21.8,
+     -65.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -26.4,
+     -65.9,
+     -24.4,
+     -65.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -30.1,
+     -66.4,
+     -27.6,
+     -64.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -28.0,
+     -66.0,
+     -26.1,
+     -64.5
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -30.1,
+     -66.4,
+     -27.6,
+     -64.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
     [
      -32.3,
      -65.8,
@@ -265,28 +299,38 @@
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -30.8,
-     -65.1,
-     -29.5,
-     -62.3
+     -24.2,
+     -66.0,
+     -22.6,
+     -65.0
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -31.5,
-     -64.3,
-     -31.3,
-     -64.1
+     -23.3,
+     -65.4,
+     -22.1,
+     -64.7
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
+    [
+     -32.0,
+     -67.5,
+     -30.5,
+     -65.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
     [
      -33.0,
      -65.8,
@@ -296,147 +340,7 @@
    ],
    [
     "Tormentas",
-    "amarilla",
-    [
-     -24.8,
-     -62.3,
-     -22.5,
-     -60.4
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -26.1,
-     -61.1,
-     -24.0,
-     -58.9
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -26.3,
-     -65.6,
-     -24.1,
-     -62.9
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -25.2,
-     -63.5,
-     -22.0,
-     -62.3
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -26.9,
-     -59.6,
-     -24.7,
-     -57.6
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -29.8,
-     -65.2,
-     -27.1,
-     -63.3
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -30.7,
-     -61.1,
-     -28.0,
-     -58.9
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -30.5,
-     -63.8,
-     -27.7,
-     -61.7
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -28.3,
-     -65.2,
-     -26.5,
-     -63.7
-    ]
-   ],
-   [
-    "Viento Zonda",
-    "amarilla",
-    [
-     -32.3,
-     -69.9,
-     -30.5,
-     -68.5
-    ]
-   ],
-   [
-    "Viento Zonda",
-    "amarilla",
-    [
-     -31.0,
-     -69.5,
-     -28.4,
-     -68.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.7,
-     -66.2,
-     -32.9,
-     -65.1
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -33.2,
-     -65.1,
-     -31.9,
-     -64.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -36.0,
-     -66.6,
-     -34.7,
-     -65.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
+    "naranja",
     [
      -33.4,
      -66.4,
@@ -445,358 +349,118 @@
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -31.3,
-     -65.8,
-     -29.9,
-     -64.6
+     -34.7,
+     -66.2,
+     -32.9,
+     -65.1
     ]
    ],
    [
-    "Lluvias",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -52.0,
-     -73.6,
-     -48.5,
-     -71.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -31.4,
+     -23.9,
      -66.5,
-     -29.8,
-     -65.4
+     -21.8,
+     -65.2
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -32.5,
-     -67.5,
-     -31.8,
-     -65.7
+     -24.6,
+     -65.8,
+     -23.2,
+     -64.2
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -32.0,
-     -67.5,
-     -30.5,
-     -65.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -34.8,
-     -67.3,
-     -32.3,
-     -66.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -39.8,
-     -70.0,
-     -37.2,
-     -68.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -44.7,
-     -71.5,
-     -42.0,
-     -69.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -39.8,
-     -68.3,
-     -37.6,
-     -66.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -48.6,
-     -67.8,
-     -46.0,
-     -65.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -67.8,
-     -45.1,
-     -66.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -44.7,
-     -69.9,
-     -42.0,
-     -67.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -40.6,
-     -71.2,
-     -38.5,
-     -69.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -45.1,
-     -66.6,
-     -42.8,
-     -64.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -69.7,
-     -44.6,
-     -66.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -50.8,
-     -69.3,
-     -49.5,
-     -67.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -69.7,
-     -44.6,
-     -66.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -52.2,
-     -72.3,
-     -49.1,
-     -67.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -52.4,
-     -69.5,
-     -50.8,
-     -68.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -52.4,
-     -69.5,
-     -50.8,
-     -68.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -32.3,
-     -65.4,
-     -30.9,
-     -64.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -42.9,
-     -65.2,
-     -42.0,
-     -63.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -49.1,
-     -72.5,
-     -46.0,
-     -70.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -49.5,
-     -67.9,
-     -48.5,
-     -67.0
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -67.8,
-     -45.1,
-     -66.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -49.2,
-     -71.8,
-     -46.0,
-     -69.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -71.3,
-     -44.7,
-     -69.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -49.5,
-     -69.8,
-     -46.0,
-     -65.9
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -37.7,
-     -67.1,
-     -36.0,
+     -26.4,
+     -65.9,
+     -24.4,
      -65.0
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -38.4,
-     -68.3,
-     -36.0,
-     -67.1
+     -26.3,
+     -66.9,
+     -23.9,
+     -65.6
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -46.0,
-     -72.1,
-     -44.7,
-     -70.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -46.0,
-     -71.3,
-     -44.7,
-     -69.6
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -37.7,
+     -28.0,
      -66.0,
-     -35.8,
-     -63.4
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -38.9,
-     -67.1,
-     -37.7,
+     -26.1,
      -64.5
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
     "amarilla",
     [
-     -34.2,
-     -65.2,
-     -32.3,
-     -63.1
+     -28.7,
+     -68.0,
+     -26.4,
+     -66.0
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
+    "naranja",
+    [
+     -27.8,
+     -66.5,
+     -26.3,
+     -65.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -27.2,
+     -66.2,
+     -26.3,
+     -65.8
+    ]
+   ],
+   [
+    "Tormentas",
     "amarilla",
+    [
+     -23.8,
+     -67.2,
+     -22.1,
+     -66.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -35.5,
+     -58.9,
+     -34.9,
+     -57.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
     [
      -31.9,
      -64.9,
@@ -805,28 +469,18 @@
     ]
    ],
    [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
-     -35.9,
-     -65.1,
-     -35.0,
-     -63.4
+     -34.0,
+     -59.6,
+     -31.7,
+     -58.0
     ]
    ],
    [
-    "Viento",
-    "amarilla",
-    [
-     -49.2,
-     -71.8,
-     -46.0,
-     -69.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
+    "Tormentas",
+    "naranja",
     [
      -33.3,
      -65.5,
@@ -835,16 +489,356 @@
     ]
    ],
    [
-    "Viento",
+    "Tormentas",
+    "naranja",
+    [
+     -32.8,
+     -64.3,
+     -30.5,
+     -62.8
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.2,
+     -65.2,
+     -32.3,
+     -63.1
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -33.2,
+     -65.1,
+     -31.9,
+     -64.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -32.3,
+     -65.4,
+     -30.9,
+     -64.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -33.8,
+     -61.7,
+     -32.4,
+     -60.3
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -36.3,
+     -57.4,
+     -34.8,
+     -54.9
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -28.5,
+     -59.1,
+     -27.3,
+     -57.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -30.4,
+     -59.7,
+     -28.2,
+     -58.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -28.0,
+     -61.7,
+     -25.7,
+     -58.7
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -28.1,
+     -59.6,
+     -26.6,
+     -58.4
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.7,
+     -58.5,
+     -34.2,
+     -57.9
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -35.4,
+     -58.2,
+     -34.4,
+     -56.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -31.4,
+     -64.4,
+     -30.4,
+     -63.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -31.5,
+     -64.3,
+     -31.3,
+     -64.1
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.6,
+     -58.9,
+     -34.0,
+     -58.4
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.7,
+     -59.1,
+     -34.3,
+     -58.5
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -35.0,
+     -58.9,
+     -34.6,
+     -58.4
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -31.3,
+     -65.8,
+     -29.9,
+     -64.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.2,
+     -60.5,
+     -33.3,
+     -59.2
+    ]
+   ],
+   [
+    "Tormentas",
     "amarilla",
     [
-     -55.0,
-     -68.6,
-     -53.3,
-     -65.3
+     -26.4,
+     -65.9,
+     -24.4,
+     -65.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -26.3,
+     -66.9,
+     -23.9,
+     -65.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -35.0,
+     -58.5,
+     -34.6,
+     -58.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -36.8,
+     -58.8,
+     -35.3,
+     -57.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.7,
+     -58.5,
+     -34.5,
+     -58.3
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -32.6,
+     -64.7,
+     -31.4,
+     -63.9
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -34.5,
+     -59.8,
+     -33.8,
+     -58.7
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -36.6,
+     -57.9,
+     -34.9,
+     -57.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -35.2,
+     -58.3,
+     -34.8,
+     -57.7
+    ]
+   ],
+   [
+    "Tormentas",
+    "naranja",
+    [
+     -35.1,
+     -59.9,
+     -34.2,
+     -58.7
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -26.3,
+     -66.9,
+     -23.9,
+     -65.6
+    ]
+   ],
+   [
+    "Tormentas",
+    "roja",
+    [
+     -24.6,
+     -65.8,
+     -23.2,
+     -64.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -36.4,
+     -60.7,
+     -34.8,
+     -58.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -38.1,
+     -59.1,
+     -36.3,
+     -57.0
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -38.4,
+     -58.3,
+     -37.4,
+     -57.2
+    ]
+   ],
+   [
+    "Tormentas",
+    "amarilla",
+    [
+     -35.6,
+     -62.3,
+     -33.5,
+     -59.7
     ]
    ]
   ],
-  "enlaces_en_indice": 565
+  "enlaces_en_indice": 569
  }
 }
