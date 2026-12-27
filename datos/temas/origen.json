@@ -1,15 +1,15 @@
 {
- "procesado": "2026-12-27T22:17:19+00:00",
- "recoleccion_inicio": "2026-12-27T22:12:44+00:00",
- "recoleccion_fin": "2026-12-27T22:13:44+00:00",
- "informado_commit": "2a8057adedc9c188fb4d292718f22ee807f6a054",
- "recolector_commit": "6e17d435cbe4ff2a74b671a5080f458e189051ff",
- "procesamiento_commit": "b9d61a48b7dddaf17e85f5e86d15bf85ac9a6528",
+ "procesado": "2026-12-27T22:48:06+00:00",
+ "recoleccion_inicio": "2026-12-27T22:43:03+00:00",
+ "recoleccion_fin": "2026-12-27T22:44:03+00:00",
+ "informado_commit": "6299e922a645c86ada5042156783a0464ed0d8b2",
+ "recolector_commit": "44b1c93380d37155fbfd649986af5931d2f6dc17",
+ "procesamiento_commit": "803580d99c19706f44f2472169ec9a5cbf5b2d0a",
  "estadisticas": {
-  "notas_semana": 2063,
-  "grupos": 1320,
-  "temas": 124,
-  "historias": 124
+  "notas_semana": 2074,
+  "grupos": 1324,
+  "temas": 121,
+  "historias": 121
  },
  "disparo": "aviso"
 }
