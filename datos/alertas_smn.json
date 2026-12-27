@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T05:41:08+00:00",
+ "actualizado": "2026-12-27T06:35:41+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -7,7 +7,7 @@
  "zonas_vistas": [],
  "avisos_leidos": 110,
  "control": {
-  "vigentes": 31,
+  "vigentes": 25,
   "amba_cualquier_vigencia": 0,
   "eventos": [
    [
@@ -74,26 +74,6 @@
     "Viento",
     "amarilla",
     [
-     -54.5,
-     -68.6,
-     -52.7,
-     -66.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -55.1,
-     -68.6,
-     -54.5,
-     -65.1
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
      -46.0,
      -71.3,
      -44.7,
@@ -108,16 +88,6 @@
      -68.6,
      -52.7,
      -66.3
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -55.0,
-     -68.6,
-     -53.3,
-     -65.3
     ]
    ],
    [
@@ -268,36 +238,6 @@
      -66.5,
      -21.8,
      -65.2
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -24.2,
-     -67.1,
-     -23.0,
-     -66.1
-    ]
-   ],
-   [
-    "Tormentas",
-    "amarilla",
-    [
-     -23.8,
-     -67.2,
-     -22.1,
-     -66.2
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -52.4,
-     -69.5,
-     -50.8,
-     -68.4
     ]
    ],
    [
