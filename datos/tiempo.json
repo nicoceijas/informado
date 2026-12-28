@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-28T16:02:05-03:00",
+ "actualizado": "2026-12-28T16:28:49-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 28.1,
-   "estado": "Despejado",
-   "hora": "2026-12-28T16:00:00-03:00",
-   "fuente": "Open-Meteo",
-   "url": "https://open-meteo.com/",
+   "temp": 28.8,
+   "estado": "Algo nublado",
+   "hora": "2026-12-28T15:00:00-03:00",
+   "fuente": "SMN",
+   "url": "https://www.smn.gob.ar",
    "min": 13.7,
    "max": 28.7,
    "fuente_minmax": "SMN",
@@ -41,11 +41,11 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 29.9,
-   "estado": "Despejado",
-   "hora": "2026-12-28T16:00:00-03:00",
-   "fuente": "Open-Meteo",
-   "url": "https://open-meteo.com/",
+   "temp": 30.0,
+   "estado": "Algo nublado",
+   "hora": "2026-12-28T15:00:00-03:00",
+   "fuente": "SMN",
+   "url": "https://www.smn.gob.ar",
    "min": 15.7,
    "max": 29.5,
    "fuente_minmax": "SMN",
@@ -76,5 +76,8 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [
+  "Open-Meteo caba: HTTPError: HTTP Error 429: Too Many Requests",
+  "Open-Meteo gba: HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
