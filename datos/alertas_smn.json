@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-29T02:56:49+00:00",
+ "actualizado": "2026-12-29T03:13:49+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
  "amba": [],
  "zonas_vistas": [],
- "avisos_leidos": 215,
+ "avisos_leidos": 180,
  "control": {
-  "vigentes": 173,
+  "vigentes": 143,
   "amba_cualquier_vigencia": 0,
   "eventos": [
    [
