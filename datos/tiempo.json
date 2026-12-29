@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-28T16:28:49-03:00",
+ "actualizado": "2026-12-28T23:56:58-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 28.8,
-   "estado": "Algo nublado",
-   "hora": "2026-12-28T15:00:00-03:00",
-   "fuente": "SMN",
-   "url": "https://www.smn.gob.ar",
-   "min": 13.7,
-   "max": 28.7,
-   "fuente_minmax": "SMN",
+   "temp": 25.5,
+   "estado": "Despejado",
+   "hora": "2026-12-28T23:45:00-03:00",
+   "fuente": "Open-Meteo",
+   "url": "https://open-meteo.com/",
+   "min": 19.2,
+   "max": 29.0,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-29",
      "estado": "Parcialmente nublado",
      "min": 21.9,
-     "max": 31.6,
-     "lluvia": 1
+     "max": 31.1,
+     "lluvia": 2
     },
     {
      "fecha": "2026-12-30",
      "estado": "Tormentas",
-     "min": 15.4,
-     "max": 28.7,
-     "lluvia": 80
+     "min": 15.1,
+     "max": 28.2,
+     "lluvia": 76
     },
     {
      "fecha": "2026-12-31",
      "estado": "Despejado",
-     "min": 13.2,
-     "max": 25.0,
+     "min": 12.7,
+     "max": 23.9,
      "lluvia": 2
     }
    ],
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 30.0,
-   "estado": "Algo nublado",
-   "hora": "2026-12-28T15:00:00-03:00",
-   "fuente": "SMN",
-   "url": "https://www.smn.gob.ar",
-   "min": 15.7,
-   "max": 29.5,
-   "fuente_minmax": "SMN",
+   "temp": 24.4,
+   "estado": "Despejado",
+   "hora": "2026-12-28T23:45:00-03:00",
+   "fuente": "Open-Meteo",
+   "url": "https://open-meteo.com/",
+   "min": 17.4,
+   "max": 30.1,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-29",
-     "estado": "Mayormente despejado",
+     "estado": "Llovizna",
      "min": 21.1,
-     "max": 33.4,
-     "lluvia": 6
+     "max": 33.3,
+     "lluvia": 8
     },
     {
      "fecha": "2026-12-30",
      "estado": "Tormentas",
-     "min": 14.5,
-     "max": 25.8,
-     "lluvia": 84
+     "min": 13.6,
+     "max": 24.3,
+     "lluvia": 63
     },
     {
      "fecha": "2026-12-31",
      "estado": "Despejado",
-     "min": 11.6,
-     "max": 26.8,
+     "min": 11.4,
+     "max": 25.9,
      "lluvia": 2
     }
    ],
@@ -76,8 +76,5 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [
-  "Open-Meteo caba: HTTPError: HTTP Error 429: Too Many Requests",
-  "Open-Meteo gba: HTTPError: HTTP Error 429: Too Many Requests"
- ]
+ "errores": []
 }
