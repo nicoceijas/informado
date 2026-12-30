@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-29T18:35:09-03:00",
+ "actualizado": "2026-12-29T23:44:45-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 29.5,
-   "estado": "Tormentas",
-   "hora": "2026-12-29T18:30:00-03:00",
+   "temp": 24.3,
+   "estado": "Llovizna",
+   "hora": "2026-12-29T23:30:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 16.9,
-   "max": 31.8,
-   "fuente_minmax": "SMN",
+   "min": 21.7,
+   "max": 32.4,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-30",
-     "estado": "Tormentas",
-     "min": 16.6,
-     "max": 25.3,
-     "lluvia": 62
+     "estado": "Llovizna",
+     "min": 17.0,
+     "max": 25.7,
+     "lluvia": 51
     },
     {
      "fecha": "2026-12-31",
      "estado": "Despejado",
-     "min": 13.7,
-     "max": 25.3,
+     "min": 14.0,
+     "max": 25.5,
      "lluvia": 0
     },
     {
      "fecha": "2027-01-01",
      "estado": "Nublado",
-     "min": 18.4,
-     "max": 28.5,
+     "min": 19.0,
+     "max": 28.2,
      "lluvia": 0
     }
    ],
@@ -41,34 +41,34 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 26.7,
-   "estado": "Chaparrones",
-   "hora": "2026-12-29T18:30:00-03:00",
+   "temp": 22.1,
+   "estado": "Llovizna",
+   "hora": "2026-12-29T23:30:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 19.3,
-   "max": 32.8,
-   "fuente_minmax": "SMN",
+   "min": 21.0,
+   "max": 33.5,
+   "fuente_minmax": "Open-Meteo",
    "pronostico": [
     {
      "fecha": "2026-12-30",
-     "estado": "Tormentas",
-     "min": 15.0,
-     "max": 25.7,
-     "lluvia": 61
+     "estado": "Llovizna",
+     "min": 15.1,
+     "max": 25.1,
+     "lluvia": 51
     },
     {
      "fecha": "2026-12-31",
      "estado": "Despejado",
-     "min": 12.6,
-     "max": 27.1,
+     "min": 11.8,
+     "max": 27.5,
      "lluvia": 0
     },
     {
      "fecha": "2027-01-01",
      "estado": "Nublado",
-     "min": 15.7,
-     "max": 31.5,
+     "min": 16.1,
+     "max": 31.4,
      "lluvia": 0
     }
    ],
