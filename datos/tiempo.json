@@ -1,37 +1,37 @@
 {
- "actualizado": "2026-12-30T00:00:50-03:00",
+ "actualizado": "2026-12-30T08:51:25-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 24.2,
-   "estado": "Llovizna",
-   "hora": "2026-12-30T00:00:00-03:00",
+   "temp": 22.6,
+   "estado": "Nublado",
+   "hora": "2026-12-30T08:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 17.0,
-   "max": 25.7,
-   "fuente_minmax": "Open-Meteo",
+   "min": 13.8,
+   "max": 24.8,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-31",
      "estado": "Despejado",
-     "min": 14.0,
-     "max": 25.5,
+     "min": 14.2,
+     "max": 25.3,
      "lluvia": 0
     },
     {
      "fecha": "2027-01-01",
      "estado": "Nublado",
-     "min": 19.0,
-     "max": 28.2,
+     "min": 18.6,
+     "max": 28.1,
      "lluvia": 0
     },
     {
      "fecha": "2027-01-02",
      "estado": "Mayormente despejado",
-     "min": 21.3,
-     "max": 28.8,
+     "min": 21.6,
+     "max": 28.7,
      "lluvia": 0
     }
    ],
@@ -41,35 +41,35 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 21.9,
-   "estado": "Llovizna",
-   "hora": "2026-12-30T00:00:00-03:00",
+   "temp": 21.2,
+   "estado": "Nublado",
+   "hora": "2026-12-30T08:45:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 15.1,
-   "max": 25.1,
-   "fuente_minmax": "Open-Meteo",
+   "min": 15.7,
+   "max": 25.0,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2026-12-31",
      "estado": "Despejado",
-     "min": 11.8,
-     "max": 27.5,
+     "min": 12.1,
+     "max": 28.3,
      "lluvia": 0
     },
     {
      "fecha": "2027-01-01",
      "estado": "Nublado",
-     "min": 16.1,
-     "max": 31.4,
+     "min": 17.0,
+     "max": 32.0,
      "lluvia": 0
     },
     {
      "fecha": "2027-01-02",
      "estado": "Parcialmente nublado",
-     "min": 19.2,
-     "max": 31.3,
-     "lluvia": 0
+     "min": 19.8,
+     "max": 31.4,
+     "lluvia": 4
     }
    ],
    "fuente_pronostico": "Open-Meteo",
