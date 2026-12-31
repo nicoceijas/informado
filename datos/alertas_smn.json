@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:54:04+00:00",
+ "actualizado": "2026-12-31T18:13:28+00:00",
  "fuente": "SMN",
  "url": "https://www.smn.gob.ar/alertas",
  "ok": true,
@@ -7,49 +7,9 @@
  "zonas_vistas": [],
  "avisos_leidos": 14,
  "control": {
-  "vigentes": 14,
+  "vigentes": 9,
   "amba_cualquier_vigencia": 0,
   "eventos": [
-   [
-    "Viento",
-    "amarilla",
-    [
-     -50.8,
-     -69.3,
-     -49.5,
-     -67.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -48.6,
-     -67.8,
-     -46.0,
-     -65.7
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -52.2,
-     -72.3,
-     -49.1,
-     -67.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -49.5,
-     -67.9,
-     -48.5,
-     -67.0
-    ]
-   ],
    [
     "Viento",
     "amarilla",
@@ -58,16 +18,6 @@
      -61.0,
      -51.3,
      -57.8
-    ]
-   ],
-   [
-    "Viento",
-    "amarilla",
-    [
-     -52.4,
-     -69.5,
-     -50.8,
-     -68.4
     ]
    ],
    [
