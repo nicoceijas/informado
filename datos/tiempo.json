@@ -1,38 +1,38 @@
 {
- "actualizado": "2027-01-02T04:12:24-03:00",
+ "actualizado": "2027-01-02T10:39:35-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 21.2,
-   "estado": "Mayormente despejado",
-   "hora": "2027-01-02T04:00:00-03:00",
+   "temp": 24.7,
+   "estado": "Despejado",
+   "hora": "2027-01-02T10:30:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 21.0,
-   "max": 28.5,
-   "fuente_minmax": "Open-Meteo",
+   "min": 15.7,
+   "max": 29.7,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2027-01-03",
-     "estado": "Llovizna",
-     "min": 21.4,
-     "max": 29.1,
-     "lluvia": 12
+     "estado": "Nublado",
+     "min": 21.2,
+     "max": 28.5,
+     "lluvia": 20
     },
     {
      "fecha": "2027-01-04",
-     "estado": "Nublado",
-     "min": 22.9,
-     "max": 29.4,
-     "lluvia": 11
+     "estado": "Llovizna",
+     "min": 23.9,
+     "max": 30.1,
+     "lluvia": 14
     },
     {
      "fecha": "2027-01-05",
      "estado": "Llovizna",
      "min": 23.7,
-     "max": 28.5,
-     "lluvia": 37
+     "max": 28.3,
+     "lluvia": 46
     }
    ],
    "fuente_pronostico": "Open-Meteo",
@@ -41,43 +41,40 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 20.3,
-   "estado": "Mayormente despejado",
-   "hora": "2027-01-02T04:00:00-03:00",
+   "temp": 26.3,
+   "estado": "Despejado",
+   "hora": "2027-01-02T10:30:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
-   "min": 19.6,
-   "max": 31.0,
-   "fuente_minmax": "Open-Meteo",
+   "min": 17.8,
+   "max": 29.5,
+   "fuente_minmax": "SMN",
    "pronostico": [
     {
      "fecha": "2027-01-03",
-     "estado": "Llovizna",
-     "min": 20.2,
-     "max": 30.0,
-     "lluvia": 19
+     "estado": "Nublado",
+     "min": 19.7,
+     "max": 31.3,
+     "lluvia": 25
     },
     {
      "fecha": "2027-01-04",
      "estado": "Llovizna",
-     "min": 21.2,
-     "max": 32.6,
-     "lluvia": 26
+     "min": 20.9,
+     "max": 32.3,
+     "lluvia": 20
     },
     {
      "fecha": "2027-01-05",
      "estado": "Llovizna",
-     "min": 22.2,
-     "max": 30.9,
-     "lluvia": 39
+     "min": 22.9,
+     "max": 31.0,
+     "lluvia": 49
     }
    ],
    "fuente_pronostico": "Open-Meteo",
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": [],
- "muestra": {
-  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  02/ENE/2027 00Hs.        19.4        89 |  16         0.0 \r\n  02/ENE/2027 03Hs.        17.0        66 |  11         0.0 \r\n  02/ENE/2027 06Hs.        14.1        38 |   5         0.0 \r\n  02/ENE/2027 09Hs.        21.3        59 |   9         0.0 \r\n  02/ENE/2027 12Hs.        25.2        97 |  12         0.0 \r\n  02/ENE/2027 15Hs.        26.5       112 |  13         0.0 \r\n  02/ENE/2027 18Hs.        23.5       119 |  15         0.0 \r\n  02/ENE/2027 21Hs.        20.9        96 |  16         0.0 \r\n  03/ENE/2027 00H"
- }
+ "errores": []
 }
