@@ -1,12 +1,12 @@
 {
- "actualizado": "2027-01-02T03:08:21-03:00",
+ "actualizado": "2027-01-02T04:12:24-03:00",
  "zonas": [
   {
    "id": "caba",
    "nombre": "Ciudad de Buenos Aires",
-   "temp": 21.7,
+   "temp": 21.2,
    "estado": "Mayormente despejado",
-   "hora": "2027-01-02T03:00:00-03:00",
+   "hora": "2027-01-02T04:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 21.0,
@@ -41,9 +41,9 @@
   {
    "id": "gba",
    "nombre": "Gran Buenos Aires",
-   "temp": 20.6,
-   "estado": "Parcialmente nublado",
-   "hora": "2027-01-02T03:00:00-03:00",
+   "temp": 20.3,
+   "estado": "Mayormente despejado",
+   "hora": "2027-01-02T04:00:00-03:00",
    "fuente": "Open-Meteo",
    "url": "https://open-meteo.com/",
    "min": 19.6,
@@ -76,5 +76,8 @@
    "url_pronostico": "https://open-meteo.com/"
   }
  ],
- "errores": []
+ "errores": [],
+ "muestra": {
+  "pron5d": "************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ***********************************************************************\n[...]\n************************************************************************************************\r\n Producto basado en un modelo de pronóstico numérico del tiempo, \r\n por lo tanto puede diferir del pronostico emitido por el SMN\r\n ************************************************************************************************\r\n \r\n AEROPARQUE\r\n ================================================================================================\r\n      FECHA *          TEMPERATURA      VIENTO      PRECIPITACION(mm)\r\n                                     (DIR | KM/H)                        \r\n ================================================================================================\r\n  02/ENE/2027 00Hs.        19.4        89 |  16         0.0 \r\n  02/ENE/2027 03Hs.        17.0        66 |  11         0.0 \r\n  02/ENE/2027 06Hs.        14.1        38 |   5         0.0 \r\n  02/ENE/2027 09Hs.        21.3        59 |   9         0.0 \r\n  02/ENE/2027 12Hs.        25.2        97 |  12         0.0 \r\n  02/ENE/2027 15Hs.        26.5       112 |  13         0.0 \r\n  02/ENE/2027 18Hs.        23.5       119 |  15         0.0 \r\n  02/ENE/2027 21Hs.        20.9        96 |  16         0.0 \r\n  03/ENE/2027 00H"
+ }
 }
